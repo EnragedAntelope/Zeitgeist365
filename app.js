@@ -11,7 +11,7 @@ const pretty=md=>MONTHS[+md.slice(0,2)-1]+' '+ +md.slice(3);
 const channel=md=>KEYS.indexOf(md)+1;
 // A day opens on a picture whose quote says the date. "Another one" goes through the rest
 const openers=list=>list.filter(o=>o.main).length||list.length;
-const STILL={episode:'The line is from this episode; the picture may be another moment in it.',film:'The line is from this film; the picture may be another moment in it.',show:'The line is from this episode; the picture is from elsewhere in the show.'};
+const STILL={episode:'The line is from this episode; the picture may be another moment in it.',film:'The line is from this film; the picture may be another moment in it.',show:'The line is from this episode; the picture is from elsewhere in the show.',series:'The line is from this show; the picture may be from another episode.'};
 const favs=new Set(store.get('favs',[]));
 let md=todayKey(), at=0, opened=todayKey(), ticket=0, room='';
 

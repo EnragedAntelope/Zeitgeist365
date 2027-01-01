@@ -5,23 +5,23 @@
  "options": [
   {
    "id": "09-19",
-   "title": "You Still Asleep?",
-   "quote": "Monday, September 19th, 8:05 a.m. We checked in for the day. / What's the matter? You still asleep?",
-   "show": "Dragnet",
-   "where": "The Big Bird (1955)",
-   "why": "The case: a burglar with a grudge against pet birds. The detectives: not morning people.",
+   "title": "God Help Us All",
+   "quote": "And reporting for duty as new commanding officer at 1600 hours, 19 September, 1952... / Harry Morgan as Colonel Sherman Potter, regular army. / God help us all.",
+   "show": "M*A*S*H",
+   "where": "Change of Command (1975)",
+   "why": "Before this he did a few years on Dragnet. Just the facts.",
    "kind": "said",
    "main": true,
-   "still": "",
+   "still": "episode",
    "image": "https://enragedantelope.github.io/Zeitgeist365/img/09-19.webp",
-   "width": 349,
-   "height": 240,
+   "width": 600,
+   "height": 467,
    "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/09-19.webp",
    "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/09-19.jpg",
    "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/09-19.jpg",
    "link": "https://enragedantelope.github.io/Zeitgeist365/#09-19",
-   "credit": "Internet Archive",
-   "creditUrl": "https://archive.org/details/Dragnet1951"
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com/episodes/58581/mash-4x02-change-of-command"
   },
   {
    "id": "09-19-2",
@@ -82,6 +82,26 @@
    "link": "https://enragedantelope.github.io/Zeitgeist365/#09-19-4",
    "credit": "TVmaze",
    "creditUrl": "https://www.tvmaze.com"
+  },
+  {
+   "id": "09-19-5",
+   "title": "You Still Asleep?",
+   "quote": "Monday, September 19th, 8:05 a.m. We checked in for the day. / What's the matter? You still asleep?",
+   "show": "Dragnet",
+   "where": "The Big Bird (1955)",
+   "why": "The case: a burglar with a grudge against pet birds. The detectives: not morning people.",
+   "kind": "said",
+   "main": false,
+   "still": "",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/09-19-5.webp",
+   "width": 349,
+   "height": 240,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/09-19-5.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/09-19-5.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/09-19-5.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#09-19-5",
+   "credit": "Internet Archive",
+   "creditUrl": "https://archive.org/details/Dragnet1951"
   }
  ]
 }

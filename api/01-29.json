@@ -5,23 +5,23 @@
  "options": [
   {
    "id": "01-29",
-   "title": "First Adult Apartment",
-   "quote": "It was January 29th, 1980-something. Barry and his friends were in their first adult apartment. / Unfortunately, they weren't adult enough...",
-   "show": "The Goldbergs",
-   "where": "Geoff the Pleaser (2020)",
-   "why": "The lights go off at the end of the month. So do the phones.",
+   "title": "Another Full-Figured Bev",
+   "quote": "It's from hotjuggsbev2@adoption.gov. Guess there's another full-figured Bev at the office there. / Oh, my God, flight 124 on January 29th. That's in five days.",
+   "show": "30 Rock",
+   "where": "A Goon's Deed in a Weary World (2013)",
+   "why": "The biggest email of Liz Lemon's life, from the worst address in government.",
    "kind": "said",
    "main": true,
    "still": "episode",
    "image": "https://enragedantelope.github.io/Zeitgeist365/img/01-29.webp",
-   "width": 1280,
-   "height": 720,
+   "width": 400,
+   "height": 225,
    "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/01-29.webp",
    "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/01-29.jpg",
    "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/01-29.jpg",
    "link": "https://enragedantelope.github.io/Zeitgeist365/#01-29",
    "credit": "TVmaze",
-   "creditUrl": "https://www.tvmaze.com/episodes/1788140/the-goldbergs-7x13-geoff-the-pleaser"
+   "creditUrl": "https://www.tvmaze.com/episodes/49285/30-rock-7x11-a-goons-deed-in-a-weary-world"
   },
   {
    "id": "01-29-2",
@@ -42,6 +42,26 @@
    "link": "https://enragedantelope.github.io/Zeitgeist365/#01-29-2",
    "credit": "FilmGrab",
    "creditUrl": "https://film-grab.com/2014/08/01/dr-strangelove-or-how-i-learned-to-stop-worrying-and-love-the-bomb/"
+  },
+  {
+   "id": "01-29-3",
+   "title": "First Adult Apartment",
+   "quote": "It was January 29th, 1980-something. Barry and his friends were in their first adult apartment. / Unfortunately, they weren't adult enough...",
+   "show": "The Goldbergs",
+   "where": "Geoff the Pleaser (2020)",
+   "why": "The lights go off at the end of the month. So do the phones.",
+   "kind": "said",
+   "main": false,
+   "still": "episode",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/01-29-3.webp",
+   "width": 1280,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/01-29-3.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/01-29-3.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/01-29-3.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#01-29-3",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com/episodes/1788140/the-goldbergs-7x13-geoff-the-pleaser"
   }
  ]
 }

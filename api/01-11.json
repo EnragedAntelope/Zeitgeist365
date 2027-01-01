@@ -5,23 +5,23 @@
  "options": [
   {
    "id": "01-11",
-   "title": "Pops Rides Again",
-   "quote": "It was January 11th, 1980-something, and Pops was headed back to his old stomping grounds.",
-   "show": "The Goldbergs",
-   "where": "You're Under Foot (2014)",
-   "why": "Never ask Pops about his old stomping grounds unless you have all day.",
+   "title": "You're Gonna Die. Not What I Meant.",
+   "quote": "So, there's a loop here in Blackpool. It's only six months old. January 11th, 2016. / ...Jake, you know what this means, don't you? / You're gonna die. / That's not what I mean.",
+   "show": "Miss Peregrine's Home for Peculiar Children",
+   "where": "Tim Burton (2016)",
+   "why": "A time loop in Blackpool, in January. Bring a coat.",
    "kind": "said",
    "main": true,
-   "still": "episode",
+   "still": "film",
    "image": "https://enragedantelope.github.io/Zeitgeist365/img/01-11.webp",
-   "width": 480,
-   "height": 200,
+   "width": 1280,
+   "height": 706,
    "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/01-11.webp",
    "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/01-11.jpg",
    "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/01-11.jpg",
    "link": "https://enragedantelope.github.io/Zeitgeist365/#01-11",
-   "credit": "TVmaze",
-   "creditUrl": "https://www.tvmaze.com/episodes/4479/the-goldbergs-1x12-youre-under-foot"
+   "credit": "FilmGrab",
+   "creditUrl": "https://film-grab.com/2020/07/16/miss-peregrines-home-for-peculiar-children/"
   },
   {
    "id": "01-11-2",
@@ -42,6 +42,26 @@
    "link": "https://enragedantelope.github.io/Zeitgeist365/#01-11-2",
    "credit": "TVmaze",
    "creditUrl": "https://www.tvmaze.com"
+  },
+  {
+   "id": "01-11-3",
+   "title": "Pops Rides Again",
+   "quote": "It was January 11th, 1980-something, and Pops was headed back to his old stomping grounds.",
+   "show": "The Goldbergs",
+   "where": "You're Under Foot (2014)",
+   "why": "Never ask Pops about his old stomping grounds unless you have all day.",
+   "kind": "said",
+   "main": false,
+   "still": "episode",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/01-11-3.webp",
+   "width": 480,
+   "height": 200,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/01-11-3.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/01-11-3.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/01-11-3.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#01-11-3",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com/episodes/4479/the-goldbergs-1x12-youre-under-foot"
   }
  ]
 }

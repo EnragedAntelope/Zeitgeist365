@@ -5,23 +5,23 @@
  "options": [
   {
    "id": "02-20",
-   "title": "The Perfect Parking Spot",
-   "quote": "It was February 20th, 1980-something, and my dad had just laid eyes on the perfect parking spot.",
-   "show": "The Goldbergs",
-   "where": "There Can Be Only One Highlander Club (2019)",
-   "why": "Whoa. Did you see that?",
+   "title": "February, 20th Century Fox",
+   "quote": "Igor! / Yes, master? / Take the 1932 Frankenhole to February, 20th Century Fox! / Bring me the forehead of Spencer Tracy!",
+   "show": "Mary Shelley's Frankenhole",
+   "where": "LBJFK (2010)",
+   "why": "Technically, that's a date.",
    "kind": "said",
    "main": true,
    "still": "episode",
    "image": "https://enragedantelope.github.io/Zeitgeist365/img/02-20.webp",
-   "width": 1280,
-   "height": 853,
+   "width": 500,
+   "height": 375,
    "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/02-20.webp",
    "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/02-20.jpg",
    "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/02-20.jpg",
    "link": "https://enragedantelope.github.io/Zeitgeist365/#02-20",
    "credit": "TVmaze",
-   "creditUrl": "https://www.tvmaze.com/episodes/1600309/the-goldbergs-6x16-there-can-be-only-one-highlander-club"
+   "creditUrl": "https://www.tvmaze.com/episodes/708826/mary-shelleys-frankenhole-1x08-lbjfk"
   },
   {
    "id": "02-20-2",
@@ -42,6 +42,26 @@
    "link": "https://enragedantelope.github.io/Zeitgeist365/#02-20-2",
    "credit": "Frinkiac",
    "creditUrl": "https://frinkiac.com/caption/S03E17/1072905"
+  },
+  {
+   "id": "02-20-3",
+   "title": "The Perfect Parking Spot",
+   "quote": "It was February 20th, 1980-something, and my dad had just laid eyes on the perfect parking spot.",
+   "show": "The Goldbergs",
+   "where": "There Can Be Only One Highlander Club (2019)",
+   "why": "Whoa. Did you see that?",
+   "kind": "said",
+   "main": false,
+   "still": "episode",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/02-20-3.webp",
+   "width": 1280,
+   "height": 853,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/02-20-3.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/02-20-3.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/02-20-3.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#02-20-3",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com/episodes/1600309/the-goldbergs-6x16-there-can-be-only-one-highlander-club"
   }
  ]
 }

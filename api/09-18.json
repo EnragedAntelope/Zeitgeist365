@@ -5,23 +5,23 @@
  "options": [
   {
    "id": "09-18",
-   "title": "This Is Still September 18, 2014, Right?",
-   "quote": "I don't remember anything after that. / This is still September 18, 2014, right?",
-   "show": "Split",
-   "where": "M. Night Shyamalan (2016)",
-   "why": "Twenty-four personalities. One calendar would be nice.",
+   "title": "Some Idiot Named Hal",
+   "quote": "September 18. What an aggravating day. Some idiot named Hal streaked our gym class. / He didn't see the volleyball net, and they ended up carrying him off in a stretcher.",
+   "show": "Malcolm in the Middle",
+   "where": "Goodbye Kitty (2003)",
+   "why": "Strong start, poor finish. Always check for the net.",
    "kind": "said",
    "main": true,
-   "still": "film",
+   "still": "episode",
    "image": "https://enragedantelope.github.io/Zeitgeist365/img/09-18.webp",
-   "width": 1280,
-   "height": 536,
+   "width": 640,
+   "height": 352,
    "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/09-18.webp",
    "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/09-18.jpg",
    "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/09-18.jpg",
    "link": "https://enragedantelope.github.io/Zeitgeist365/#09-18",
-   "credit": "FilmGrab",
-   "creditUrl": "https://film-grab.com/2021/04/26/split/"
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com/episodes/53371/malcolm-in-the-middle-5x03-goodbye-kitty"
   },
   {
    "id": "09-18-2",
@@ -42,6 +42,26 @@
    "link": "https://enragedantelope.github.io/Zeitgeist365/#09-18-2",
    "credit": "TVmaze",
    "creditUrl": "https://www.tvmaze.com"
+  },
+  {
+   "id": "09-18-3",
+   "title": "This Is Still September 18, 2014, Right?",
+   "quote": "I don't remember anything after that. / This is still September 18, 2014, right?",
+   "show": "Split",
+   "where": "M. Night Shyamalan (2016)",
+   "why": "Twenty-four personalities. One calendar would be nice.",
+   "kind": "said",
+   "main": false,
+   "still": "film",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/09-18-3.webp",
+   "width": 1280,
+   "height": 536,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/09-18-3.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/09-18-3.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/09-18-3.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#09-18-3",
+   "credit": "FilmGrab",
+   "creditUrl": "https://film-grab.com/2021/04/26/split/"
   }
  ]
 }

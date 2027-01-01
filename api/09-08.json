@@ -5,23 +5,23 @@
  "options": [
   {
    "id": "09-08",
-   "title": "Any Chance of Me Being Cool",
-   "quote": "It was September 8th, 1980-something. School hadn't started yet, but any chance of me being cool was gone.",
-   "show": "The Goldbergs",
-   "where": "Daddy Daughter Day (2013)",
-   "why": "It wasn't a good chance to begin with.",
+   "title": "Sucking Up to Wealthier Animals",
+   "quote": "Animals don't feel the need to suck up to wealthier animals. / Wonderful. It's on September eighth, and tickets are a thousand dollars per couple.",
+   "show": "Daria",
+   "where": "TV series, from 1997",
+   "why": "Daria Morgendorffer, guest of honor at nothing.",
    "kind": "said",
    "main": true,
-   "still": "episode",
+   "still": "series",
    "image": "https://enragedantelope.github.io/Zeitgeist365/img/09-08.webp",
-   "width": 1280,
-   "height": 720,
+   "width": 512,
+   "height": 288,
    "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/09-08.webp",
    "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/09-08.jpg",
    "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/09-08.jpg",
    "link": "https://enragedantelope.github.io/Zeitgeist365/#09-08",
    "credit": "TVmaze",
-   "creditUrl": "https://www.tvmaze.com/episodes/4469/the-goldbergs-1x02-daddy-daughter-day"
+   "creditUrl": "https://www.tvmaze.com/shows/2554/daria"
   },
   {
    "id": "09-08-2",
@@ -42,6 +42,26 @@
    "link": "https://enragedantelope.github.io/Zeitgeist365/#09-08-2",
    "credit": "TVmaze",
    "creditUrl": "https://www.tvmaze.com"
+  },
+  {
+   "id": "09-08-3",
+   "title": "Any Chance of Me Being Cool",
+   "quote": "It was September 8th, 1980-something. School hadn't started yet, but any chance of me being cool was gone.",
+   "show": "The Goldbergs",
+   "where": "Daddy Daughter Day (2013)",
+   "why": "It wasn't a good chance to begin with.",
+   "kind": "said",
+   "main": false,
+   "still": "episode",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/09-08-3.webp",
+   "width": 1280,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/09-08-3.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/09-08-3.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/09-08-3.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#09-08-3",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com/episodes/4469/the-goldbergs-1x02-daddy-daughter-day"
   }
  ]
 }

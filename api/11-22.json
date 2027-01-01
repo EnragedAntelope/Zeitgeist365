@@ -5,23 +5,23 @@
  "options": [
   {
    "id": "11-22",
-   "title": "You're My Grandson",
-   "quote": "It was November 22, 1980-something, and I was gonna learn to dance. / What do you mean you don't know how to dance? You're my grandson.",
-   "show": "The Goldbergs",
-   "where": "You Opened the Door (2014)",
-   "why": "Pops takes this personally.",
+   "title": "There Was No Second Gunman",
+   "quote": "Dallas, November 22nd, 1963. There was no second gunman. Oswald acted alone. / Oh, my God.",
+   "show": "Angel",
+   "where": "The Magic Bullet (2003)",
+   "why": "A conspiracy bookstore owner hears the one theory he was not ready for.",
    "kind": "said",
    "main": true,
    "still": "episode",
    "image": "https://enragedantelope.github.io/Zeitgeist365/img/11-22.webp",
-   "width": 720,
-   "height": 405,
+   "width": 1192,
+   "height": 672,
    "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/11-22.webp",
    "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/11-22.jpg",
    "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/11-22.jpg",
    "link": "https://enragedantelope.github.io/Zeitgeist365/#11-22",
    "credit": "TVmaze",
-   "creditUrl": "https://www.tvmaze.com/episodes/4481/the-goldbergs-1x14-you-opened-the-door"
+   "creditUrl": "https://www.tvmaze.com/episodes/40260/angel-4x19-the-magic-bullet"
   },
   {
    "id": "11-22-2",

@@ -5,23 +5,23 @@
  "options": [
   {
    "id": "10-22",
-   "title": "A Whopping 16K of RAM",
-   "quote": "It was October 22, 1980-something, and I was spending the night with my Apple II Plus. / It had a whopping 16K of RAM.",
-   "show": "The Goldbergs",
-   "where": "Shall We Play a Game? (2014)",
-   "why": "This web page would not fit on it. This sentence might.",
+   "title": "Would You Toss Me the Keys?",
+   "quote": "Weekly activity report and personnel record. 17 October to 22 October, inclusive, 1951... / Radar? Uh, would you toss me the keys to the linen room, please? / Thanks, pal.",
+   "show": "M*A*S*H",
+   "where": "Radar's Report (1973)",
+   "why": "Radar will be leaving that out of the report.",
    "kind": "said",
    "main": true,
    "still": "episode",
    "image": "https://enragedantelope.github.io/Zeitgeist365/img/10-22.webp",
-   "width": 642,
-   "height": 360,
+   "width": 720,
+   "height": 470,
    "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/10-22.webp",
    "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/10-22.jpg",
    "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/10-22.jpg",
    "link": "https://enragedantelope.github.io/Zeitgeist365/#10-22",
    "credit": "TVmaze",
-   "creditUrl": "https://www.tvmaze.com/episodes/13836/the-goldbergs-2x04-shall-we-play-a-game"
+   "creditUrl": "https://www.tvmaze.com/episodes/58534/mash-2x03-radars-report"
   },
   {
    "id": "10-22-2",

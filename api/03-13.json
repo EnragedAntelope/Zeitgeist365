@@ -5,23 +5,23 @@
  "options": [
   {
    "id": "03-13",
-   "title": "Against God's Plan",
-   "quote": "\"Dear Ms. Goldberg, your blending of fish and veal is both upsetting and against God's plan.\" / It was March 13th, 1980-something...",
-   "show": "The Goldbergs",
-   "where": "The Beverly Goldberg Cookbook (2019)",
-   "why": "A rejection letter for the ages. Save the recipe.",
+   "title": "Mom! When's Dinner?",
+   "quote": "He was tried for war crimes and executed on March 13th, 1947. / What's Cindy's connection to a dead war criminal? / Mom! When's dinner?",
+   "show": "Stargirl",
+   "where": "Shiv Part Two (2020)",
+   "why": "In the DC Universe, always look into your classmates' dads.",
    "kind": "said",
    "main": true,
    "still": "episode",
    "image": "https://enragedantelope.github.io/Zeitgeist365/img/03-13.webp",
    "width": 1280,
-   "height": 851,
+   "height": 720,
    "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/03-13.webp",
    "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/03-13.jpg",
    "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/03-13.jpg",
    "link": "https://enragedantelope.github.io/Zeitgeist365/#03-13",
    "credit": "TVmaze",
-   "creditUrl": "https://www.tvmaze.com/episodes/1613348/the-goldbergs-6x18-the-beverly-goldberg-cookbook"
+   "creditUrl": "https://www.tvmaze.com/episodes/1886773/dcs-stargirl-1x08-shiv-part-two"
   },
   {
    "id": "03-13-2",
@@ -42,6 +42,26 @@
    "link": "https://enragedantelope.github.io/Zeitgeist365/#03-13-2",
    "credit": "Morbotron",
    "creditUrl": "https://morbotron.com/caption/S01E08/439564"
+  },
+  {
+   "id": "03-13-3",
+   "title": "Against God's Plan",
+   "quote": "\"Dear Ms. Goldberg, your blending of fish and veal is both upsetting and against God's plan.\" / It was March 13th, 1980-something...",
+   "show": "The Goldbergs",
+   "where": "The Beverly Goldberg Cookbook (2019)",
+   "why": "A rejection letter for the ages. Save the recipe.",
+   "kind": "said",
+   "main": false,
+   "still": "episode",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/03-13-3.webp",
+   "width": 1280,
+   "height": 851,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/03-13-3.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/03-13-3.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/03-13-3.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#03-13-3",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com/episodes/1613348/the-goldbergs-6x18-the-beverly-goldberg-cookbook"
   }
  ]
 }

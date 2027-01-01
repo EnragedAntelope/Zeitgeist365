@@ -5,23 +5,23 @@
  "options": [
   {
    "id": "04-29",
-   "title": "That's Right: The Arcade",
-   "quote": "It was April 29, 1980-something, and Barry and I were strolling into the one place that gave us pure joy... / That's right: the arcade.",
-   "show": "The Goldbergs",
-   "where": "The Age of Darkness (2014)",
-   "why": "Bring quarters. All of them.",
+   "title": "Why on Earth Would I Do That, Sergeant?",
+   "quote": "I'm also arresting you on suspicion of the murder of Tim Messenger on May 1st, of George Merchant on April 29th and of Eve Draper and Martin Blower on April 28th. / Why on earth would I do that, Sergeant? / I'm glad you asked.",
+   "show": "Hot Fuzz",
+   "where": "Edgar Wright (2007)",
+   "why": "Sandford: Village of the Year, and a busy week for accidents.",
    "kind": "said",
    "main": true,
-   "still": "episode",
+   "still": "film",
    "image": "https://enragedantelope.github.io/Zeitgeist365/img/04-29.webp",
-   "width": 1000,
-   "height": 563,
+   "width": 1024,
+   "height": 436,
    "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/04-29.webp",
    "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/04-29.jpg",
    "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/04-29.jpg",
    "link": "https://enragedantelope.github.io/Zeitgeist365/#04-29",
-   "credit": "TVmaze",
-   "creditUrl": "https://www.tvmaze.com/episodes/4488/the-goldbergs-1x21-the-age-of-darkness"
+   "credit": "FilmGrab",
+   "creditUrl": "https://film-grab.com/2014/07/02/hot-fuzz/"
   },
   {
    "id": "04-29-2",

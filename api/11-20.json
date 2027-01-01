@@ -5,23 +5,23 @@
  "options": [
   {
    "id": "11-20",
-   "title": "Nine Straight Days of Turkey",
-   "quote": "It was November 20th, 1990-something, and the William Penn cafeteria was observing a holiday tradition... / Nine straight days of turkey-based dishes?",
-   "show": "Schooled",
-   "where": "Friendsgiving (2019)",
-   "why": "Day six is turkey tetrazzini. Nobody has survived to day seven.",
+   "title": "The Nerve of That Man",
+   "quote": "\"Request the pleasure of your company for a light supper on the 20th of November, 1963...\" / A light supper? / The nerve of that man.",
+   "show": "The Umbrella Academy",
+   "where": "A Light Supper (2020)",
+   "why": "Five days before the end of the world, Dad sends a formal invitation.",
    "kind": "said",
    "main": true,
    "still": "episode",
    "image": "https://enragedantelope.github.io/Zeitgeist365/img/11-20.webp",
-   "width": 726,
-   "height": 434,
+   "width": 1280,
+   "height": 720,
    "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/11-20.webp",
    "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/11-20.jpg",
    "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/11-20.jpg",
    "link": "https://enragedantelope.github.io/Zeitgeist365/#11-20",
    "credit": "TVmaze",
-   "creditUrl": "https://www.tvmaze.com/episodes/1749386/schooled-2x08-friendsgiving"
+   "creditUrl": "https://www.tvmaze.com/episodes/1719977/the-umbrella-academy-2x06-a-light-supper"
   },
   {
    "id": "11-20-2",
@@ -42,6 +42,26 @@
    "link": "https://enragedantelope.github.io/Zeitgeist365/#11-20-2",
    "credit": "TVmaze",
    "creditUrl": "https://www.tvmaze.com"
+  },
+  {
+   "id": "11-20-3",
+   "title": "Nine Straight Days of Turkey",
+   "quote": "It was November 20th, 1990-something, and the William Penn cafeteria was observing a holiday tradition... / Nine straight days of turkey-based dishes?",
+   "show": "Schooled",
+   "where": "Friendsgiving (2019)",
+   "why": "Day six is turkey tetrazzini. Nobody has survived to day seven.",
+   "kind": "said",
+   "main": false,
+   "still": "episode",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/11-20-3.webp",
+   "width": 726,
+   "height": 434,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/11-20-3.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/11-20-3.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/11-20-3.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#11-20-3",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com/episodes/1749386/schooled-2x08-friendsgiving"
   }
  ]
 }

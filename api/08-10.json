@@ -5,23 +5,23 @@
  "options": [
   {
    "id": "08-10",
-   "title": "Tennis Emporium",
-   "quote": "August 10th, one charge: Tennis Emporium.",
-   "show": "How I Met Your Mother",
-   "where": "Where Were We? (2006)",
-   "why": "Five days after P-Funk. Lily is going through something.",
+   "title": "Plastered for Five Weeks",
+   "quote": "By the way, it's not July 4. It's about August 10. / Well, what do you know? I've been plastered for five weeks.",
+   "show": "M*A*S*H",
+   "where": "A Night at Rosie's (1979)",
+   "why": "Happy Fourth of July, belatedly, from Rosie's Bar.",
    "kind": "said",
    "main": true,
-   "still": "",
+   "still": "episode",
    "image": "https://enragedantelope.github.io/Zeitgeist365/img/08-10.webp",
-   "width": 720,
-   "height": 406,
+   "width": 689,
+   "height": 480,
    "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/08-10.webp",
    "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/08-10.jpg",
    "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/08-10.jpg",
    "link": "https://enragedantelope.github.io/Zeitgeist365/#08-10",
-   "credit": "TVQA",
-   "creditUrl": "https://huggingface.co/datasets/Yuxuan0701/tvqa-frames"
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com/episodes/58674/mash-7x23-a-night-at-rosies"
   },
   {
    "id": "08-10-2",
@@ -62,6 +62,26 @@
    "link": "https://enragedantelope.github.io/Zeitgeist365/#08-10-3",
    "credit": "TVmaze",
    "creditUrl": "https://www.tvmaze.com"
+  },
+  {
+   "id": "08-10-4",
+   "title": "Tennis Emporium",
+   "quote": "August 10th, one charge: Tennis Emporium.",
+   "show": "How I Met Your Mother",
+   "where": "Where Were We? (2006)",
+   "why": "Five days after P-Funk. Lily is going through something.",
+   "kind": "said",
+   "main": false,
+   "still": "",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/08-10-4.webp",
+   "width": 720,
+   "height": 406,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/08-10-4.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/08-10-4.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/08-10-4.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#08-10-4",
+   "credit": "TVQA",
+   "creditUrl": "https://huggingface.co/datasets/Yuxuan0701/tvqa-frames"
   }
  ]
 }

@@ -2,11 +2,11 @@
 
 A nerdy TV or movie screenshot for every day of the year, on a retro TV whose living room redecorates itself to match the show.
 
-366 days (February 29 included), 1,046 screenshots. Every day opens on a quote that says the date, shown as a subtitle, from The Simpsons, Futurama, Twin Peaks, The Goldbergs, Friends, Doctor Who and about 150 other shows and films. Where there is more than one such quote, the site picks at random.
+366 days (February 29 included), 1,194 screenshots. Every day opens on a quote that says the date, shown as a subtitle, from The Simpsons, Futurama, Twin Peaks, 30 Rock, Red Dwarf, Star Trek, Fawlty Towers and about 230 other shows and films. The funniest line comes first. Where there is more than one such quote, the site picks at random.
 
 The **Another one** button goes through the rest: what happens in a story that day, what premiered, birthdays, and real (or "real") holidays. That is where most of Star Wars lives, since nobody in that galaxy uses our calendar.
 
-The lines come from subtitles and transcripts. The picture is not always the exact frame: on many days it is a still from elsewhere in the same episode or film, and on a few it is from another episode. The site says so under the picture.
+The lines come from subtitles and transcripts. The picture is not always the exact frame: on many days it is a still from elsewhere in the same episode or film, and on some it is from another episode. For a few lines the episode isn't known, so only the show is named. The site says which under the picture.
 
 ## Put it online
 
@@ -24,7 +24,7 @@ python3 tools/build.py --cards
 python3 -m http.server
 ```
 
-Then open http://localhost:8000. The `--cards` step draws the wallpapers, about 290 MB, which is why they are not in the repository.
+Then open http://localhost:8000. The `--cards` step draws the wallpapers, about 340 MB, which is why they are not in the repository.
 
 ## Use it from other things
 
@@ -55,7 +55,7 @@ Everything lives in `data/screenshots.json`. Each day is a list, and the first e
    - `title`, `show`, `where` (episode or film and year), `why` (the line under the TV) and `credit`
    - `quote`: the subtitle. Use ` / ` for a line break, or leave it empty
    - `kind`: `said`, `canon`, `holiday`, `aired`, `born` or `real`
-   - `still`: leave it out if the picture is the exact moment. Otherwise `episode`, `film` or `show`, for where else the picture is from
+   - `still`: leave it out if the picture is the exact moment. Otherwise `episode`, `film` or `show`, for where else the picture is from, or `series` if you don't know which episode the line is from
    - `"spare": true` on a `said` entry that should not open the day
    - `theme`: which living room. `simpsons`, `starwars`, `twinpeaks`, `futurama`, `trek`, `zone` or `seventies`
    - `"baked": true` if the words are already in the picture, `"clear": true` to put the caption under it instead of over it

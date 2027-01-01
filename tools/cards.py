@@ -44,7 +44,9 @@ def fit(d, text, face, size, width, rows):
 
 def rows(text, least, spare, most):
     """How many lines a quote may take: back-and-forth dialogue needs one per speaker, plus a few for wrapping."""
-    return max(least, min(most, text.count("\n") + 1 + spare + (len(text) > 110)))
+    n = text.count("\n") + 1
+    if n >= most: return n + (max(map(len, text.split("\n"))) > 62)  # a long exchange: every speaker still gets a line
+    return max(least, min(most, n + spare + (len(text) > 110)))
 
 def caption(o):
     face, color, edge, k, caps = STYLE[o["theme"]]; text = (o["quote"] or o["title"]).replace(" / ", "\n")
@@ -66,7 +68,8 @@ def wide(o, date, pic):
     im.paste(pic.resize((w, h), Image.LANCZOS), ((W - w) // 2, (H - h) // 2))
     fd = font("Caprasimo", 58)
     if o.get("baked"): d.text((W // 2, 26), date, font=fd, fill=MUSTARD, anchor="ma", stroke_width=6, stroke_fill="#000"); return im
-    face, color, edge, k, text = caption(o); f, lines = fit(d, text, face, 62 * k, min(w, 1400) * .9, rows(text, 3, 1, 5))
+    face, color, edge, k, text = caption(o); n = rows(text, 3, 1, 5)
+    f, lines = fit(d, text, face, min(62 * k, 350 / n), min(w, 1400) * .9, n)
     top = H - 62 - len(lines) * int(f.size * 1.12)
     d.text((W // 2, top - 74), date, font=fd, fill=MUSTARD, anchor="ma", stroke_width=6, stroke_fill="#000")
     block(d, lines, f, W // 2, top, color, edge, max(4, f.size // 11)); return im

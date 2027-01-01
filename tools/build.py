@@ -13,7 +13,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 MONTHS = "January February March April May June July August September October November December".split()
 KINDS = {"said", "canon", "holiday", "aired", "born", "real"}
-STILLS = {None, "episode", "film", "show"}
+STILLS = {None, "episode", "film", "show", "series"}
 THEMES = {"simpsons", "futurama", "starwars", "twinpeaks", "trek", "zone", "seventies"}
 SITE = json.loads((ROOT / "data/site.json").read_text("utf-8"))
 URL = (os.environ.get("SITE_URL") or SITE["url"]).rstrip("/") + "/"

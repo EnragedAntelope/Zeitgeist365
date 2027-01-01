@@ -5,23 +5,23 @@
  "options": [
   {
    "id": "05-20",
-   "title": "The Quantum Mechanics of Time Travel",
-   "quote": "It was May 20, it was a Thursday. / We stayed up all night in a diner discussing the quantum mechanics of time travel.",
-   "show": "Scorpion",
-   "where": "Plutonium Is Forever (2014)",
-   "why": "First dates, if you're doing them right.",
+   "title": "Heh! I Misspoke.",
+   "quote": "Heh! I misspoke. Yeah, it's May 20? / That is free. / \"End of World,\" May 20th.",
+   "show": "Parks and Recreation",
+   "where": "End of the World (2011)",
+   "why": "The Reasonabilists have to reschedule the end of the world. Again.",
    "kind": "said",
    "main": true,
    "still": "episode",
    "image": "https://enragedantelope.github.io/Zeitgeist365/img/05-20.webp",
-   "width": 642,
-   "height": 360,
+   "width": 1280,
+   "height": 720,
    "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/05-20.webp",
    "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/05-20.jpg",
    "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/05-20.jpg",
    "link": "https://enragedantelope.github.io/Zeitgeist365/#05-20",
    "credit": "TVmaze",
-   "creditUrl": "https://www.tvmaze.com/episodes/6918/scorpion-1x05-plutonium-is-forever"
+   "creditUrl": "https://www.tvmaze.com/episodes/12603/parks-and-recreation-4x06-end-of-the-world"
   },
   {
    "id": "05-20-2",
@@ -82,6 +82,26 @@
    "link": "https://enragedantelope.github.io/Zeitgeist365/#05-20-4",
    "credit": "FilmGrab",
    "creditUrl": "https://film-grab.com/2014/12/24/its-a-wonderful-life/"
+  },
+  {
+   "id": "05-20-5",
+   "title": "The Quantum Mechanics of Time Travel",
+   "quote": "It was May 20, it was a Thursday. / We stayed up all night in a diner discussing the quantum mechanics of time travel.",
+   "show": "Scorpion",
+   "where": "Plutonium Is Forever (2014)",
+   "why": "First dates, if you're doing them right.",
+   "kind": "said",
+   "main": false,
+   "still": "episode",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/05-20-5.webp",
+   "width": 642,
+   "height": 360,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/05-20-5.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/05-20-5.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/05-20-5.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#05-20-5",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com/episodes/6918/scorpion-1x05-plutonium-is-forever"
   }
  ]
 }

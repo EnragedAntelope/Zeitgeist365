@@ -5,23 +5,23 @@
  "options": [
   {
    "id": "12-13",
-   "title": "I Have an Announcement",
-   "quote": "It was December 13, 1980-something, and Erica was back from college for winter break. / I have an announcement.",
-   "show": "The Goldbergs",
-   "where": "We Didn't Start the Fire (2017)",
-   "why": "Sit down. Get snacks.",
+   "title": "Unless You Have a Ouija Board",
+   "quote": "We really need to talk to this guy. / Well, um, he's dead. So unless you have a Ouija board somewhere around here, it might be a bit of a challenge. / ...Looks like he had a fatal heart attack on December 13, 1996.",
+   "show": "Castle",
+   "where": "Hell to Pay (2016)",
+   "why": "Not the strangest request on a case about the Antichrist.",
    "kind": "said",
    "main": true,
    "still": "episode",
    "image": "https://enragedantelope.github.io/Zeitgeist365/img/12-13.webp",
-   "width": 1280,
-   "height": 855,
+   "width": 1000,
+   "height": 563,
    "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/12-13.webp",
    "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/12-13.jpg",
    "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/12-13.jpg",
    "link": "https://enragedantelope.github.io/Zeitgeist365/#12-13",
    "credit": "TVmaze",
-   "creditUrl": "https://www.tvmaze.com/episodes/1359646/the-goldbergs-5x10-we-didnt-start-the-fire"
+   "creditUrl": "https://www.tvmaze.com/episodes/671671/castle-8x21-hell-to-pay"
   },
   {
    "id": "12-13-2",
@@ -42,6 +42,26 @@
    "link": "https://enragedantelope.github.io/Zeitgeist365/#12-13-2",
    "credit": "FilmGrab",
    "creditUrl": "https://film-grab.com/2012/07/10/fargo/"
+  },
+  {
+   "id": "12-13-3",
+   "title": "I Have an Announcement",
+   "quote": "It was December 13, 1980-something, and Erica was back from college for winter break. / I have an announcement.",
+   "show": "The Goldbergs",
+   "where": "We Didn't Start the Fire (2017)",
+   "why": "Sit down. Get snacks.",
+   "kind": "said",
+   "main": false,
+   "still": "episode",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/12-13-3.webp",
+   "width": 1280,
+   "height": 855,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/12-13-3.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/12-13-3.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/12-13-3.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#12-13-3",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com/episodes/1359646/the-goldbergs-5x10-we-didnt-start-the-fire"
   }
  ]
 }

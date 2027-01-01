@@ -5,23 +5,23 @@
  "options": [
   {
    "id": "01-22",
-   "title": "Science Class Gets Interesting",
-   "quote": "It was January 22nd, 1980-something, and for the first time in my life, science class was gonna get interesting.",
-   "show": "The Goldbergs",
-   "where": "Game Night (2020)",
-   "why": "Goggles on, loyal students.",
+   "title": "A Very Special Day",
+   "quote": "Now, it has to be a very special day that no one else celebrates. How about January 22nd? / That's my birthday, Mom. / Really? Oh, well. Okay. November 27th. / That's mine.",
+   "show": "Married... with Children",
+   "where": "Every Bundy Has a Birthday (1992)",
+   "why": "Peg Bundy, mother of two, picks a birthday for a third.",
    "kind": "said",
    "main": true,
    "still": "episode",
    "image": "https://enragedantelope.github.io/Zeitgeist365/img/01-22.webp",
-   "width": 1280,
-   "height": 718,
+   "width": 512,
+   "height": 384,
    "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/01-22.webp",
    "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/01-22.jpg",
    "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/01-22.jpg",
    "link": "https://enragedantelope.github.io/Zeitgeist365/#01-22",
    "credit": "TVmaze",
-   "creditUrl": "https://www.tvmaze.com/episodes/1783802/the-goldbergs-7x12-game-night"
+   "creditUrl": "https://www.tvmaze.com/episodes/45456/married-with-children-7x03-every-bundy-has-a-birthday"
   },
   {
    "id": "01-22-2",

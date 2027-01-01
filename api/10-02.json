@@ -5,23 +5,23 @@
  "options": [
   {
    "id": "10-02",
-   "title": "Damn It, Mice!",
-   "quote": "Damn it, mice! You win again! / It was October 2nd, 1990-something...",
-   "show": "Schooled",
-   "where": "I'll Be There for You (2019)",
-   "why": "...and the school librarian had a zero-tolerance policy for nonsense.",
+   "title": "Long Is Our City Limit Sign",
+   "quote": "I have to be in Danver on October 2nd. It can't take that long. / That's not long. Long is our city limit sign.",
+   "show": "Interstate 60",
+   "where": "Bob Gale (2002)",
+   "why": "A highway that isn't on the map, a town where everyone is a lawyer, and the co-writer of Back to the Future at the wheel.",
    "kind": "said",
    "main": true,
-   "still": "episode",
+   "still": "film",
    "image": "https://enragedantelope.github.io/Zeitgeist365/img/10-02.webp",
-   "width": 1280,
-   "height": 853,
+   "width": 630,
+   "height": 306,
    "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/10-02.webp",
    "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/10-02.jpg",
    "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/10-02.jpg",
    "link": "https://enragedantelope.github.io/Zeitgeist365/#10-02",
-   "credit": "TVmaze",
-   "creditUrl": "https://www.tvmaze.com/episodes/1707978/schooled-2x02-ill-be-there-for-you"
+   "credit": "Internet Archive",
+   "creditUrl": "https://archive.org/details/turner_video_98892"
   },
   {
    "id": "10-02-2",

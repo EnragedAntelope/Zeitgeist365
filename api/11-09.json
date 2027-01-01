@@ -5,23 +5,23 @@
  "options": [
   {
    "id": "11-09",
-   "title": "Birthday: 33",
-   "quote": "November 9. Weight: 138 pounds. Cigarettes: 3. Birthday: 33.",
-   "show": "Bridget Jones's Diary",
-   "where": "Sharon Maguire (2001)",
-   "why": "Happy birthday, Bridget Jones. The soup is supposed to be blue.",
+   "title": "But What Year?",
+   "quote": "What day is it today? / November 9th. / I know this sounds crazy... but what year? / '86.",
+   "show": "Dark",
+   "where": "Gestern und Heute (2017)",
+   "why": "In Winden it is always polite to ask.",
    "kind": "said",
    "main": true,
-   "still": "film",
+   "still": "episode",
    "image": "https://enragedantelope.github.io/Zeitgeist365/img/11-09.webp",
-   "width": 612,
-   "height": 322,
+   "width": 1280,
+   "height": 720,
    "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/11-09.webp",
    "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/11-09.jpg",
    "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/11-09.jpg",
    "link": "https://enragedantelope.github.io/Zeitgeist365/#11-09",
-   "credit": "Internet Archive",
-   "creditUrl": "https://archive.org/details/2001-online-video-cutter.com-2"
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com/episodes/1364595/dark-1x03-gestern-und-heute"
   },
   {
    "id": "11-09-2",

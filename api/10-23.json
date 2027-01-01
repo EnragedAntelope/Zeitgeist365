@@ -34,34 +34,14 @@
    "main": true,
    "still": "film",
    "image": "https://enragedantelope.github.io/Zeitgeist365/img/10-23-2.webp",
-   "width": 913,
-   "height": 688,
+   "width": 769,
+   "height": 434,
    "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/10-23-2.webp",
    "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/10-23-2.jpg",
    "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/10-23-2.jpg",
    "link": "https://enragedantelope.github.io/Zeitgeist365/#10-23-2",
    "credit": "FilmGrab",
    "creditUrl": "https://film-grab.com/2014/07/10/the-grand-budapest-hotel/"
-  },
-  {
-   "id": "10-23-3",
-   "title": "Yeah, Science!",
-   "quote": "Yeah, Mr. White! Yeah, science!",
-   "show": "Breaking Bad",
-   "where": "A No-Rough-Stuff-Type Deal (2008)",
-   "why": "It's Mole Day, 6:02 on 10/23, for Avogadro's 6.02 × 10²³. Respect the chemistry.",
-   "kind": "holiday",
-   "main": false,
-   "still": "",
-   "image": "https://enragedantelope.github.io/Zeitgeist365/img/10-23-3.webp",
-   "width": 1280,
-   "height": 720,
-   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/10-23-3.webp",
-   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/10-23-3.jpg",
-   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/10-23-3.jpg",
-   "link": "https://enragedantelope.github.io/Zeitgeist365/#10-23-3",
-   "credit": "TVmaze",
-   "creditUrl": "https://www.tvmaze.com"
   }
  ]
 }

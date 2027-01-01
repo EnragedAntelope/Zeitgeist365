@@ -26,12 +26,12 @@ DTSTART;VALUE=DATE:20240102
 DTEND;VALUE=DATE:20240103
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:Zoey's Extraordinary Playlist: Head in the Sand
-DESCRIPTION:“So what does that tell you? / That I should bury my head i
- n the sand until at least January 2nd?”\nZoey's Extraordinary Playlist
- \, Zoey's Extraordinary Christmas (2021)\nOfficially\, it's now January 
- 2nd. Unofficially\, nobody will mind if you stay in the sand.\n\nPicture
- : https://enragedantelope.github.io/Zeitgeist365/cards/01-02.jpg
+SUMMARY:Unbreakable Kimmy Schmidt: Great PIN\, Titus
+DESCRIPTION:“My grandmother's birthday\, January 2\, 1934. One-two-thre
+ e-four. / Great PIN\, Titus.”\nUnbreakable Kimmy Schmidt\, TV series\,
+  from 2015\nThe balance turned out to be negative one dollar. The securi
+ ty is not the problem.\n\nPicture: https://enragedantelope.github.io/Zei
+ tgeist365/cards/01-02.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#01-02
 END:VEVENT
 BEGIN:VEVENT
@@ -56,13 +56,13 @@ DTSTART;VALUE=DATE:20240104
 DTEND;VALUE=DATE:20240105
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:Awkwafina Is Nora from Queens: National Spaghetti Day
-DESCRIPTION:“Uh\, is it National Spaghetti Day? / No\, wait. That's Jan
- uary the fourth. / No\, Grandma\, today is when I get my car outta impou
- nd.”\nAwkwafina Is Nora from Queens\, Savage Valley (2020)\nNational S
- paghetti Day really is January 4. Celebrate responsibly. Bring a fork.\n
- \nPicture: https://enragedantelope.github.io/Zeitgeist365/cards/01-04.jp
- g
+SUMMARY:Superstore: The Kelly Incident
+DESCRIPTION:“Hey\, Sandra\, do you remember any time that Amy was lashi
+ ng out at Kelly? / January 4th\, you said\, "Kelly\, I assume you've bee
+ n to a monster truck rally."”\nSuperstore\, TV series\, from 2015\nSan
+ dra remembers everything. Nobody asked her to write it down. She wrote i
+ t down.\n\nPicture: https://enragedantelope.github.io/Zeitgeist365/cards
+ /01-04.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#01-04
 END:VEVENT
 BEGIN:VEVENT
@@ -181,11 +181,12 @@ DTSTART;VALUE=DATE:20240112
 DTEND;VALUE=DATE:20240113
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:New Girl: The Night of January 12
-DESCRIPTION:“My question is about the night of January 12. / Wait\, wha
- t? No\, no\, no. No\, no.”\nNew Girl\, Lillypads (2018)\nThat is a col
- d case and Nick won't be discussing it any further.\n\nPicture: https://
- enragedantelope.github.io/Zeitgeist365/cards/01-12.jpg
+SUMMARY:Superstore: Two People Is Not a Lot of People
+DESCRIPTION:“January 12th\, you said\, "Two people saying you look like
+  Reese Witherspoon is not a lot of people." / Okay\, we got it. Thanks\,
+  Sandra.”\nSuperstore\, TV series\, from 2015\nShe has more. She alway
+ s has more.\n\nPicture: https://enragedantelope.github.io/Zeitgeist365/c
+ ards/01-12.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#01-12
 END:VEVENT
 BEGIN:VEVENT
@@ -195,12 +196,13 @@ DTSTART;VALUE=DATE:20240113
 DTEND;VALUE=DATE:20240114
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:30 Rock: 13-13-13
-DESCRIPTION:“The movie is being directed by Michael Ba... io\, Scott Ba
- io's uncle. / It comes out 13-13-13\, which is January 13th\, 2014.”\n
- 30 Rock\, TV series\, from 2006\nThere is no thirteenth month. There is 
- no Michael Baio. There may be no movie.\n\nPicture: https://enragedantel
- ope.github.io/Zeitgeist365/cards/01-13.jpg
+SUMMARY:Star Trek: Enterprise: Mirror Universe Show and Tell
+DESCRIPTION:“Captain's Starlog\, January 13\, 2155. / Major Reed and th
+ e doctor have asked for a few minutes to show me their latest project. /
+  The Booth will be far more effective...”\nStar Trek: Enterprise\, In 
+ a Mirror\, Darkly (1) (2005)\nIn the evil universe\, even the quarterly 
+ project update comes with screaming.\n\nPicture: https://enragedantelope
+ .github.io/Zeitgeist365/cards/01-13.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#01-13
 END:VEVENT
 BEGIN:VEVENT
@@ -225,12 +227,13 @@ DTSTART;VALUE=DATE:20240115
 DTEND;VALUE=DATE:20240116
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:Friends: We'll See You Then!
-DESCRIPTION:“We are interesting\, funny people with good questions. / J
- anuary 15? / We'll see you then!”\nFriends\, The One With the Videotap
- e (2001)\nMonica and Chandler discover that making new couple friends ta
- kes about three months.\n\nPicture: https://enragedantelope.github.io/Ze
- itgeist365/cards/01-15.jpg
+SUMMARY:3rd Rock from the Sun: Operation: Framed Photo
+DESCRIPTION:“High commander's log\, January 15. Gabriella has given me 
+ a photo of her. / I'm trying to determine which angle will be most visib
+ le to Dr. Albright.”\n3rd Rock from the Sun\, TV series\, from 1996\nD
+ ick Solomon crossed a galaxy to study humans. He has learned how to be p
+ etty.\n\nPicture: https://enragedantelope.github.io/Zeitgeist365/cards/0
+ 1-15.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#01-15
 END:VEVENT
 BEGIN:VEVENT
@@ -240,12 +243,13 @@ DTSTART;VALUE=DATE:20240116
 DTEND;VALUE=DATE:20240117
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:DC's Legends of Tomorrow: Trapped in 1969
-DESCRIPTION:“Legends\, we got dropped through time from 2017 and are no
- w trapped in the past. / The day is January 16th\, 1969.”\nDC's Legend
- s of Tomorrow\, Daddy Darhkest (2018)\nGood news: the music is about to 
- get great.\n\nPicture: https://enragedantelope.github.io/Zeitgeist365/ca
- rds/01-16.jpg
+SUMMARY:Ed: Captain Tubby
+DESCRIPTION:“January 10\, I ate a Pop-Tart. Steve flushes my best pair 
+ of dress socks down the toilet. / January 16... I eat a slice of pizza. 
+ Steve spray-paints the words "Captain Tubby" on my front door.”\nEd\, 
+ TV series\, from 2000\nThe diet has a sponsor. The sponsor has a spray c
+ an.\n\nPicture: https://enragedantelope.github.io/Zeitgeist365/cards/01-
+ 16.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#01-16
 END:VEVENT
 BEGIN:VEVENT
@@ -286,11 +290,13 @@ DTSTART;VALUE=DATE:20240119
 DTEND;VALUE=DATE:20240120
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:Unforgettable: How Could I Forget?
-DESCRIPTION:“Yeah\, how could I forget? / January 19\, 2004. It was Mon
- day.”\nUnforgettable\, Memory Kings (2013)\nCarrie Wells remembers eve
- ry day of her life. You can't remember where you left your phone.\n\nPic
- ture: https://enragedantelope.github.io/Zeitgeist365/cards/01-19.jpg
+SUMMARY:Rowan & Martin's Laugh-In: The Other Days Are Just Reruns
+DESCRIPTION:“How can he have a birthday on all those dates? / He was bo
+ rn January 19th on my mother's show\, and the other days are just reruns
+ .”\nRowan & Martin's Laugh-In\, TV series\, from 1967\nLucie Arnaz on 
+ her brother Desi Jr.\, who was born January 19\, 1953\, the same day Luc
+ y Ricardo had her baby on I Love Lucy.\n\nPicture: https://enragedantelo
+ pe.github.io/Zeitgeist365/cards/01-19.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#01-19
 END:VEVENT
 BEGIN:VEVENT
@@ -300,12 +306,11 @@ DTSTART;VALUE=DATE:20240120
 DTEND;VALUE=DATE:20240121
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:The West Wing: Just the Inauguration
-DESCRIPTION:“January 20. / The President is giving two speeches on the 
- 20th? / No\, just the Inauguration.”\nThe West Wing\, Arctic Radar (20
- 02)\nInauguration Day has been January 20 since 1937. One speech is plen
- ty.\n\nPicture: https://enragedantelope.github.io/Zeitgeist365/cards/01-
- 20.jpg
+SUMMARY:Superstore: They Teach You That at Pageant School?
+DESCRIPTION:“January 20th\, you said\, "Wow\, did they teach you that a
+ t pageant school?"”\nSuperstore\, TV series\, from 2015\nEntry one of 
+ two. Come back tomorrow.\n\nPicture: https://enragedantelope.github.io/Z
+ eitgeist365/cards/01-20.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#01-20
 END:VEVENT
 BEGIN:VEVENT
@@ -315,13 +320,11 @@ DTSTART;VALUE=DATE:20240121
 DTEND;VALUE=DATE:20240122
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:Watchmen: Instructions\, to the Letter
-DESCRIPTION:“Assuming my instructions have been followed to the letter\
- , today is January 21st\, 1993\, and you were just inaugurated.”\nWatc
- hmen\, Little Fear of Lightning (2019)\nAdrian Veidt pre-recorded his co
- ngratulations for President Robert Redford in 1985. It's called planning
-  ahead.\n\nPicture: https://enragedantelope.github.io/Zeitgeist365/cards
- /01-21.jpg
+SUMMARY:Superstore: They Teach You That at Pageant School? (Again)
+DESCRIPTION:“January 21st\, you said\, "Wow\, did they teach you that a
+ t pageant school?"”\nSuperstore\, TV series\, from 2015\nYes\, the sam
+ e insult two days running. Sandra logged both.\n\nPicture: https://enrag
+ edantelope.github.io/Zeitgeist365/cards/01-21.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#01-21
 END:VEVENT
 BEGIN:VEVENT
@@ -347,11 +350,13 @@ DTSTART;VALUE=DATE:20240123
 DTEND;VALUE=DATE:20240124
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:Schooled: The Bell Choir Is on Fire
-DESCRIPTION:“It was January 23rd\, 1990-something\, and the school bell
-  choir was on fire.”\nSchooled\, Tamagotchis and Bells (2019)\nNot lit
- erally. Ding dong.\n\nPicture: https://enragedantelope.github.io/Zeitgei
- st365/cards/01-23.jpg
+SUMMARY:Everybody Loves Raymond: Ladies\, Am I Right?
+DESCRIPTION:“Lots of people don't know Gus was actually born Gustafavio
+ ... Beiperceilu. / He was born January 23\, 1902. That would make him\, 
+ what? Aquarius. / He was 10 pounds 6 ounces. Wow! That's big. Ladies\, a
+ m I right?”\nEverybody Loves Raymond\, I Wish I Were Gus (1996)\nRay g
+ ives the eulogy. Ray should not have given the eulogy.\n\nPicture: https
+ ://enragedantelope.github.io/Zeitgeist365/cards/01-23.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#01-23
 END:VEVENT
 BEGIN:VEVENT
@@ -391,12 +396,12 @@ DTSTART;VALUE=DATE:20240126
 DTEND;VALUE=DATE:20240127
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:Gossip Girl: Gossip Girl Day
-DESCRIPTION:“I\, Michael R. Bloomberg\, mayor of the city of New York\,
-  do hereby proclaim Thursday\, January 26th\, 2012\, as "Gossip Girl" Da
- y.”\nGossip Girl\, A Big Farewell and XOXO (2012)\nThe mayor of New Yo
- rk really did this. XOXO\, City Hall.\n\nPicture: https://enragedantelop
- e.github.io/Zeitgeist365/cards/01-26.jpg
+SUMMARY:Wellington Paranormal: Only the Real Minogue
+DESCRIPTION:“When's your mum's birthday? / January 25th. / January 26. 
+ / It's 26. / January 26. / Only the real Minogue would forget his own mu
+ m's birthday.”\nWellington Paranormal\, Series 2\, Episode 4 (2019)\nH
+ ow to spot an impostor: he gets it right.\n\nPicture: https://enragedant
+ elope.github.io/Zeitgeist365/cards/01-26.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#01-26
 END:VEVENT
 BEGIN:VEVENT
@@ -421,11 +426,12 @@ DTSTART;VALUE=DATE:20240128
 DTEND;VALUE=DATE:20240129
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:mixed-ish: My First Mixtape
-DESCRIPTION:“My first mixtape: January 28\, 1986. / If you think I'm cr
- azy for remembering the exact date...”\nmixed-ish\, When Doves Cry (20
- 20)\n...side A was mostly the DJ talking over the intro.\n\nPicture: htt
- ps://enragedantelope.github.io/Zeitgeist365/cards/01-28.jpg
+SUMMARY:Family Matters: Your Wife and Your Pants
+DESCRIPTION:“It happened 16 years ago\, on January 28\, 1974. / My birt
+ hday? / Well\, it wasn't supposed to be. / Carl! You're forgetting two t
+ hings: your wife and your pants.”\nFamily Matters\, Son (1991)\nEddie 
+ Winslow arrives in a snowstorm. His father arrives in a panic.\n\nPictur
+ e: https://enragedantelope.github.io/Zeitgeist365/cards/01-28.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#01-28
 END:VEVENT
 BEGIN:VEVENT
@@ -525,12 +531,11 @@ DTSTART;VALUE=DATE:20240204
 DTEND;VALUE=DATE:20240205
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:Doctor Who: The Last Great Frost Fair
-DESCRIPTION:“1814\, February the 4th. / Hang on! Why aren't we home? Ca
- n't you steer this thing?”\nDoctor Who\, Thin Ice (2017)\nLondon's las
- t Thames frost fair really was held in the first days of February 1814. 
- They walked an elephant across the ice.\n\nPicture: https://enragedantel
- ope.github.io/Zeitgeist365/cards/02-04.jpg
+SUMMARY:Superstore: Unseasonably Warm
+DESCRIPTION:“Do you remember your first period? / February 4th\, 2003. 
+ It was a Tuesday. Unseasonably warm.”\nSuperstore\, TV series\, from 2
+ 015\nAnd now the weather.\n\nPicture: https://enragedantelope.github.io/
+ Zeitgeist365/cards/02-04.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#02-04
 END:VEVENT
 BEGIN:VEVENT
@@ -540,12 +545,13 @@ DTSTART;VALUE=DATE:20240205
 DTEND;VALUE=DATE:20240206
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:How I Met Your Mother: She Lingered
-DESCRIPTION:“What do you mean she lingered? / February 5\, 1998.”\nHo
- w I Met Your Mother\, Sorry\, Bro (2009)\nLily was painting. Karen walke
- d in\, said sorry\, and took her sweet time leaving. Eleven years later\
- , still mad.\n\nPicture: https://enragedantelope.github.io/Zeitgeist365/
- cards/02-05.jpg
+SUMMARY:Serial Mom: Damn These Gnats!
+DESCRIPTION:“MasterCard reference number 7876\, dated February fifth. /
+  This is ridiculous! / Doctor Sutphin\, is your wife mental? / Damn thes
+ e gnats!”\nSerial Mom\, John Waters (1994)\nBeverly Sutphin is a lovel
+ y neighbor. Rewind your tapes\, recycle\, and wear the right shoes for t
+ he season.\n\nPicture: https://enragedantelope.github.io/Zeitgeist365/ca
+ rds/02-05.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#02-05
 END:VEVENT
 BEGIN:VEVENT
@@ -601,12 +607,13 @@ DTSTART;VALUE=DATE:20240209
 DTEND;VALUE=DATE:20240210
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:Star Trek: Enterprise: Not Sharing It with Me
-DESCRIPTION:“Captain's starlog\, February 9\, 2152. / Ambassador V'Lar 
- says there's a good reason for doing so\, though she's certainly not sha
- ring it with me.”\nStar Trek: Enterprise\, Fallen Hero (2002)\nDear St
- arfleet: the Vulcans are being Vulcans again.\n\nPicture: https://enrage
- dantelope.github.io/Zeitgeist365/cards/02-09.jpg
+SUMMARY:The Jeffersons: Bingo Night at the Church
+DESCRIPTION:“You haven't spoken for 25 years? / Not since Friday\, Febr
+ uary the 9th\, 1951. / How can you remember it was a Friday? / That's bi
+ ngo night at the church. And that's what the fight was all about.”\nTh
+ e Jeffersons\, TV series\, from 1975\nFebruary 9\, 1951 really was a Fri
+ day. The grudge checks out.\n\nPicture: https://enragedantelope.github.i
+ o/Zeitgeist365/cards/02-09.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#02-09
 END:VEVENT
 BEGIN:VEVENT
@@ -616,13 +623,12 @@ DTSTART;VALUE=DATE:20240210
 DTEND;VALUE=DATE:20240211
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:Horrible Histories: Yes\, Why Not?
-DESCRIPTION:“Oh\, that is what I was going to say\, but\, er... Yes\, w
- hy not? / 10th February\, 1840\, the happy day.”\nHorrible Histories\,
-  Measly Middle Ages (2009)\nQueen Victoria married Prince Albert on Febr
- uary 10\, 1840. She had to do the proposing. He wasn't allowed to ask.\n
- \nPicture: https://enragedantelope.github.io/Zeitgeist365/cards/02-10.jp
- g
+SUMMARY:The Vicar of Dibley: After Christmas?
+DESCRIPTION:“We've agreed the date of the first full meeting. / And whe
+ n's that gonna be then? / February 10th. / Next year? / Yes. / After Chr
+ istmas? / ...Yes.”\nThe Vicar of Dibley\, Winter (1999)\nThey are plan
+ ning the Christmas play.\n\nPicture: https://enragedantelope.github.io/Z
+ eitgeist365/cards/02-10.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#02-10
 END:VEVENT
 BEGIN:VEVENT
@@ -632,11 +638,12 @@ DTSTART;VALUE=DATE:20240211
 DTEND;VALUE=DATE:20240212
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:Man with a Plan: Is That Right\, Lowell?
-DESCRIPTION:“February 11\, huh? Is that right\, Lowell? / I don't know\
- , is it\, Adam?”\nMan with a Plan\, The Intervention(s) (2019)\nThe su
- rest way to lose a birthday quiz is for the birthday boy not to know.\n\
- nPicture: https://enragedantelope.github.io/Zeitgeist365/cards/02-11.jpg
+SUMMARY:The Umbrella Academy: From the Shoulders Down
+DESCRIPTION:“He's pretty my type\, but I'd have to see him from the sho
+ ulders down. / The date\, you idiot. / Oh\, yeah. February 11\, 1960?”
+ \nThe Umbrella Academy\, Right Back Where We Started (2020)\nKlaus is ha
+ nded a newspaper and asked one question.\n\nPicture: https://enragedante
+ lope.github.io/Zeitgeist365/cards/02-11.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#02-11
 END:VEVENT
 BEGIN:VEVENT
@@ -646,13 +653,12 @@ DTSTART;VALUE=DATE:20240212
 DTEND;VALUE=DATE:20240213
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:Bill & Ted's Excellent Adventure: What's Your Birthday\, Mr. Linc
- oln?
-DESCRIPTION:“What's your birthday\, Mr. Lincoln? / February 12th\, 1809
- .”\nBill & Ted's Excellent Adventure\, Stephen Herek (1989)\nBorn Febr
- uary 12\, 1809. Booked at the San Dimas police station\, 1988. Be excell
- ent to each other.\n\nPicture: https://enragedantelope.github.io/Zeitgei
- st365/cards/02-12.jpg
+SUMMARY:The Golden Girls: It Even Had Feet Sewn In
+DESCRIPTION:“My wedding was outdoors. February 12th. I'll never forget 
+ it. / I wore the most beautiful white flannel wedding gown. It even had 
+ feet sewn in.”\nThe Golden Girls\, TV series\, from 1985\nRose Nylund\
+ , from Minnesota.\n\nPicture: https://enragedantelope.github.io/Zeitgeis
+ t365/cards/02-12.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#02-12
 END:VEVENT
 BEGIN:VEVENT
@@ -724,12 +730,12 @@ DTSTART;VALUE=DATE:20240217
 DTEND;VALUE=DATE:20240218
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:Halt and Catch Fire: Same Address
-DESCRIPTION:“Same address that I lived at on February 17\, 1985\, and J
- anuary 27\, 1985\, and May 1\, 1985\, and every other date that you've a
- sked me about.”\nHalt and Catch Fire\, One Way or Another (2016)\nDepo
- sitions: where time goes to die.\n\nPicture: https://enragedantelope.git
- hub.io/Zeitgeist365/cards/02-17.jpg
+SUMMARY:Seven Samurai: You Don't Look Thirteen!
+DESCRIPTION:“Born on February 17\, the 2nd year of Tensho. / What's so 
+ funny? / You don't look thirteen!”\nSeven Samurai\, Akira Kurosawa (19
+ 54)\nKikuchiyo brought a family tree to prove he's a samurai. He can't r
+ ead it\, and it isn't his.\n\nPicture: https://enragedantelope.github.io
+ /Zeitgeist365/cards/02-17.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#02-17
 END:VEVENT
 BEGIN:VEVENT
@@ -739,12 +745,13 @@ DTSTART;VALUE=DATE:20240218
 DTEND;VALUE=DATE:20240219
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:Star Trek: Enterprise: We Finally Made It to Risa
-DESCRIPTION:“Captain's personal log\, February 18\, 2152... We've final
- ly made it to Risa. / With any luck\, this'll be my last log entry for t
- he next two days.”\nStar Trek: Enterprise\, Two Days and Two Nights (2
- 002)\nOut of office. For urgent matters\, contact the Vulcan.\n\nPicture
- : https://enragedantelope.github.io/Zeitgeist365/cards/02-18.jpg
+SUMMARY:Married... with Children: The Encore Showing
+DESCRIPTION:“And that's the conclusion of the classic western Hondo. / 
+ Join us February 18\, 2011 for the encore showing of... / Well\, I might
+  have missed Hondo\, but at least I stood up for what I believed in.”\
+ nMarried... with Children\, Assault and Batteries (1994)\nThis aired in 
+ May 1994. Al Bundy has to wait almost seventeen years for the rerun.\n\n
+ Picture: https://enragedantelope.github.io/Zeitgeist365/cards/02-18.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#02-18
 END:VEVENT
 BEGIN:VEVENT
@@ -754,12 +761,12 @@ DTSTART;VALUE=DATE:20240219
 DTEND;VALUE=DATE:20240220
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:About a Boy: Chief Editor of Sriracha
-DESCRIPTION:“As the chief editor of Sriracha's Wikipedia page\, I can h
- elp with that. / The last known concert appearance by Sriracha was Febru
- ary 19th\, 2005.”\nAbout a Boy\, About a Christmas Carol (2014)\n[cita
- tion needed]\n\nPicture: https://enragedantelope.github.io/Zeitgeist365/
- cards/02-19.jpg
+SUMMARY:Batwoman: Favorite Soup?
+DESCRIPTION:“When's his birthday? / February 19. / Middle name? / Trick
+  question. Doesn't have one. / Favorite soup? / Is it weird that you kno
+ w that?”\nBatwoman\, Pilot (2019)\nYes\, Luke. It's a little weird tha
+ t you know Bruce Wayne's favorite soup.\n\nPicture: https://enragedantel
+ ope.github.io/Zeitgeist365/cards/02-19.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#02-19
 END:VEVENT
 BEGIN:VEVENT
@@ -802,8 +809,8 @@ TRANSP:TRANSPARENT
 SUMMARY:Hot Fuzz: What Year? Every Year.
 DESCRIPTION:“When's your birthday? / 22nd of February. / What year? / E
  very year.”\nHot Fuzz\, Edgar Wright (2007)\nSergeant Angel has been i
- n the pub for ninety seconds and it's already empty.\n\nPicture: https:/
- /enragedantelope.github.io/Zeitgeist365/cards/02-22.jpg
+ n town for about ten minutes and is already checking birthdays.\n\nPictu
+ re: https://enragedantelope.github.io/Zeitgeist365/cards/02-22.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#02-22
 END:VEVENT
 BEGIN:VEVENT
@@ -861,9 +868,9 @@ SUMMARY:Red Dwarf: The Aforementioned Rimmer
 DESCRIPTION:“...on February 26th at 0800\, engaged in conversation with
   Rimmer\, Arnold. / For crying out loud\, Rimmer! / The outcome was a pr
  oposal to cook the aforementioned Rimmer breakfast.”\nRed Dwarf\, Stas
- is Leak (1988)\nIt was a mushroom breakfast. They were not that kind of 
- mushroom.\n\nPicture: https://enragedantelope.github.io/Zeitgeist365/car
- ds/02-26.jpg
+ is Leak (1988)\nRimmer has filed a formal complaint about breakfast. The
+  word "aforementioned" is doing a lot of work.\n\nPicture: https://enrag
+ edantelope.github.io/Zeitgeist365/cards/02-26.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#02-26
 END:VEVENT
 BEGIN:VEVENT
@@ -888,12 +895,13 @@ DTSTART;VALUE=DATE:20240228
 DTEND;VALUE=DATE:20240229
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:Lois & Clark: The New Adventures of Superman: Close. '66.
-DESCRIPTION:“You're a... Pisces\, right? / Good guess. Yeah. February 2
- 8th. / 1965? / Close. '66. / You're not planning on sending him back to 
- second grade?”\nLois & Clark: The New Adventures of Superman\, Never o
- n Sunday (1996)\nClark Kent's birthday\, at least in this universe.\n\nP
- icture: https://enragedantelope.github.io/Zeitgeist365/cards/02-28.jpg
+SUMMARY:Ghost Stories: Leo\, I Have No Idea
+DESCRIPTION:“Hey\, wait. February 28th\, a headless horse ghost went on
+  a rampage... / How does this help? / Leo\, I have no idea. So far this 
+ episode hasn't made any sense.”\nGhost Stories\, TV series\, from 2000
+ \nThe English dub threw out the script and told the cast to have fun. It
+  shows.\n\nPicture: https://enragedantelope.github.io/Zeitgeist365/cards
+ /02-28.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#02-28
 END:VEVENT
 BEGIN:VEVENT
@@ -960,12 +968,12 @@ DTSTART;VALUE=DATE:20240304
 DTEND;VALUE=DATE:20240305
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:Doctor Who: Something Very Wrong Here
-DESCRIPTION:“March the fourth\, 1215. / So? / There's something very wr
- ong here.”\nDoctor Who\, The King's Demons\, Part Two (1983)\nKing Joh
- n can't be at the castle and in London on the same day. Unless one of th
- em is a robot. Reader\, one of them is a robot.\n\nPicture: https://enra
- gedantelope.github.io/Zeitgeist365/cards/03-04.jpg
+SUMMARY:The Office: To Keep Secrets from My Computer
+DESCRIPTION:“March... 4th. Michael came up with golden ticket idea to g
+ ive five customers 10% off for one year. / Why do you have a diary? / To
+  keep secrets from my computer.”\nThe Office\, Golden Ticket (2009)\nD
+ wight Schrute\, information security.\n\nPicture: https://enragedantelop
+ e.github.io/Zeitgeist365/cards/03-04.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#03-04
 END:VEVENT
 BEGIN:VEVENT
@@ -1005,13 +1013,12 @@ DTSTART;VALUE=DATE:20240307
 DTEND;VALUE=DATE:20240308
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:NewsRadio: 1\,248\,500
-DESCRIPTION:“What was your best score? / 1\,248\,500. March 7th\, 1983.
-  / One... 1.2 million? Wow! Is that good? / Yeah. Wisconsin offers very 
- few distractions for a... pale\, friendless virgin.”\nNewsRadio\, Arca
- de (1996)\nDave Nelson was a Stargate Defender legend. Stargate Defender
-  does not care that he has a job now.\n\nPicture: https://enragedantelop
- e.github.io/Zeitgeist365/cards/03-07.jpg
+SUMMARY:Twin Peaks: Second Session
+DESCRIPTION:“Donna Hayward. March 7th\, Tuesday. Second session. / Dear
+  diary... This is from a long time ago. Is that okay?”\nTwin Peaks\, T
+ he Orchid's Curse (1990)\nHarold Smith collects other people's stories\,
+  grows orchids\, and does not go outside.\n\nPicture: https://enragedant
+ elope.github.io/Zeitgeist365/cards/03-07.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#03-07
 END:VEVENT
 BEGIN:VEVENT
@@ -1050,13 +1057,13 @@ DTSTART;VALUE=DATE:20240310
 DTEND;VALUE=DATE:20240311
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:The Big Bang Theory: Bell Calls for Watson
-DESCRIPTION:“Okay. I am setting the dials for March 10th\, 1876. / Good
-  choice. Alexander Graham Bell invents the telephone and calls for Watso
- n.”\nThe Big Bang Theory\, The Nerdvana Annihilation (2008)\nMarch 10\
- , 1876: "Mr. Watson\, come here. I want to see you." The first phone cal
- l was basically a text that said "k come here."\n\nPicture: https://enra
- gedantelope.github.io/Zeitgeist365/cards/03-10.jpg
+SUMMARY:Arthur: No Wonder I Feel So Refreshed
+DESCRIPTION:“This landing craft is 200 years old. / It is? Then what's 
+ the date? / March 10\, 2203\, of course. / You mean I've been asleep for
+  200 years? / Ah\, no wonder I feel so refreshed.”\nArthur\, The World
+  of Tomorrow (2002)\nThe sign says World of Yesterday. He's not happy ab
+ out the sign.\n\nPicture: https://enragedantelope.github.io/Zeitgeist365
+ /cards/03-10.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#03-10
 END:VEVENT
 BEGIN:VEVENT
@@ -1066,11 +1073,12 @@ DTSTART;VALUE=DATE:20240311
 DTEND;VALUE=DATE:20240312
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:Mom: You Made My Nana a Mule?
-DESCRIPTION:“March 11\, 1978. Your grandmother got arrested at the airp
- ort carrying a bag of my weed. / You made my nana a mule?”\nMom\, Soap
- y Eyes and a Clean Slate (2014)\nBonnie's amends\, continued.\n\nPicture
- : https://enragedantelope.github.io/Zeitgeist365/cards/03-11.jpg
+SUMMARY:Ed: Boo-Yah! Exactly.
+DESCRIPTION:“When can we stop being friends and start being\, you know\
+ , um...? / Boo-yah! / Boo-yah! Exactly. / March 11? That sound good?”\
+ nEd\, Just Friends (2000)\nEd Stevens would like to put romance in the c
+ alendar.\n\nPicture: https://enragedantelope.github.io/Zeitgeist365/card
+ s/03-11.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#03-11
 END:VEVENT
 BEGIN:VEVENT
@@ -1080,11 +1088,11 @@ DTSTART;VALUE=DATE:20240312
 DTEND;VALUE=DATE:20240313
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:The Simpsons: The Events of March 12th
-DESCRIPTION:“Mrs. Simpson\, please walk us through the events of March 
- 12th.”\nThe Simpsons\, Convenience Airways (2024)\nGet your alibi stra
- ight before midnight.\n\nPicture: https://enragedantelope.github.io/Zeit
- geist365/cards/03-12.jpg
+SUMMARY:Brooklyn Nine-Nine: And You Never Will Be
+DESCRIPTION:“...except March 12th. Still not sure where Rosa was. / And
+  you never will be.”\nBrooklyn Nine-Nine\, Crime and Punishment (2017)
+ \nShe was at a La La Land sing-along. She will deny this.\n\nPicture: ht
+ tps://enragedantelope.github.io/Zeitgeist365/cards/03-12.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#03-12
 END:VEVENT
 BEGIN:VEVENT
@@ -1094,12 +1102,13 @@ DTSTART;VALUE=DATE:20240313
 DTEND;VALUE=DATE:20240314
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:Stargirl: Mom! When's Dinner?
-DESCRIPTION:“He was tried for war crimes and executed on March 13th\, 1
- 947. / What's Cindy's connection to a dead war criminal? / Mom! When's d
- inner?”\nStargirl\, Shiv Part Two (2020)\nIn the DC Universe\, always 
- look into your classmates' dads.\n\nPicture: https://enragedantelope.git
- hub.io/Zeitgeist365/cards/03-13.jpg
+SUMMARY:Brooklyn Nine-Nine: High-Grade Pre-Test Freak-Out
+DESCRIPTION:“You're having a high-grade pre-test freak-out. I've been t
+ here. March 13\, 2001. AP Calc test... / Ames\, I hate to cut you off\, 
+ but we all know where this story's going.”\nBrooklyn Nine-Nine\, Cinco
+  de Mayo (2019)\nAmy Santiago has a story for every test. They end the s
+ ame way.\n\nPicture: https://enragedantelope.github.io/Zeitgeist365/card
+ s/03-13.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#03-13
 END:VEVENT
 BEGIN:VEVENT
@@ -1109,12 +1118,12 @@ DTSTART;VALUE=DATE:20240314
 DTEND;VALUE=DATE:20240315
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:The SpongeBob SquarePants Movie: The Day That Krabs Fries
-DESCRIPTION:“Well\, Krabs\, you know what today is? Sorry about this\, 
- calendar. / March 14. / Wait\, that's not right. It should say "The day 
- that Krabs fries."”\nThe SpongeBob SquarePants Movie\, Stephen Hillenb
- urg (2004)\nPlankton rehearsed this.\n\nPicture: https://enragedantelope
- .github.io/Zeitgeist365/cards/03-14.jpg
+SUMMARY:Superstore: We'll Never Have Another March 14th
+DESCRIPTION:“I just really thought that we could have a day where nothi
+ ng went wrong. / You mean like March 14th? / We're never gonna have anot
+ her March 14th. Just be grateful you were alive to see one.”\nSupersto
+ re\, TV series\, from 2015\nWell\, here it is. Be grateful.\n\nPicture: 
+ https://enragedantelope.github.io/Zeitgeist365/cards/03-14.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#03-14
 END:VEVENT
 BEGIN:VEVENT
@@ -1138,13 +1147,12 @@ DTSTART;VALUE=DATE:20240316
 DTEND;VALUE=DATE:20240317
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:Brooklyn Nine-Nine: My Friend Rosa\, Who Went Skydiving Once
-DESCRIPTION:“How's your mom enjoying the new phone you got her for her 
- birthday on March 16th? / Dude\, stop saying random facts to try to prov
- e you know me. / I'm simply making small talk with my friend Rosa\, who 
- went skydiving once.”\nBrooklyn Nine-Nine\, The Party (2014)\nCharles 
- Boyle is good at friendship.\n\nPicture: https://enragedantelope.github.
- io/Zeitgeist365/cards/03-16.jpg
+SUMMARY:South Park: A Big\, Happy Gathering at Build-A-Bear
+DESCRIPTION:“March 16th! That's how long it's been! / It was supposed t
+ o be a party! A big\, happy gathering at Build-A-Bear to celebrate me be
+ ing a big boy at the dentist!”\nSouth Park\, The Pandemic Special (202
+ 0)\nPoor Butters. He was so brave at the dentist.\n\nPicture: https://en
+ ragedantelope.github.io/Zeitgeist365/cards/03-16.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#03-16
 END:VEVENT
 BEGIN:VEVENT
@@ -1213,12 +1221,12 @@ DTSTART;VALUE=DATE:20240321
 DTEND;VALUE=DATE:20240322
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:Groundhog Day: I'm Predicting March 21
-DESCRIPTION:“Do you think it will be an early spring? / I'm predicting 
- March 21. / Good guess. I think that actually is the first day of spring
- .”\nGroundhog Day\, Harold Ramis (1993)\nPhil Connors\, professional w
- eatherman.\n\nPicture: https://enragedantelope.github.io/Zeitgeist365/ca
- rds/03-21.jpg
+SUMMARY:Seinfeld: All That Crap
+DESCRIPTION:“March 21st\, the first day of spring. / Spring\, of course
+ . / Rejuvenation\, rebirth\, everything's blooming. All that crap.”\nS
+ einfeld\, The Postponement (1995)\nGeorge picked March 21 for the weddin
+ g because it's as far away as he could manage.\n\nPicture: https://enrag
+ edantelope.github.io/Zeitgeist365/cards/03-21.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#03-21
 END:VEVENT
 BEGIN:VEVENT
@@ -1228,11 +1236,14 @@ DTSTART;VALUE=DATE:20240322
 DTEND;VALUE=DATE:20240323
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:Chuck: Objection
-DESCRIPTION:“On March 22\, you and Shaw were off-grid the whole day. Wh
- at exactly were you doing? / Objection.”\nChuck\, Chuck Versus the Liv
- ing Dead (2010)\nNever let your boyfriend run the security review.\n\nPi
- cture: https://enragedantelope.github.io/Zeitgeist365/cards/03-22.jpg
+SUMMARY:Stranger Things: 120 Colors
+DESCRIPTION:“Do you know what March 22nd is? It's your birthday. / When
+  you turned eight\, I gave you that huge box of crayons. It was 120 colo
+ rs. / And all your friends\, they got you Star Wars toys\, but all you w
+ anted to do was draw...”\nStranger Things\, The Mind Flayer (2017)\nJo
+ yce Byers picks the present nobody else thought of. Happy birthday\, Wil
+ l.\n\nPicture: https://enragedantelope.github.io/Zeitgeist365/cards/03-2
+ 2.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#03-22
 END:VEVENT
 BEGIN:VEVENT
@@ -1287,12 +1298,13 @@ DTSTART;VALUE=DATE:20240326
 DTEND;VALUE=DATE:20240327
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:Hot Tub Time Machine 2: The Future Is March 26\, 2025
-DESCRIPTION:“March 26\, 2025. / From Comedy Central World News Headquar
- ters in New York.”\nHot Tub Time Machine 2\, Steve Pink (2015)\nThe Ho
- t Tub Time Machine overshoots. That future is now the past. Time travel 
- is undefeated.\n\nPicture: https://enragedantelope.github.io/Zeitgeist36
- 5/cards/03-26.jpg
+SUMMARY:A Black Lady Sketch Show: You Used the Gel Pen
+DESCRIPTION:“Do you remember playing a game of MASH\, March 26\, 1996\,
+  with LaDonna Deladio? / You and LaDonna sealed your future the day you 
+ used the gel pen to circle your fate.”\nA Black Lady Sketch Show\, TV 
+ series\, from 2019\nMansion\, Apartment\, Shack\, House. Choose your pen
+  carefully.\n\nPicture: https://enragedantelope.github.io/Zeitgeist365/c
+ ards/03-26.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#03-26
 END:VEVENT
 BEGIN:VEVENT
@@ -1333,12 +1345,12 @@ DTSTART;VALUE=DATE:20240329
 DTEND;VALUE=DATE:20240330
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:Franklin & Bash: How Fortuitous
-DESCRIPTION:“Can you read the date when you put the cameras in? / It's 
- March 29\, 2012. / How fortuitous.”\nFranklin & Bash\, Jango and Rossi
-  (2012)\nEight years in business\, and the security cameras go in right 
- on time.\n\nPicture: https://enragedantelope.github.io/Zeitgeist365/card
- s/03-29.jpg
+SUMMARY:No Ordinary Family: I Think I Ran into the Future
+DESCRIPTION:“Katie\, what's the date? / It's March 29th. Why? / Okay\, 
+ I didn't just run to J.J.'s school. I think I ran... into the future.”
+ \nNo Ordinary Family\, TV series\, from 2010\nSuper-speed: great for the
+  school run\, terrible for the calendar.\n\nPicture: https://enragedante
+ lope.github.io/Zeitgeist365/cards/03-29.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#03-29
 END:VEVENT
 BEGIN:VEVENT
@@ -1392,12 +1404,12 @@ DTSTART;VALUE=DATE:20240402
 DTEND;VALUE=DATE:20240403
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:Cougar Town: I Agree with Jelly
-DESCRIPTION:“What I'm about to say deserves historical preservation. / 
- It is Tuesday\, April 2nd. / "I agree with Jelly."”\nCougar Town\, The
-  Criminal Kind (2013)\nNote it in the minutes. It will not happen again.
- \n\nPicture: https://enragedantelope.github.io/Zeitgeist365/cards/04-02.
- jpg
+SUMMARY:Jonathan Creek: A Routine with a Washing Machine
+DESCRIPTION:“I'm not sure we can allow this as a business expense. / 2n
+ d April '95\, bill for emergency plumber? / Oh\, that was a routine... a
+  rabbit in a washing machine turns into an angora sweater.”\nJonathan 
+ Creek\, Time Waits for Norman (1998)\nThe magician's tax return.\n\nPict
+ ure: https://enragedantelope.github.io/Zeitgeist365/cards/04-02.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#04-02
 END:VEVENT
 BEGIN:VEVENT
@@ -1439,8 +1451,8 @@ SUMMARY:Star Trek: First Contact: First Contact Day
 DESCRIPTION:“Captain's log\, April 5\, 2063. The voyage of the Phoenix 
  was a success... again.”\nStar Trek: First Contact\, Jonathan Frakes (
  1996)\nMark your calendar: the Vulcans land in Bozeman\, Montana on Apri
- l 5\, 2063. Bring tequila and a jukebox.\n\nPicture: https://enragedante
- lope.github.io/Zeitgeist365/cards/04-05.jpg
+ l 5\, 2063. Bring a jukebox.\n\nPicture: https://enragedantelope.github.
+ io/Zeitgeist365/cards/04-05.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#04-05
 END:VEVENT
 BEGIN:VEVENT
@@ -1479,12 +1491,12 @@ DTSTART;VALUE=DATE:20240408
 DTEND;VALUE=DATE:20240409
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:Doctor Who: That's Not Where We're Going
-DESCRIPTION:“Washington\, DC. April the 8th\, 1969. / So why haven't we
-  landed? / Because that's not where we're going.”\nDoctor Who\, The Im
- possible Astronaut (2011)\nThe Doctor parks an invisible TARDIS in the O
- val Office. Nixon is thrilled.\n\nPicture: https://enragedantelope.githu
- b.io/Zeitgeist365/cards/04-08.jpg
+SUMMARY:Superstore: That's Exactly What You Said Last Time
+DESCRIPTION:“Wow. That must be excruciating. Your life is pathetic. / T
+ hat's exactly what you said the last time I told you. April 8\, 2012.”
+ \nSuperstore\, Olympics (2016)\nSandra keeps receipts. They are mostly a
+ bout her own feelings.\n\nPicture: https://enragedantelope.github.io/Zei
+ tgeist365/cards/04-08.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#04-08
 END:VEVENT
 BEGIN:VEVENT
@@ -1556,12 +1568,13 @@ DTSTART;VALUE=DATE:20240413
 DTEND;VALUE=DATE:20240414
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:The Big Bang Theory: A Dark Night\, Indeed
-DESCRIPTION:“There was a curly fry in your regular fries\, and you thou
- ght someone might be trying to slip you a mickey. / April 13... / A dark
-  night\, indeed.”\nThe Big Bang Theory\, The Raiders Minimization (201
- 3)\nNever trust a curly fry you didn't order.\n\nPicture: https://enrage
- dantelope.github.io/Zeitgeist365/cards/04-13.jpg
+SUMMARY:Corner Gas: I Don't Know What You're Talking About
+DESCRIPTION:“How long has it been? / April 13\, 2009. / No way. You sur
+ e? / Well\, I can't be 100% sure\, since I don't know what you're talkin
+ g about.”\nCorner Gas\, You've Been Great\, Good Night (2009)\nApril 1
+ 3\, 2009 is the day the last episode aired. Pictured: the world's larges
+ t hoe.\n\nPicture: https://enragedantelope.github.io/Zeitgeist365/cards/
+ 04-13.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#04-13
 END:VEVENT
 BEGIN:VEVENT
@@ -1586,11 +1599,11 @@ DTSTART;VALUE=DATE:20240415
 DTEND;VALUE=DATE:20240416
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:Futurama: See You April 15\, Folks!
-DESCRIPTION:“See you April 15\, folks! / Cue the fireworks guy.”\nFut
- urama\, A Taste of Freedom (2002)\nIt's Tax Day. Ned Flanders has been f
- inished for three and a half months.\n\nPicture: https://enragedantelope
- .github.io/Zeitgeist365/cards/04-15.jpg
+SUMMARY:Bewitched: His Calendar's Booked
+DESCRIPTION:“We have an appointment. / Good. / On Tuesday\, April 15\, 
+ 1997. / What? / At 2:30.”\nBewitched\, Samantha Fights City Hall (1968
+ )\nThe episode is from 1968. City hall is very busy.\n\nPicture: https:/
+ /enragedantelope.github.io/Zeitgeist365/cards/04-15.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#04-15
 END:VEVENT
 BEGIN:VEVENT
@@ -1600,11 +1613,12 @@ DTSTART;VALUE=DATE:20240416
 DTEND;VALUE=DATE:20240417
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:Will & Grace: Tonight Was Really My Night
-DESCRIPTION:“April 16\, 1980. / Dear Diary\, / Well\, tonight was reall
- y my night.”\nWill & Grace\, The Unsinkable Mommy Adler (1999)\nBest c
- ouple at the Hawthorne Junior High prom. Peak Grace Adler.\n\nPicture: h
- ttps://enragedantelope.github.io/Zeitgeist365/cards/04-16.jpg
+SUMMARY:Psych: British Taxes Are Probably Cheaper
+DESCRIPTION:“Now\, you're absolutely sure I can't hold on to my title\,
+  just till April 16th? / You still have to pay taxes\, you know\, Shawn.
+  / Yeah\, but I can pay British taxes\, which are probably way cheaper\,
+  right?”\nPsych\, Shawn Rescues Darth Vader (2011)\nNo.\n\nPicture: ht
+ tps://enragedantelope.github.io/Zeitgeist365/cards/04-16.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#04-16
 END:VEVENT
 BEGIN:VEVENT
@@ -1630,11 +1644,12 @@ DTSTART;VALUE=DATE:20240418
 DTEND;VALUE=DATE:20240419
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:Friends: Brings Home Dry Cleaning
-DESCRIPTION:“"April 18th\, excessive noise... / Italian guy's gay roomm
- ate brings home dry cleaning."”\nFriends\, The One Where Heckles Dies 
- (1995)\nWell\, that's excellent.\n\nPicture: https://enragedantelope.git
- hub.io/Zeitgeist365/cards/04-18.jpg
+SUMMARY:9-1-1: Your Parents Hated You Right Away
+DESCRIPTION:“It's\, uh\, Chester. / For real? Oh\, your parents hated y
+ ou right away. What's your full name? / Aaron Chester Brooks. / Date of 
+ birth? / April 18\, 1980. / What are you typing? / Well\, I'm a cop.”\
+ n9-1-1\, TV series\, from 2018\nA first date with a background check.\n\
+ nPicture: https://enragedantelope.github.io/Zeitgeist365/cards/04-18.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#04-18
 END:VEVENT
 BEGIN:VEVENT
@@ -1686,12 +1701,12 @@ DTSTART;VALUE=DATE:20240422
 DTEND;VALUE=DATE:20240423
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:30 Rock: I Honor Richard Nixon's Death
-DESCRIPTION:“You signed it on April 22\, 2005. / In my defense\, every 
- April 22nd\, I honor Richard Nixon's death by getting drunk and making s
- ome unpopular decisions.”\n30 Rock\, Khonani (2010)\nNixon died on Apr
- il 22\, 1994. Jack Donaghy observes it every year.\n\nPicture: https://e
- nragedantelope.github.io/Zeitgeist365/cards/04-22.jpg
+SUMMARY:The Simpsons: Beneath a Sarsaparilla Tree
+DESCRIPTION:“"April 22nd\, 1860..." / I was reclining beneath a sarsapa
+ rilla tree\, reading about one of Mr. Thomas Jefferson's marvelous inven
+ tions.”\nThe Simpsons\, The Color Yellow (2010)\nMilhouse Van Houten\,
+  historian. Sarsaparilla is a vine\, Milhouse.\n\nPicture: https://enrag
+ edantelope.github.io/Zeitgeist365/cards/04-22.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#04-22
 END:VEVENT
 BEGIN:VEVENT
@@ -1806,12 +1821,13 @@ DTSTART;VALUE=DATE:20240430
 DTEND;VALUE=DATE:20240501
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:Doctor Who: Greatest Occult Festival\, Bar Halloween
-DESCRIPTION:“April 30th is Beltane\, isn't it? / Beltane? / You know\, 
- you ought to have done your homework.”\nDoctor Who\, The Dæmons\, Par
- t One (1971)\nOpening a haunted burial mound live on BBC3 at midnight on
-  Beltane. What could go wrong? (The Devil. The Devil could go wrong.)\n\
- nPicture: https://enragedantelope.github.io/Zeitgeist365/cards/04-30.jpg
+SUMMARY:Chungking Express: There's Still Two Hours to Go
+DESCRIPTION:“Any canned pineapple that expires on May 1? / You know wha
+ t day it is today? / April 30? / Right! You think we sell outdated stock
+ ? / There's still two hours to go.”\nChungking Express\, Wong Kar-wai 
+ (1994)\nCop 223 collects tins of pineapple that expire on his birthday. 
+ It's about a girl named May.\n\nPicture: https://enragedantelope.github.
+ io/Zeitgeist365/cards/04-30.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#04-30
 END:VEVENT
 BEGIN:VEVENT
@@ -1821,12 +1837,11 @@ DTSTART;VALUE=DATE:20240501
 DTEND;VALUE=DATE:20240502
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:Modern Family: The Greatest Bartender in the Universe
-DESCRIPTION:“"To Jay Pritchett\, the greatest bartender in the universe
- . Dean Martin. May 1\, 1983." / Since when was Dad a bartender?”\nMode
- rn Family\, Legacy (2020)\nEverybody's dad has one of these. Ain't that 
- a kick in the head?\n\nPicture: https://enragedantelope.github.io/Zeitge
- ist365/cards/05-01.jpg
+SUMMARY:Chungking Express: No Different from a Can of Pineapple
+DESCRIPTION:“As May 1 begins\, realization dawns. / In May's eyes\, I'm
+  no different from a can of pineapple.”\nChungking Express\, Wong Kar-
+ wai (1994)\nSo he eats all thirty cans. Happy birthday\, Cop 223.\n\nPic
+ ture: https://enragedantelope.github.io/Zeitgeist365/cards/05-01.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#05-01
 END:VEVENT
 BEGIN:VEVENT
@@ -1836,12 +1851,12 @@ DTSTART;VALUE=DATE:20240502
 DTEND;VALUE=DATE:20240503
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:Stargate SG-1: Comb Missing
-DESCRIPTION:“May 2nd. Comb missing. / Suspect CIA stole it to acquire g
- enetic identification.”\nStargate SG-1\, Point of No Return (2000)\nTh
- e diary of Martin Lloyd\, continued. See April 12. Resolved on June 26.\
- n\nPicture: https://enragedantelope.github.io/Zeitgeist365/cards/05-02.j
- pg
+SUMMARY:Daria: These Waffles Have Expired!
+DESCRIPTION:“May second? Hey! It's June! These waffles have expired! / 
+ Relax\, Jake. That's a sell-by date. They've been frozen since then.”\
+ nDaria\, Fire! (2000)\nJake Morgendorffer versus breakfast. Breakfast is
+  ahead.\n\nPicture: https://enragedantelope.github.io/Zeitgeist365/cards
+ /05-02.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#05-02
 END:VEVENT
 BEGIN:VEVENT
@@ -1910,12 +1925,12 @@ DTSTART;VALUE=DATE:20240507
 DTEND;VALUE=DATE:20240508
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:Frasier: My Birthday's in March
-DESCRIPTION:“I gave her an easy to remember code. My birthday. / What's
-  so easy about May 7th? / I wouldn't know\, Dad. My birthday's in March.
- ”\nFrasier\, TV series\, from 1993\nMartin Crane\, detective\, retired
- .\n\nPicture: https://enragedantelope.github.io/Zeitgeist365/cards/05-07
- .jpg
+SUMMARY:My Favorite Martian: Uh... Carry On
+DESCRIPTION:“The Cleveland Herald? May 7th\, 1945? / But I don't want t
+ o be here! I mean\, I shouldn't be here. I mean\, uh... carry on.”\nMy
+  Favorite Martian\, TV series\, from 1963\nThe first rule of time travel
+  is to act natural.\n\nPicture: https://enragedantelope.github.io/Zeitge
+ ist365/cards/05-07.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#05-07
 END:VEVENT
 BEGIN:VEVENT
@@ -1927,10 +1942,10 @@ RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
 SUMMARY:Hot Fuzz: You're 37?
 DESCRIPTION:“When's your birthday? / Eighth of May\, 1969. / You're 37?
-  / Yeah. / Get out.”\nHot Fuzz\, Edgar Wright (2007)\nThirty-seven is 
- old enough to drink. It is not old enough to argue with Sergeant Angel.\
- n\nPicture: https://enragedantelope.github.io/Zeitgeist365/cards/05-08.j
- pg
+  / Yeah. / Get out.”\nHot Fuzz\, Edgar Wright (2007)\nSergeant Angel h
+ as been in town for about ten minutes and is already checking birthdays.
+  Math is not on this one's side.\n\nPicture: https://enragedantelope.git
+ hub.io/Zeitgeist365/cards/05-08.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#05-08
 END:VEVENT
 BEGIN:VEVENT
@@ -1940,12 +1955,12 @@ DTSTART;VALUE=DATE:20240509
 DTEND;VALUE=DATE:20240510
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:The Goldbergs: To Pursue Music Full Time
-DESCRIPTION:“It was May 9\, 1980-something\, and my sister had decided 
- to drop out of college to pursue music full time with her best gal pals.
- ”\nThe Goldbergs\, Spaceballs (2018)\nThe Dropouts. It's right there i
- n the band name.\n\nPicture: https://enragedantelope.github.io/Zeitgeist
- 365/cards/05-09.jpg
+SUMMARY:Jane the Virgin: You Are My Calendar
+DESCRIPTION:“May 9th\, put it in your calendar. / Well\, you are my cal
+ endar. Just tell me where to be and when.”\nJane the Virgin\, TV serie
+ s\, from 2014\nEvery relationship has one. You know which one you are.\n
+ \nPicture: https://enragedantelope.github.io/Zeitgeist365/cards/05-09.jp
+ g
 URL:https://enragedantelope.github.io/Zeitgeist365/#05-09
 END:VEVENT
 BEGIN:VEVENT
@@ -1985,11 +2000,13 @@ DTSTART;VALUE=DATE:20240512
 DTEND;VALUE=DATE:20240513
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:Friends: Not Even Kind of Close
-DESCRIPTION:“Care to venture a guess? / May 12? / That's not even kind 
- of close.”\nFriends\, The One With Ross's Grant (2003)\nRoss interview
- s for a paleontology grant. The questions aren't about paleontology.\n\n
- Picture: https://enragedantelope.github.io/Zeitgeist365/cards/05-12.jpg
+SUMMARY:Married... with Children: The People of Illinois v. Baby Hayes
+DESCRIPTION:“According to The People of Illinois v. Baby Hayes... it wa
+ s May 12th\, 1992. / Baby Hayes? / Yeah\, he was born naked. The nurse d
+ idn't like it... / They tried him as an adult.”\nMarried... with Child
+ ren\, TV series\, from 1987\nAl Bundy\, legal scholar\, women's shoes.\n
+ \nPicture: https://enragedantelope.github.io/Zeitgeist365/cards/05-12.jp
+ g
 URL:https://enragedantelope.github.io/Zeitgeist365/#05-12
 END:VEVENT
 BEGIN:VEVENT
@@ -2014,11 +2031,12 @@ DTSTART;VALUE=DATE:20240514
 DTEND;VALUE=DATE:20240515
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:The Simpsons: Quite the Adventure
-DESCRIPTION:“Thursday\, May 14th. / Buddy and I had quite the adventure
-  tonight.”\nThe Simpsons\, Bart's Brain (2024)\nDear diary: Bart has a
-  new best friend\, and he's a brain in a jar.\n\nPicture: https://enrage
- dantelope.github.io/Zeitgeist365/cards/05-14.jpg
+SUMMARY:American Dad!: In Time for Mother's Day
+DESCRIPTION:“My bears will be on shelves by May 14th in time for Mother
+ 's Day\, so help me God. / I did it. I finished the Mother's Day bears. 
+ / It's June. / Crap!”\nAmerican Dad!\, The American Dream Factory (200
+ 7)\nSteve Smith's teddy bear empire meets its first deadline.\n\nPicture
+ : https://enragedantelope.github.io/Zeitgeist365/cards/05-14.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#05-14
 END:VEVENT
 BEGIN:VEVENT
@@ -2224,12 +2242,12 @@ DTSTART;VALUE=DATE:20240528
 DTEND;VALUE=DATE:20240529
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:Yes\, Prime Minister: That Prize Goof Appleby
-DESCRIPTION:“"May 28th. Another session with that prize goof Appleby. F
- ooled him completely..." / Yes\, thank you. / No\, it goes on. It clears
-  you even more.”\nYes\, Prime Minister\, One of Us (1986)\nSir Humphre
- y is cleared of spying\, one insult at a time.\n\nPicture: https://enrag
- edantelope.github.io/Zeitgeist365/cards/05-28.jpg
+SUMMARY:Regular Show: The Movie: Hold Onto Your Butts
+DESCRIPTION:“Calculating time route. May 28th... 6 years\, 4 months int
+ o the past. Bingo. / Hold onto your butts.”\nRegular Show: The Movie\,
+  Cartoon Network (2015)\nRigby goes back to high school to fix the unive
+ rse. He is the problem.\n\nPicture: https://enragedantelope.github.io/Ze
+ itgeist365/cards/05-28.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#05-28
 END:VEVENT
 BEGIN:VEVENT
@@ -2253,12 +2271,12 @@ DTSTART;VALUE=DATE:20240530
 DTEND;VALUE=DATE:20240531
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:Lost: Two Years from Now
-DESCRIPTION:“It's 1954. / All right. May 30\, 1956. Two years from now.
-  That's the day I'm born. / If you don't believe me\, I suggest you come
-  visit me.”\nLost\, Jughead (2009)\nJohn Locke hands out invitations t
- o his own birth. We have to go back. To Tustin.\n\nPicture: https://enra
- gedantelope.github.io/Zeitgeist365/cards/05-30.jpg
+SUMMARY:Ladhood: It's Poetry
+DESCRIPTION:“As I look at the sun's ray\, on the 30th of May / Love my 
+ grandad's hair\, so grey... / It didn't make no sense. 30th of May! What
+ 's that got to do with owt? / It's poetry.”\nLadhood\, Bedroom (2019)\
+ nFour Yorkshire teenagers\, one microphone\, no second verse.\n\nPicture
+ : https://enragedantelope.github.io/Zeitgeist365/cards/05-30.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#05-30
 END:VEVENT
 BEGIN:VEVENT
@@ -2268,12 +2286,12 @@ DTSTART;VALUE=DATE:20240531
 DTEND;VALUE=DATE:20240601
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:Tag: A Sitting Duck
-DESCRIPTION:“We know exactly where he's going to be and when. / "Saturd
- ay\, May 31st." / He's a sitting duck!”\nTag\, Jeff Tomsic (2018)\nOne
-  game of tag\, thirty years long. Jerry has never been tagged\, and he p
- ut his wedding date on the invitation.\n\nPicture: https://enragedantelo
- pe.github.io/Zeitgeist365/cards/05-31.jpg
+SUMMARY:Stella: Never Forget
+DESCRIPTION:“I haven't been this upset since the 31st of May 1998. / Wh
+ y? What happened? / Geri left the Spice Girls. / No\, not then. Now!”\
+ nStella\, TV series\, from 2012\nThe date checks out. Some wounds never 
+ heal.\n\nPicture: https://enragedantelope.github.io/Zeitgeist365/cards/0
+ 5-31.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#05-31
 END:VEVENT
 BEGIN:VEVENT
@@ -2283,12 +2301,12 @@ DTSTART;VALUE=DATE:20240601
 DTEND;VALUE=DATE:20240602
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:How I Met Your Mother: Really Close to the Subway
-DESCRIPTION:“I'm on the PTA and\, as of June 1\, I'm the deputy mayor. 
- / Yes\, but my apartment is really close to the subway.”\nHow I Met Yo
- ur Mother\, I Heart NJ (2008)\nTed Mosby weighs the merits of New Jersey
-  for about four seconds.\n\nPicture: https://enragedantelope.github.io/Z
- eitgeist365/cards/06-01.jpg
+SUMMARY:Hunt for the Wilderpeople: No Child Left Behind
+DESCRIPTION:“As of June the 1st\, I will be taking him back into state 
+ custody until alternative arrangements can be made.”\nHunt for the Wil
+ derpeople\, Taika Waititi (2016)\nRicky Baker did not choose the skux li
+ fe. The skux life got a strongly worded letter.\n\nPicture: https://enra
+ gedantelope.github.io/Zeitgeist365/cards/06-01.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#06-01
 END:VEVENT
 BEGIN:VEVENT
@@ -2298,11 +2316,11 @@ DTSTART;VALUE=DATE:20240602
 DTEND;VALUE=DATE:20240603
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:Mom: If I'm the Maid of Honor
-DESCRIPTION:“Is this room booked next June 2nd? / If I'm the maid of ho
- nor\, we can talk about it.”\nMom\, Diamond Earrings and a Pumpkin Hea
- d (2018)\nNegotiating a wedding venue at somebody else's party.\n\nPictu
- re: https://enragedantelope.github.io/Zeitgeist365/cards/06-02.jpg
+SUMMARY:Mork & Mindy: Don't Tell Me... June 2\, 1852
+DESCRIPTION:“Mork\, I have a date. / Don't tell me... June 2\, 1852. / 
+ No\, I mean this guy that I really used to like is back in town.”\nMor
+ k & Mindy\, TV series\, from 1978\nNanu\, and indeed\, nanu.\n\nPicture:
+  https://enragedantelope.github.io/Zeitgeist365/cards/06-02.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#06-02
 END:VEVENT
 BEGIN:VEVENT
@@ -2341,11 +2359,12 @@ DTSTART;VALUE=DATE:20240605
 DTEND;VALUE=DATE:20240606
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:Will & Grace: Really My Night\, Again
-DESCRIPTION:“June 5\, 1995: / Tonight was really my night.”\nWill & G
- race\, The Unsinkable Mommy Adler (1999)\nGrace Adler's diary has one op
- ening line and she's sticking to it.\n\nPicture: https://enragedantelope
- .github.io/Zeitgeist365/cards/06-05.jpg
+SUMMARY:The Sarah Jane Adventures: Lazy\, Shallow...
+DESCRIPTION:“His birthday is June 5th. / Right. Gemini. Funny\, popular
+ . / Well\, maybe there is something in it. / Lazy\, shallow...”\nThe S
+ arah Jane Adventures\, Secrets of the Stars\, Part Two (2008)\nClyde was
+  a believer for about four seconds.\n\nPicture: https://enragedantelope.
+ github.io/Zeitgeist365/cards/06-05.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#06-05
 END:VEVENT
 BEGIN:VEVENT
@@ -2355,11 +2374,11 @@ DTSTART;VALUE=DATE:20240606
 DTEND;VALUE=DATE:20240607
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:The Simpsons: Okay\, I'll Talk
-DESCRIPTION:“Okay\, I'll talk. D-day is June 6th. Repeat: June 6th.”\
- nThe Simpsons\, The Color Yellow (2010)\nGrampa Simpson\, the weak link 
- in the greatest invasion in history.\n\nPicture: https://enragedantelope
- .github.io/Zeitgeist365/cards/06-06.jpg
+SUMMARY:Unbreakable Kimmy Schmidt: 6:66 P.M.
+DESCRIPTION:“What was the date of the apocalypse again? / June 6\, 2006
+ \, at 6:66 p.m.”\nUnbreakable Kimmy Schmidt\, Kimmy Goes to Court! (20
+ 15)\nThe prophet did not own a clock.\n\nPicture: https://enragedantelop
+ e.github.io/Zeitgeist365/cards/06-06.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#06-06
 END:VEVENT
 BEGIN:VEVENT
@@ -2369,13 +2388,12 @@ DTSTART;VALUE=DATE:20240607
 DTEND;VALUE=DATE:20240608
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:How I Met Your Mother: Brown\, Pointy\, Weird\, and Unfinished
-DESCRIPTION:“Because on June 7\, 1926\, the architect Antoni Gaudí\, /
-  whose beard was also brown\, pointy\, weird\, and unfinished\, / was ru
- n over by a bus.”\nHow I Met Your Mother\, Unfinished (2010)\nProfesso
- r Mosby's architecture class. It was a tram\, Ted\, but the date is righ
- t.\n\nPicture: https://enragedantelope.github.io/Zeitgeist365/cards/06-0
- 7.jpg
+SUMMARY:Ted Lasso: I Know Everybody's Birthday
+DESCRIPTION:“I know everybody's birthday. / Really? Liam Neeson. / June
+  7th. / Tina Turner. / November 26th.”\nTed Lasso\, Midnight Train to 
+ Royston (2021)\nCorrect on both counts: Liam Neeson was born June 7\, 19
+ 52.\n\nPicture: https://enragedantelope.github.io/Zeitgeist365/cards/06-
+ 07.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#06-07
 END:VEVENT
 BEGIN:VEVENT
@@ -2477,10 +2495,9 @@ TRANSP:TRANSPARENT
 SUMMARY:Seinfeld: The Magic Loogie
 DESCRIPTION:“June 14\, 1987. Mets-Phillies. We're enjoying a beautiful 
  afternoon in the right field stands when a crucial Hernandez error...”
- \nSeinfeld\, The Boyfriend (1) (1992)\nThat is one magic loogie. Kramer 
- and Newman's story about Keith Hernandez\, JFK style: back\, and to the 
- left.\n\nPicture: https://enragedantelope.github.io/Zeitgeist365/cards/0
- 6-14.jpg
+ \nSeinfeld\, The Boyfriend (1) (1992)\nThat is one magic loogie. It hit 
+ Newman\, then Kramer\, and changed direction in mid-air.\n\nPicture: htt
+ ps://enragedantelope.github.io/Zeitgeist365/cards/06-14.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#06-14
 END:VEVENT
 BEGIN:VEVENT
@@ -2508,9 +2525,9 @@ TRANSP:TRANSPARENT
 SUMMARY:The Simpsons: Bloomsday
 DESCRIPTION:“Every June 16\, lovers of James Joyce follow the route tra
  veled by Leopold Bloom...”\nThe Simpsons\, In the Name of the Grandfat
- her (2009)\nHappy Bloomsday. Dublin\, one long walk\, and many pints. Ye
- s I said yes I will Yes.\n\nPicture: https://enragedantelope.github.io/Z
- eitgeist365/cards/06-16.jpg
+ her (2009)\nHappy Bloomsday. Dublin\, one long walk\, and a lot of talki
+ ng. Yes I said yes I will Yes.\n\nPicture: https://enragedantelope.githu
+ b.io/Zeitgeist365/cards/06-16.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#06-16
 END:VEVENT
 BEGIN:VEVENT
@@ -2565,12 +2582,12 @@ DTSTART;VALUE=DATE:20240620
 DTEND;VALUE=DATE:20240621
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:Timeless: Kids Today
-DESCRIPTION:“Flynn took the Mothership to Washington\, D.C. on June the
-  20th\, 1972. / What's June 20th\, 1972? / Really? Kids today.”\nTimel
- ess\, The Watergate Tape (2016)\nIt's the day of the missing eighteen an
- d a half minutes on the Nixon tapes. Look it up\, kids.\n\nPicture: http
- s://enragedantelope.github.io/Zeitgeist365/cards/06-20.jpg
+SUMMARY:Mystery Science Theater 3000: A Date We Shall Not Forget
+DESCRIPTION:“She'd make a charming addition to our family. / June 20th.
+  A date we shall not forget. / A date that will live in infamy!”\nMyst
+ ery Science Theater 3000\, The Corpse Vanishes (1989)\nNobody talks duri
+ ng a bad movie like a man and his robots.\n\nPicture: https://enragedant
+ elope.github.io/Zeitgeist365/cards/06-20.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#06-20
 END:VEVENT
 BEGIN:VEVENT
@@ -2580,12 +2597,11 @@ DTSTART;VALUE=DATE:20240621
 DTEND;VALUE=DATE:20240622
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:Baby Daddy: Invoking the Bro Code
-DESCRIPTION:“I'm invoking the bro code. / June 21st\, 2010\, who covere
- d for you when Vanessa caught you flirting with that unnaturally enhance
- d waitress?”\nBaby Daddy\, I Told You So (2012)\nThe statute of limita
- tions on this is never.\n\nPicture: https://enragedantelope.github.io/Ze
- itgeist365/cards/06-21.jpg
+SUMMARY:Rick and Morty: 17 Billion Snake Lives
+DESCRIPTION:“17 billion snake lives ended on June 21\, 2026.”\nRick a
+ nd Morty\, Rattlestar Ricklactica (2019)\nThe snakes had their own Termi
+ nator. It did not go well for the snakes.\n\nPicture: https://enragedant
+ elope.github.io/Zeitgeist365/cards/06-21.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#06-21
 END:VEVENT
 BEGIN:VEVENT
@@ -2595,11 +2611,12 @@ DTSTART;VALUE=DATE:20240622
 DTEND;VALUE=DATE:20240623
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:The World's End: The Golden Mile
-DESCRIPTION:“It was June the 22nd\, 1990\, our final day of school.”\
- nThe World's End\, Edgar Wright (2013)\nTwelve pubs\, twelve pints\, one
-  alien invasion. Gary King would like another go at it.\n\nPicture: http
- s://enragedantelope.github.io/Zeitgeist365/cards/06-22.jpg
+SUMMARY:A Touch of Cloth: WPC Cardboard Cutout
+DESCRIPTION:“Interview Room B4. Friday 22nd June\, 12.20 pm. / Present 
+ are myself\, DI Jack Cloth\, DC Anne Oldman\, WPC Cardboard Cutout.”\n
+ A Touch of Cloth\, The First Case (2012)\nThe paperwork has to be accura
+ te. June 22\, 2012 was a Friday\, too.\n\nPicture: https://enragedantelo
+ pe.github.io/Zeitgeist365/cards/06-22.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#06-22
 END:VEVENT
 BEGIN:VEVENT
@@ -2640,11 +2657,12 @@ DTSTART;VALUE=DATE:20240625
 DTEND;VALUE=DATE:20240626
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:Franklin & Bash: The Last House Was Composite Shingles
-DESCRIPTION:“June 25th\, Jared said\, "The last house was composite shi
- ngles\, and you managed to burn that to the ground."”\nFranklin & Bash
- \, Gone in a Flash (2013)\nKeep this man away from your roof.\n\nPicture
- : https://enragedantelope.github.io/Zeitgeist365/cards/06-25.jpg
+SUMMARY:The Middle: Cinco Is Six in Spanish
+DESCRIPTION:“I told you\, June 25th. / This says 5/25. / Yeah\, 5/25\, 
+ June 25th. / 5/25 is May 25th. / Well\, cinco is six in Spanish\, so May
+  is the sixth month.”\nThe Middle\, TV series\, from 2009\nAxl Heck ha
+ s a diploma. Axl Heck has missed his first day of work.\n\nPicture: http
+ s://enragedantelope.github.io/Zeitgeist365/cards/06-25.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#06-25
 END:VEVENT
 BEGIN:VEVENT
@@ -2727,13 +2745,12 @@ DTSTART;VALUE=DATE:20240701
 DTEND;VALUE=DATE:20240702
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:The Simpsons: Charge!
-DESCRIPTION:“And on July 1st\, 1898\, Colonel Theodore Roosevelt and hi
- s band of Rough Riders charged up San Juan Hill and liberated Cuba.”\n
- The Simpsons\, Bart Stops to Smell the Roosevelts (2011)\nBart finally f
- ound a history lesson with enough punching in it. San Juan Hill really w
- as July 1\, 1898.\n\nPicture: https://enragedantelope.github.io/Zeitgeis
- t365/cards/07-01.jpg
+SUMMARY:I Dream of Jeannie: Place of Birth? Pompeii.
+DESCRIPTION:“Date of birth? / July 1st. / Year? / Twenty-one B.C. / Uh-
+ huh. Age? / Fifteen hundred. / And place of birth? / Pompeii.”\nI Drea
+ m of Jeannie\, TV series\, from 1965\nMajor Nelson should have filled in
+  the form himself.\n\nPicture: https://enragedantelope.github.io/Zeitgei
+ st365/cards/07-01.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#07-01
 END:VEVENT
 BEGIN:VEVENT
@@ -2743,13 +2760,11 @@ DTSTART;VALUE=DATE:20240702
 DTEND;VALUE=DATE:20240703
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:The Simpsons: Actually\, July 2
-DESCRIPTION:“Actually\, July 2 is when Congress declared independence\,
-  the date that should be celebrated.”\nThe Simpsons\, The Yellow Badge
-  of Cowardge (2014)\nJohn Adams was sure July 2 would be the big day\, s
- ince that's when Congress voted for independence. He was off by two days
-  and a lot of fireworks.\n\nPicture: https://enragedantelope.github.io/Z
- eitgeist365/cards/07-02.jpg
+SUMMARY:Arrested Development: The 2nd of July Parade
+DESCRIPTION:“To protest the 2nd of July parade with a paint bomb.”\nA
+ rrested Development\, Premature Independence (2018)\nTwo days early\, wh
+ ich for the Bluths counts as planning.\n\nPicture: https://enragedantelo
+ pe.github.io/Zeitgeist365/cards/07-02.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#07-02
 END:VEVENT
 BEGIN:VEVENT
@@ -2832,11 +2847,12 @@ DTSTART;VALUE=DATE:20240708
 DTEND;VALUE=DATE:20240709
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:How I Met Your Mother: A Hairy Form in the Forest
-DESCRIPTION:“July 8\, 1972. Cheyenne\, Wyoming. / A hunter spots a hair
- y form in the forest. / Bigfoot.”\nHow I Met Your Mother\, Tailgate (2
- 012)\nOr Carl. It was probably Carl.\n\nPicture: https://enragedantelope
- .github.io/Zeitgeist365/cards/07-08.jpg
+SUMMARY:Schitt's Creek: Day Before Month
+DESCRIPTION:“0-7-0-8. / Yeah\, but it's day before month\, so you're no
+ t leaving on July 8th\, you're leaving on August 7th.”\nSchitt's Creek
+ \, TV series\, from 2015\nAlexis Rose\, one month early for her flight.\
+ n\nPicture: https://enragedantelope.github.io/Zeitgeist365/cards/07-08.j
+ pg
 URL:https://enragedantelope.github.io/Zeitgeist365/#07-08
 END:VEVENT
 BEGIN:VEVENT
@@ -2892,10 +2908,10 @@ DTSTART;VALUE=DATE:20240712
 DTEND;VALUE=DATE:20240713
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:South Park: The President Is a Duck
-DESCRIPTION:“July 12th. The President of the United States... is a duck
- ?”\nSouth Park\, You're Getting Old (2011)\nTrailer voice: "A duck is 
- president\, and the whole country is going to the dogs."\n\nPicture: htt
+SUMMARY:Good Luck Charlie: When's My Birthday?
+DESCRIPTION:“I was fully involved in the raising of three kids. / Oh\, 
+ yeah? When's my birthday? / July 12th. / November 23rd. / Got it.”\nGo
+ od Luck Charlie\, Study Date (2010)\nHe did not have it.\n\nPicture: htt
  ps://enragedantelope.github.io/Zeitgeist365/cards/07-12.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#07-12
 END:VEVENT
@@ -2950,12 +2966,12 @@ DTSTART;VALUE=DATE:20240716
 DTEND;VALUE=DATE:20240717
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:Men in Black 3: Better Get a Move On\, Slick
-DESCRIPTION:“July 16th\, 1969. We got six hours to get to Florida. / Be
- tter get a move on\, slick.”\nMen in Black 3\, Barry Sonnenfeld (2012)
- \nApollo 11 launched on July 16\, 1969. The Men in Black hitched a ride.
- \n\nPicture: https://enragedantelope.github.io/Zeitgeist365/cards/07-16.
- jpg
+SUMMARY:Happy Endings: I'm a Christmas Baby
+DESCRIPTION:“My birthday is not July 16th. / What? / It's December 25th
+ . I'm a Christmas baby. / I've never done pilates! I just go to a bakery
+  every Sunday.”\nHappy Endings\, No-Ho-Ho (2012)\nOne confession and t
+ he whole room goes.\n\nPicture: https://enragedantelope.github.io/Zeitge
+ ist365/cards/07-16.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#07-16
 END:VEVENT
 BEGIN:VEVENT
@@ -2994,11 +3010,12 @@ DTSTART;VALUE=DATE:20240719
 DTEND;VALUE=DATE:20240720
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:The Island: Another Day in Paradise
-DESCRIPTION:“Good morning. July 19th\, 2019. / Another day in paradise.
- ”\nThe Island\, Michael Bay (2005)\nThe bacon is rationed and everyone
- 's a clone. Otherwise\, lovely.\n\nPicture: https://enragedantelope.gith
- ub.io/Zeitgeist365/cards/07-19.jpg
+SUMMARY:Father Ted: The Day the Ice Age Ended
+DESCRIPTION:“Any idea why July the 19th should be so important? / Would
+  that be the day the Ice Age ended? / No\, Dougal! They can't be that pr
+ ecise about the Ice Age.”\nFather Ted\, Hell (1996)\nIt's the day they
+  go on holiday. Father Dougal was close.\n\nPicture: https://enragedante
+ lope.github.io/Zeitgeist365/cards/07-19.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#07-19
 END:VEVENT
 BEGIN:VEVENT
@@ -3008,13 +3025,12 @@ DTSTART;VALUE=DATE:20240720
 DTEND;VALUE=DATE:20240721
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:Peggy Sue Got Married: Six Years Ahead of Schedule
-DESCRIPTION:“An American named Neil Armstrong will be the first man to 
- walk on the moon. July 20\, 1969. / 1969? That's six years ahead of sche
- dule.”\nPeggy Sue Got Married\, Francis Ford Coppola (1986)\nPeggy Sue
-  is back in 1960 and giving away spoilers. She's right about this one.\n
- \nPicture: https://enragedantelope.github.io/Zeitgeist365/cards/07-20.jp
- g
+SUMMARY:Eureka: Can We Do Movie Trivia Next?
+DESCRIPTION:“When did man first walk on the Moon? / Neil Armstrong\, Ju
+ ly 20th\, 1969. / And when did the designated hitter rule come in and ru
+ in baseball? / Oh\, 1973.”\nEureka\, TV series\, from 2006\nSheriff Ca
+ rter thinks it's trivia night. It's an interrogation.\n\nPicture: https:
+ //enragedantelope.github.io/Zeitgeist365/cards/07-20.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#07-20
 END:VEVENT
 BEGIN:VEVENT
@@ -3039,11 +3055,11 @@ DTSTART;VALUE=DATE:20240722
 DTEND;VALUE=DATE:20240723
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:Collateral: Who You Think Walks Through That Door?
-DESCRIPTION:“July 22nd\, 1964. Who you think walks through that door? /
-  Miles Davis. That's right. / In the flesh?”\nCollateral\, Michael Man
- n (2004)\nThe last good story before a very bad quiz.\n\nPicture: https:
- //enragedantelope.github.io/Zeitgeist365/cards/07-22.jpg
+SUMMARY:Friday Night Dinner: My Death Day
+DESCRIPTION:“July 22nd\, 2082. That's when you die. / Oh\, my God! / Da
+ d just told me my death day. / Oh\, Martin!”\nFriday Night Dinner\, TV
+  series\, from 2011\nDinner conversation at the Goodmans'.\n\nPicture: h
+ ttps://enragedantelope.github.io/Zeitgeist365/cards/07-22.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#07-22
 END:VEVENT
 BEGIN:VEVENT
@@ -3068,11 +3084,11 @@ DTSTART;VALUE=DATE:20240724
 DTEND;VALUE=DATE:20240725
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:House: So You've Been Lying Up Until Now?
-DESCRIPTION:“July 24\, be precise. You did the exam? / Honestly\, I jus
- t wanted... / "Honestly"? So you've been lying up until now?”\nHouse\,
-  The Mistake (2005)\nEverybody lies. Chase just opens with it.\n\nPictur
- e: https://enragedantelope.github.io/Zeitgeist365/cards/07-24.jpg
+SUMMARY:iCarly: I Rescind My Woo
+DESCRIPTION:“Hey\, Freddie\, when did you get served your divorce paper
+ s for both marriages? / July 24th. / I rescind my woo.”\niCarly\, i'M 
+ Cursed (2021)\nHappy birthday\, Freddie. Sort of.\n\nPicture: https://en
+ ragedantelope.github.io/Zeitgeist365/cards/07-24.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#07-24
 END:VEVENT
 BEGIN:VEVENT
@@ -3097,11 +3113,12 @@ DTSTART;VALUE=DATE:20240726
 DTEND;VALUE=DATE:20240727
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:Father of the Bride Part II: A Good Even Number
-DESCRIPTION:“The baby is due July 26\, and I like that 'cause that's a 
- good even number.”\nFather of the Bride Part II\, Charles Shyer (1995)
- \nJuly 26 is also National Franck Day. It isn't\, but he'd agree.\n\nPic
- ture: https://enragedantelope.github.io/Zeitgeist365/cards/07-26.jpg
+SUMMARY:10: For the Car?
+DESCRIPTION:“Did you know your license had expired? / What? / July 26. 
+ / Oh\, no! / Do you have a registration? / For the car?”\n10\, Blake E
+ dwards (1979)\nDudley Moore is having a small midlife crisis at a red li
+ ght.\n\nPicture: https://enragedantelope.github.io/Zeitgeist365/cards/07
+ -26.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#07-26
 END:VEVENT
 BEGIN:VEVENT
@@ -3142,11 +3159,11 @@ DTSTART;VALUE=DATE:20240729
 DTEND;VALUE=DATE:20240730
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:Up in Smoke: Man\, I Was Home in Bed
-DESCRIPTION:“He said\, "Where were you on the night of July 29?" / I sa
- id\, "Man\, I was home in bed." / He said\, "Judge\, that man's lying."
- ”\nUp in Smoke\, Lou Adler (1978)\nCheech and Chong\, framed again.\n\
- nPicture: https://enragedantelope.github.io/Zeitgeist365/cards/07-29.jpg
+SUMMARY:Grey Gardens: It's Very Hot in New York on July 29th
+DESCRIPTION:“Well\, you should come down. / It's very hot in New York o
+ n July 29th.”\nGrey Gardens\, Albert and David Maysles (1975)\nThis is
+  the best thing to wear for today\, you understand.\n\nPicture: https://
+ enragedantelope.github.io/Zeitgeist365/cards/07-29.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#07-29
 END:VEVENT
 BEGIN:VEVENT
@@ -3201,12 +3218,12 @@ DTSTART;VALUE=DATE:20240802
 DTEND;VALUE=DATE:20240803
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:Point Break: How Did They Rob a Bank on August 2nd?
-DESCRIPTION:“All I wanna know\, smart guy\, is how did they rob a bank 
- on August 2nd... / when they were in Fort f***in' Lauderdale August 2nd?
- ”\nPoint Break\, Kathryn Bigelow (1991)\nThe Ex-Presidents have an ali
- bi\, Johnny Utah has a problem\, and the surf is up.\n\nPicture: https:/
- /enragedantelope.github.io/Zeitgeist365/cards/08-02.jpg
+SUMMARY:Modern Family: On the Third Floor
+DESCRIPTION:“In 1932... / On August 2nd... / On the third floor. / Real
+ ly? / I don't know. Maybe I just wanted to win.”\nModern Family\, Don'
+ t Push (2014)\nIt's true\, as it happens: Carl Anderson photographed the
+  first positron on August 2\, 1932. The floor is unverified.\n\nPicture:
+  https://enragedantelope.github.io/Zeitgeist365/cards/08-02.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#08-02
 END:VEVENT
 BEGIN:VEVENT
@@ -3216,12 +3233,12 @@ DTSTART;VALUE=DATE:20240803
 DTEND;VALUE=DATE:20240804
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:The Neighborhood: Did You Read My Journal?
-DESCRIPTION:“When did I say that? / August 3. Right after Old Miss Kim 
- tried to get busy with you. / Calvin\, did you read my journal?”\nThe 
- Neighborhood\, Welcome to Co-Habitation (2019)\nYes. All of it. Septembe
- r 15 is also bad.\n\nPicture: https://enragedantelope.github.io/Zeitgeis
- t365/cards/08-03.jpg
+SUMMARY:Brooklyn Nine-Nine: Followed by "Never Mind"
+DESCRIPTION:“The last message I got from you was August 3rd\, 2009. / Y
+ ou wrote\, "Sup\, Rosa?" Followed by\, "Never mind."”\nBrooklyn Nine-N
+ ine\, The Mole (2014)\nThat was the whole conversation. They've been fri
+ ends for years.\n\nPicture: https://enragedantelope.github.io/Zeitgeist3
+ 65/cards/08-03.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#08-03
 END:VEVENT
 BEGIN:VEVENT
@@ -3247,13 +3264,12 @@ DTSTART;VALUE=DATE:20240805
 DTEND;VALUE=DATE:20240806
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:The Office: A Sad Day Down Here in Savannah
-DESCRIPTION:“August 5th\, 1955. It's a sad day down here in Savannah. /
-  Local magnate Bill Bourbon was killed last night\, and all y'all have c
- ongregated tonight for a meal to celebrate Bill...”\nThe Office\, Murd
- er (2009)\nThe company may be going under\, so Michael Scott does the ac
- cent for the rest of the day.\n\nPicture: https://enragedantelope.github
- .io/Zeitgeist365/cards/08-05.jpg
+SUMMARY:Jessie: Say What Now?
+DESCRIPTION:“This is shaping up to be a really horrible Saturday. / It 
+ is no longer Saturday. It is now Friday\, August 5\, 2072. / Say what no
+ w?”\nJessie\, The Jessie-nator: Grudgement Day (2013)\nOn the bright s
+ ide\, it's the weekend tomorrow. August 5\, 2072 really is a Friday.\n\n
+ Picture: https://enragedantelope.github.io/Zeitgeist365/cards/08-05.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#08-05
 END:VEVENT
 BEGIN:VEVENT
@@ -3310,10 +3326,10 @@ TRANSP:TRANSPARENT
 SUMMARY:Twin Peaks: The Day I First Laid Eyes on Mimsy
 DESCRIPTION:“Umbrellas? / The Kahala Hilton\, July 1969\, men on the mo
  on... / August 9th\, 1974\, I first lay eyes on Mimsy. / Weird!”\nTwin
-  Peaks\, The Last Evening (1990)\nDr. Jacoby keeps a labeled cocktail um
- brella from every important day of his life. Somewhere there's one for M
- imsy.\n\nPicture: https://enragedantelope.github.io/Zeitgeist365/cards/0
- 8-09.jpg
+  Peaks\, The Last Evening (1990)\nDr. Jacoby keeps a labeled paper umbre
+ lla from every important day of his life. Somewhere there's one for Mims
+ y.\n\nPicture: https://enragedantelope.github.io/Zeitgeist365/cards/08-0
+ 9.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#08-09
 END:VEVENT
 BEGIN:VEVENT
@@ -3323,12 +3339,13 @@ DTSTART;VALUE=DATE:20240810
 DTEND;VALUE=DATE:20240811
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:M*A*S*H: Plastered for Five Weeks
-DESCRIPTION:“By the way\, it's not July 4. It's about August 10. / Well
- \, what do you know? I've been plastered for five weeks.”\nM*A*S*H\, A
-  Night at Rosie's (1979)\nHappy Fourth of July\, belatedly\, from Rosie'
- s Bar.\n\nPicture: https://enragedantelope.github.io/Zeitgeist365/cards/
- 08-10.jpg
+SUMMARY:Hackers: Yo\, Man\, This Is Zero Cool!
+DESCRIPTION:“I was Zero Cool. / Zero Cool crashed 1\,507 systems in one
+  day. Biggest crash in history. Front page New York Times\, August 10\, 
+ 1988. / Yo\, man\, this is Zero Cool!”\nHackers\, Iain Softley (1995)\
+ nHe was eleven. The judge banned him from computers until he turned eigh
+ teen. Hack the planet.\n\nPicture: https://enragedantelope.github.io/Zei
+ tgeist365/cards/08-10.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#08-10
 END:VEVENT
 BEGIN:VEVENT
@@ -3396,12 +3413,11 @@ DTSTART;VALUE=DATE:20240815
 DTEND;VALUE=DATE:20240816
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:Odd Thomas: Less Than 3 Hours Away
-DESCRIPTION:“I thought you said this guy was gonna bring on the apocaly
- pse. / Yes\, sir\, on August 15th\, which is less than 3 hours away.”\
- nOdd Thomas\, Stephen Sommers (2013)\nThe only man who sees the apocalyp
- se coming is a fry cook.\n\nPicture: https://enragedantelope.github.io/Z
- eitgeist365/cards/08-15.jpg
+SUMMARY:ALF: When My Lease Is Up
+DESCRIPTION:“When would be a good time then? / The 15th of August. Two 
+ years from now\, when my lease is up.”\nALF\, TV series\, from 1986\nT
+ he politest possible way to say never.\n\nPicture: https://enragedantelo
+ pe.github.io/Zeitgeist365/cards/08-15.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#08-15
 END:VEVENT
 BEGIN:VEVENT
@@ -3411,13 +3427,12 @@ DTSTART;VALUE=DATE:20240816
 DTEND;VALUE=DATE:20240817
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:Cheers: Your Career in the Vienna Boys' Choir
-DESCRIPTION:“Cliff\, I treated you to dinner at the Ritz-Carlton on Aug
- ust 16th of last year to discuss career matters. / What kind of career m
- atters did we discuss? / Your career in the Vienna Boys' Choir.”\nChee
- rs\, TV series\, from 1982\nNorm's expense account tells a beautiful sto
- ry.\n\nPicture: https://enragedantelope.github.io/Zeitgeist365/cards/08-
- 16.jpg
+SUMMARY:The Big Bang Theory: Right After Her Carpal-Tunnel Surgery
+DESCRIPTION:“Wait\, wait\, wait. When did you send my mom notes on a pa
+ per? / August 16th. Right after her carpal-tunnel surgery.”\nThe Big B
+ ang Theory\, The Maternal Congruence (2009)\nSheldon knows more about Le
+ onard's mother than Leonard does.\n\nPicture: https://enragedantelope.gi
+ thub.io/Zeitgeist365/cards/08-16.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#08-16
 END:VEVENT
 BEGIN:VEVENT
@@ -3457,11 +3472,12 @@ DTSTART;VALUE=DATE:20240819
 DTEND;VALUE=DATE:20240820
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:Beyond: A Leo. Ruled by the Sun.
-DESCRIPTION:“Twenty-two weeks\, so that would be... August 19th. / A Le
- o. Ruled by the sun.”\nBeyond\, Two Zero One (2018)\nLeos didn't need 
- to be told.\n\nPicture: https://enragedantelope.github.io/Zeitgeist365/c
- ards/08-19.jpg
+SUMMARY:Torchwood: Able Student but Not Exceptional
+DESCRIPTION:“Ianto Jones\, born August 19th\, 1983. / Able student but 
+ not exceptional. One minor conviction for shoplifting in your teens. / L
+ ook\, you checked me out.”\nTorchwood\, Fragments (2008)\nHe came for 
+ a job. He brought a pterodactyl and a very good cup of coffee.\n\nPictur
+ e: https://enragedantelope.github.io/Zeitgeist365/cards/08-19.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#08-19
 END:VEVENT
 BEGIN:VEVENT
@@ -3576,12 +3592,11 @@ DTEND;VALUE=DATE:20240828
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
 SUMMARY:Modern Family: NASA Is Giving Me an Award
-DESCRIPTION:“The only thing I've ever made was an ashtray for my mom th
- at says\, "Rub your butt here." / What are you doing next August 27th at
- \, uh\, 8:00 p.m.? / I have no idea. Why? / NASA is giving me an award f
- or a radiation shield.”\nModern Family\, TV series\, from 2009\nEveryo
- ne makes things. Some of them go to space.\n\nPicture: https://enragedan
- telope.github.io/Zeitgeist365/cards/08-27.jpg
+DESCRIPTION:“What are you doing next August 27th at\, uh\, 8:00 p.m.? /
+  I have no idea. Why? / NASA is giving me an award for a radiation shiel
+ d.”\nModern Family\, TV series\, from 2009\nEveryone makes things. Som
+ e of them go to space.\n\nPicture: https://enragedantelope.github.io/Zei
+ tgeist365/cards/08-27.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#08-27
 END:VEVENT
 BEGIN:VEVENT
@@ -3591,11 +3606,12 @@ DTSTART;VALUE=DATE:20240828
 DTEND;VALUE=DATE:20240829
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:Nancy Drew: Serial Really Shook Me
-DESCRIPTION:“First season of Serial really shook me. / What's the date?
-  / August 28.”\nNancy Drew\, The Sign of the Uninvited Guest (2020)\nW
- hy every store in Horseshoe Bay keeps a year of security footage.\n\nPic
- ture: https://enragedantelope.github.io/Zeitgeist365/cards/08-28.jpg
+SUMMARY:Green Acres: Signed by Woodrow Wilson
+DESCRIPTION:“I've been drafted. / Says right here that I am to report t
+ o Camp Yuphank\, not later than August the 28th\, and it's signed by Woo
+ drow Wilson.”\nGreen Acres\, The Special Delivery Letter (1969)\nThe m
+ ail in Hooterville is about fifty years behind.\n\nPicture: https://enra
+ gedantelope.github.io/Zeitgeist365/cards/08-28.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#08-28
 END:VEVENT
 BEGIN:VEVENT
@@ -3621,12 +3637,12 @@ DTSTART;VALUE=DATE:20240830
 DTEND;VALUE=DATE:20240831
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:Bridget Jones's Diary: Mellow Fruitlessness
-DESCRIPTION:“The weakness of their case lies in the deposition they mad
- e on August 30. / "Season of mist and mellow fruitlessness."”\nBridget
-  Jones's Diary\, Sharon Maguire (2001)\nIt's "fruitfulness\," but Daniel
-  Cleaver was never good with details.\n\nPicture: https://enragedantelop
- e.github.io/Zeitgeist365/cards/08-30.jpg
+SUMMARY:Brickleberry: I'm Proud of You\, Son
+DESCRIPTION:“Sorry\, guys\, my mom is being lame. / We'll do this later
+ \, like after she dies on August 30\, 2042. / I'm proud of you\, son.”
+ \nBrickleberry\, A-Park-a-Lypse (2013)\nGood manners\, terrible schedule
+ .\n\nPicture: https://enragedantelope.github.io/Zeitgeist365/cards/08-30
+ .jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#08-30
 END:VEVENT
 BEGIN:VEVENT
@@ -3680,12 +3696,12 @@ DTSTART;VALUE=DATE:20240903
 DTEND;VALUE=DATE:20240904
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:Seinfeld: The Third?
-DESCRIPTION:“Kramer\, are you drinking that milk? / Yeah. / What's the 
- expiration date on that? / September third. / The third? / The third?”
- \nSeinfeld\, The Pitch (1992)\nCheck the carton. Check it before you swa
- llow.\n\nPicture: https://enragedantelope.github.io/Zeitgeist365/cards/0
- 9-03.jpg
+SUMMARY:Bob's Burgers: A Lot of Numbers Are Divisible by Three
+DESCRIPTION:“It's easy to remember our anniversary. It's September thir
+ d. 9/3. Nine is divisible by three. / A lot of numbers are divisible by 
+ three.”\nBob's Burgers\, Human Flesh (2011)\nBob opened the restaurant
+  on his anniversary. Then he forgot his anniversary.\n\nPicture: https:/
+ /enragedantelope.github.io/Zeitgeist365/cards/09-03.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#09-03
 END:VEVENT
 BEGIN:VEVENT
@@ -3695,11 +3711,13 @@ DTSTART;VALUE=DATE:20240904
 DTEND;VALUE=DATE:20240905
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:Moonrise Kingdom: That's What You're Supposed to Say
-DESCRIPTION:“I'm sorry for your loss. Anyway\, that's what you're suppo
- sed to say. / Scout Master's log. September 4th.”\nMoonrise Kingdom\, 
- Wes Anderson (2012)\nTroop 55 is not great with feelings.\n\nPicture: ht
- tps://enragedantelope.github.io/Zeitgeist365/cards/09-04.jpg
+SUMMARY:All in the Family: The Funniest Thing Happened
+DESCRIPTION:“September 4th\, 1943. Dear diary: Archie was in town on a 
+ pass... the funniest thing happened. I'll never forget it. / But I'm tir
+ ed now\, dear diary\, so I promise to tell you tomorrow.”\nAll in the 
+ Family\, Archie Goes Too Far (1973)\nTo be continued. Come back tomorrow
+ .\n\nPicture: https://enragedantelope.github.io/Zeitgeist365/cards/09-04
+ .jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#09-04
 END:VEVENT
 BEGIN:VEVENT
@@ -3709,12 +3727,12 @@ DTSTART;VALUE=DATE:20240905
 DTEND;VALUE=DATE:20240906
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:Moonrise Kingdom: The Well-Documented Storm
-DESCRIPTION:“...the ferocious and well-documented storm\, which will st
- rike from the east on the 5th of September. In three days' time.”\nMoo
- nrise Kingdom\, Wes Anderson (2012)\nBob Balaban has a red coat\, a clip
- board\, and the whole plot.\n\nPicture: https://enragedantelope.github.i
- o/Zeitgeist365/cards/09-05.jpg
+SUMMARY:All in the Family: I Guess I Forgot
+DESCRIPTION:“September 5\, 1943. Dear diary: It rained all day today. N
+ othing much to tell you. / What happened to the funniest thing you said 
+ you'd never forget? / I guess I forgot.”\nAll in the Family\, Archie G
+ oes Too Far (1973)\nEdith Bunker\, historian.\n\nPicture: https://enrage
+ dantelope.github.io/Zeitgeist365/cards/09-05.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#09-05
 END:VEVENT
 BEGIN:VEVENT
@@ -3724,11 +3742,12 @@ DTSTART;VALUE=DATE:20240906
 DTEND;VALUE=DATE:20240907
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:Dragnet: They Pay Me to Protect Them from Themselves
-DESCRIPTION:“They pay me to protect them from themselves. I'm a cop. / 
- It was Thursday\, September 6th.”\nDragnet\, The Big Jump (1952)\nJust
-  the date\, ma'am.\n\nPicture: https://enragedantelope.github.io/Zeitgei
- st365/cards/09-06.jpg
+SUMMARY:American Movie: My Night of the Living Dead Book?
+DESCRIPTION:“September 6\, and we're October 19. Luckily\, it's just $8
+ 1. / What are they gonna take... my Night of the Living Dead book?”\nA
+ merican Movie\, Chris Smith (1999)\nMark Borchardt has overdue bills and
+  a horror film to finish. It's pronounced "Coe-ven."\n\nPicture: https:/
+ /enragedantelope.github.io/Zeitgeist365/cards/09-06.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#09-06
 END:VEVENT
 BEGIN:VEVENT
@@ -3782,12 +3801,13 @@ DTSTART;VALUE=DATE:20240910
 DTEND;VALUE=DATE:20240911
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:M*A*S*H: Of Course. September 10th.
-DESCRIPTION:“We're celebrating\, Klinger. / Ah\, the alimony's in. / No
- pe. It's Independence Day. / Of course. September 10th. How could I forg
- et?”\nM*A*S*H\, Lil (1978)\nThe 4077th celebrates whenever there's som
- ething to drink.\n\nPicture: https://enragedantelope.github.io/Zeitgeist
- 365/cards/09-10.jpg
+SUMMARY:Seinfeld: Whose Words Are They Gonna Be?
+DESCRIPTION:“Would you please tell the court\, in your own words\, what
+  happened on the afternoon of September 10th? / What do you mean\, in my
+  own words? Whose words are they gonna be?”\nSeinfeld\, The Ticket (19
+ 92)\nNewman's whole defense rests on Kramer. Newman should have paid the
+  ticket.\n\nPicture: https://enragedantelope.github.io/Zeitgeist365/card
+ s/09-10.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#09-10
 END:VEVENT
 BEGIN:VEVENT
@@ -3886,12 +3906,13 @@ DTSTART;VALUE=DATE:20240917
 DTEND;VALUE=DATE:20240918
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:Faking It: A Twin Sighting
-DESCRIPTION:“We haven't had a twin sighting since... / September 17th\,
-  9:22 p.m. That was when Peter checked me out. / I believe he was checki
- ng me out.”\nFaking It\, Remember the Croquembouche (2014)\nThey're id
- entical. He was checking out both.\n\nPicture: https://enragedantelope.g
- ithub.io/Zeitgeist365/cards/09-17.jpg
+SUMMARY:Spaced: You Were Born in Highgate
+DESCRIPTION:“You were born in Highgate to John and Gillian Bisley on 17
+ th September\, 1974. / Your little sister Katie once used all your Batma
+ n comics to decorate a cardboard car.”\nSpaced\, Beginnings (1999)\nTi
+ m and Daisy memorize each other to rent a flat as a "professional couple
+ ." Some wounds are still fresh.\n\nPicture: https://enragedantelope.gith
+ ub.io/Zeitgeist365/cards/09-17.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#09-17
 END:VEVENT
 BEGIN:VEVENT
@@ -3990,12 +4011,12 @@ DTSTART;VALUE=DATE:20240924
 DTEND;VALUE=DATE:20240925
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:Chuck: Day One
-DESCRIPTION:“Today is September 24\, 2007\, Day One. / Today I made con
- tact with the Intersect\, Charles Irving Bartowski\, or rather\, Chuck.
- ”\nChuck\, Chuck Versus Sarah (2012)\nAnd September 24\, 2007 is the d
- ay Chuck premiered. Say hi to the Buy More.\n\nPicture: https://enrageda
- ntelope.github.io/Zeitgeist365/cards/09-24.jpg
+SUMMARY:Mystery Science Theater 3000: If Man Is Still Alive
+DESCRIPTION:“50 years... September 24th\, 2041... at 12:30\, enter. / I
+ f man is still alive.”\nMystery Science Theater 3000\, Time Chasers (1
+ 997)\nIn the year 2525? Start with 2041. They're flying a time machine t
+ hat is clearly a small Cessna.\n\nPicture: https://enragedantelope.githu
+ b.io/Zeitgeist365/cards/09-24.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#09-24
 END:VEVENT
 BEGIN:VEVENT
@@ -4005,11 +4026,11 @@ DTSTART;VALUE=DATE:20240925
 DTEND;VALUE=DATE:20240926
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:Demolition Man: MurderDeathKill!
-DESCRIPTION:“MurderDeathKill! / Last recorded offense\, September 25\, 
- 2010.”\nDemolition Man\, Marco Brambilla (1993)\nBe well. You are fine
- d one credit for a violation of the Verbal Morality Statute.\n\nPicture:
-  https://enragedantelope.github.io/Zeitgeist365/cards/09-25.jpg
+SUMMARY:Parks and Recreation: On a Scale of 98 to 100
+DESCRIPTION:“September 25th. Twitter poll: On a scale of 98 to 100\, ho
+ w annoying is Leslie Knope?”\nParks and Recreation\, TV series\, from 
+ 2009\nThe margin of error is two waffles.\n\nPicture: https://enragedant
+ elope.github.io/Zeitgeist365/cards/09-25.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#09-25
 END:VEVENT
 BEGIN:VEVENT
@@ -4019,13 +4040,12 @@ DTSTART;VALUE=DATE:20240926
 DTEND;VALUE=DATE:20240927
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:Psych: A Clear Psychic Vision
-DESCRIPTION:“I'm getting a clear psychic vision of when the next Camino
-  drug exchange will take place. September 26th. / It's October. / That m
- eans it's almost\, like\, a year away.”\nPsych\, The Amazing Psych-Man
-  & Tap-Man\, Issue #2 (2011)\nShawn Spencer is a fake psychic with a fak
- e calendar.\n\nPicture: https://enragedantelope.github.io/Zeitgeist365/c
- ards/09-26.jpg
+SUMMARY:American Dad!: You're a Libra!
+DESCRIPTION:“I want to know everything about you. / Really? Well\, I wa
+ s born September 26th. / You're a Libra! I need to know more!”\nAmeric
+ an Dad!\, TV series\, from 2005\nStan Smith tries listening to his wife.
+  So far\, so good.\n\nPicture: https://enragedantelope.github.io/Zeitgei
+ st365/cards/09-26.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#09-26
 END:VEVENT
 BEGIN:VEVENT
@@ -4035,12 +4055,13 @@ DTSTART;VALUE=DATE:20240927
 DTEND;VALUE=DATE:20240928
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:Glee: The New End of the World Date
-DESCRIPTION:“The new end of the world date is September 27\, 2014. / Th
- at gives us like two whole years of giving love and brutal honesty...”
- \nGlee\, Glee\, Actually (2012)\nBrittany S. Pierce has found a better M
- ayan calendar.\n\nPicture: https://enragedantelope.github.io/Zeitgeist36
- 5/cards/09-27.jpg
+SUMMARY:Everything Sucks!: The New Star Wars Movies Are Gonna Be Awesome
+DESCRIPTION:“And here are your announcements for Friday\, September 27\
+ , 1996. / The new Star Wars movies are gonna be awesome. / They're not n
+ ew. They're just ruining the originals with digital garb.”\nEverything
+  Sucks!\, Plutonium (2018)\nThe Special Editions argument\, four months 
+ before the Special Editions.\n\nPicture: https://enragedantelope.github.
+ io/Zeitgeist365/cards/09-27.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#09-27
 END:VEVENT
 BEGIN:VEVENT
@@ -4141,12 +4162,12 @@ DTSTART;VALUE=DATE:20241004
 DTEND;VALUE=DATE:20241005
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:In the Loop: Congratulations on the New Baby
-DESCRIPTION:“I could write it on a cake! With those little silver balls
- . / "Your hack husband betrayed you on October 4th... and congratulation
- s on the new baby."”\nIn the Loop\, Armando Iannucci (2009)\nYeah\, ma
- ybe it's better to spike it\, yeah.\n\nPicture: https://enragedantelope.
- github.io/Zeitgeist365/cards/10-04.jpg
+SUMMARY:The Great British Bake Off: Just the Bun?
+DESCRIPTION:“Cinnamon Bun Day is October 4th. / What are they celebrati
+ ng on October 4th? Just the bun? / Just the existence of the bun itself.
+ ”\nThe Great British Bake Off\, Festival Week (2019)\nIt's real. In Sw
+ eden\, October 4 is Kanelbullens dag.\n\nPicture: https://enragedantelop
+ e.github.io/Zeitgeist365/cards/10-04.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#10-04
 END:VEVENT
 BEGIN:VEVENT
@@ -4170,13 +4191,12 @@ DTSTART;VALUE=DATE:20241006
 DTEND;VALUE=DATE:20241007
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:The Big Bang Theory: Is This Your Card?
-DESCRIPTION:“Now remind me\, what's your birthday? / October sixth. / O
- kay\, October is the tenth month. So one plus zero is one\, plus six is 
- seven...”\nThe Big Bang Theory\, The Prestidigitation Approximation (2
- 011)\nHoward does magic. Sheldon wonders why he doesn't have a doctorate
- .\n\nPicture: https://enragedantelope.github.io/Zeitgeist365/cards/10-06
- .jpg
+SUMMARY:Quantum Leap: I'm Future Boy\, Remember?
+DESCRIPTION:“Where am I\, Al? / St. Louis\, October 6\, 1957. / How'd y
+ ou know that? / I'm Future Boy\, remember?”\nQuantum Leap\, Future Boy
+  (1991)\nSam Beckett\, actual time traveler\, leaps into the sidekick on
+  a TV show about time travel.\n\nPicture: https://enragedantelope.github
+ .io/Zeitgeist365/cards/10-06.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#10-06
 END:VEVENT
 BEGIN:VEVENT
@@ -4216,12 +4236,12 @@ DTSTART;VALUE=DATE:20241009
 DTEND;VALUE=DATE:20241010
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:Timecop: Don't Get Sentimental
-DESCRIPTION:“Sunday\, October 9\, 1994. / ...I'll be 16 tomorrow. / ...
- Man\, this is weird. / Yeah? Well\, don't get sentimental and try to vis
- it yourself.”\nTimecop\, Peter Hyams (1994)\nRule one of time travel\,
-  Van Damme edition. Touch your younger self and you both turn to goo.\n\
- nPicture: https://enragedantelope.github.io/Zeitgeist365/cards/10-09.jpg
+SUMMARY:Everybody Loves Raymond: I E-Hat My Mom
+DESCRIPTION:“October 9th\, 1974. A single entry on this particular day.
+  / "Not much to report\, except... I e-hat my Mom." / That's it?”\nEve
+ rybody Loves Raymond\, TV series\, from 1996\nThe code has held for deca
+ des. Nobody crack it.\n\nPicture: https://enragedantelope.github.io/Zeit
+ geist365/cards/10-09.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#10-09
 END:VEVENT
 BEGIN:VEVENT
@@ -4261,12 +4281,12 @@ DTSTART;VALUE=DATE:20241012
 DTEND;VALUE=DATE:20241013
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:Horrible Histories: Sometimes He Got a Little Confused
-DESCRIPTION:“"Captain's Log\, October 12th\, 1492. I\, Christopher Colu
- mbus\, am heading westwards on my ship\, the Santa Maria."”\nHorrible 
- Histories\, Measly Middle Ages (2009)\nThe BBC on Columbus: one of the w
- orld's greatest explorers\, but sometimes he got a little confused.\n\nP
- icture: https://enragedantelope.github.io/Zeitgeist365/cards/10-12.jpg
+SUMMARY:Unbreakable Kimmy Schmidt: The Spoo-ookiest Number\, Minus One
+DESCRIPTION:“What date did you give the vendors? / Tonight. October 12t
+ h. I remembered it like this: October is Halloween month\, and 12 is the
+  spoo-ookiest number\, minus one.”\nUnbreakable Kimmy Schmidt\, TV ser
+ ies\, from 2015\nIt's a good system. It just isn't the right date.\n\nPi
+ cture: https://enragedantelope.github.io/Zeitgeist365/cards/10-12.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#10-12
 END:VEVENT
 BEGIN:VEVENT
@@ -4276,12 +4296,11 @@ DTSTART;VALUE=DATE:20241013
 DTEND;VALUE=DATE:20241014
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:The X-Files: We Shared the Same Birthday
-DESCRIPTION:“His birth date is wrong. / October 13. We shared the same 
- birthday.”\nThe X-Files\, This (2018)\nFox Mulder was born on October 
- 13. So was Chris Carter\, whose company is called Ten Thirteen. The trut
- h is right there.\n\nPicture: https://enragedantelope.github.io/Zeitgeis
- t365/cards/10-13.jpg
+SUMMARY:The Middle: Sue Heck Was in the House!
+DESCRIPTION:“See? I was here. October 13\, 2010. Sue Heck was in the ho
+ use! / Uh\, congratulations?”\nThe Middle\, TV series\, from 2009\nThe
+  school kept losing track of her. She started keeping evidence.\n\nPictu
+ re: https://enragedantelope.github.io/Zeitgeist365/cards/10-13.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#10-13
 END:VEVENT
 BEGIN:VEVENT
@@ -4339,13 +4358,12 @@ DTSTART;VALUE=DATE:20241017
 DTEND;VALUE=DATE:20241018
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:The Royal Tenenbaums: Make Yours Like Mine
-DESCRIPTION:“17 October\, third examination of Dudley Heinsbergen. / Al
- l right\, Dudley\, make yours like mine.”\nThe Royal Tenenbaums\, Wes 
- Anderson (2001)\nDudley suffers from a rare disorder combining symptoms 
- of amnesia\, dyslexia\, and color blindness\, with a highly acute sense 
- of hearing.\n\nPicture: https://enragedantelope.github.io/Zeitgeist365/c
- ards/10-17.jpg
+SUMMARY:Futurama: 14 Birds Were Flying by the Window
+DESCRIPTION:“Don't use this memory ray so I can remember what happened 
+ back then? / It was October 17th at 1:54 p.m. and 14 birds were flying b
+ y the window.”\nFuturama\, Crimes of the Hot (2002)\nHe can't find his
+  slippers\, but he counted the birds.\n\nPicture: https://enragedantelop
+ e.github.io/Zeitgeist365/cards/10-17.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#10-17
 END:VEVENT
 BEGIN:VEVENT
@@ -4505,13 +4523,14 @@ DTSTART;VALUE=DATE:20241028
 DTEND;VALUE=DATE:20241029
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:Yes\, Prime Minister: Masterly Reply!
-DESCRIPTION:“Masterly reply! I said\, "I refer the honourable member to
-  the speech I made on October 28th." / Did he remember what you'd said? 
- / No. Neither did I\, come to that. Still\, it shut him up.”\nYes\, Pr
- ime Minister\, The Tangled Web (1988)\nHow to win an argument\, by the R
- t Hon Jim Hacker MP.\n\nPicture: https://enragedantelope.github.io/Zeitg
- eist365/cards/10-28.jpg
+SUMMARY:It's Always Sunny in Philadelphia: Who Are These People?
+DESCRIPTION:“From October 28th\, 2008\, to November 1st\, 2008\, you we
+ re issued a series of parking citations totaling $1\,300. / Who are thes
+ e people? / These people are here to corroborate my story.”\nIt's Alwa
+ ys Sunny in Philadelphia\, The World Series Defense (2009)\nThe gang goe
+ s to court over parking tickets. Somehow this involves the World Series 
+ and a tunnel.\n\nPicture: https://enragedantelope.github.io/Zeitgeist365
+ /cards/10-28.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#10-28
 END:VEVENT
 BEGIN:VEVENT
@@ -4566,12 +4585,12 @@ DTSTART;VALUE=DATE:20241101
 DTEND;VALUE=DATE:20241102
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:Flight of the Conchords: It Happened Earlier Today
-DESCRIPTION:“I'll always remember the day of that most horrible murder.
- .. the 1st of November. / Oh\, that's today's date. / Weird. / Yeah\, it
- 's today's date. It happened earlier today.”\nFlight of the Conchords\
- , TV series\, from 2007\nAlways remember. Or at least until lunch.\n\nPi
- cture: https://enragedantelope.github.io/Zeitgeist365/cards/11-01.jpg
+SUMMARY:Bob's Burgers: You Bought a Tree on November 1!
+DESCRIPTION:“The only reason we're even driving around on Christmas Eve
+ \, Lin\, is because you bought a tree on November 1! / Your negative att
+ itude is what probably killed our tree.”\nBob's Burgers\, Christmas in
+  the Car (2013)\nThis was the first of three trees.\n\nPicture: https://
+ enragedantelope.github.io/Zeitgeist365/cards/11-01.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#11-01
 END:VEVENT
 BEGIN:VEVENT
@@ -4610,12 +4629,12 @@ DTSTART;VALUE=DATE:20241104
 DTEND;VALUE=DATE:20241105
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:The Simpsons: Ralph for President
-DESCRIPTION:“On November 4th\, vote for the latest in a long line of gr
- eat American leaders.”\nThe Simpsons\, E Pluribus Wiggum (2008)\n"I wa
- nt a tricycle\, and a dog who won't chew my Hot Wheels." You have my vot
- e\, Ralph Wiggum.\n\nPicture: https://enragedantelope.github.io/Zeitgeis
- t365/cards/11-04.jpg
+SUMMARY:Charmed: 17th? 16th? Damn It.
+DESCRIPTION:“You don't remember my birthday? / I remember. / Okay\, uh\
+ , what is it? / November 3rd. / November 4th? / 17th? 16th? / Damn it.
+ ”\nCharmed\, TV series\, from 2018\nHe had four guesses. It was the si
+ xteenth.\n\nPicture: https://enragedantelope.github.io/Zeitgeist365/card
+ s/11-04.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#11-04
 END:VEVENT
 BEGIN:VEVENT
@@ -4686,11 +4705,11 @@ DTSTART;VALUE=DATE:20241109
 DTEND;VALUE=DATE:20241110
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:Bridget Jones's Diary: Birthday: 33
-DESCRIPTION:“November 9. Weight: 138 pounds. Cigarettes: 3. Birthday: 3
- 3.”\nBridget Jones's Diary\, Sharon Maguire (2001)\nHappy birthday\, B
- ridget Jones. The soup is supposed to be blue.\n\nPicture: https://enrag
- edantelope.github.io/Zeitgeist365/cards/11-09.jpg
+SUMMARY:Dark: But What Year?
+DESCRIPTION:“What day is it today? / November 9th. / I know this sounds
+  crazy... but what year? / '86.”\nDark\, Gestern und Heute (2017)\nIn 
+ Winden it is always polite to ask.\n\nPicture: https://enragedantelope.g
+ ithub.io/Zeitgeist365/cards/11-09.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#11-09
 END:VEVENT
 BEGIN:VEVENT
@@ -4714,12 +4733,13 @@ DTSTART;VALUE=DATE:20241111
 DTEND;VALUE=DATE:20241112
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:The Simpsons: The End
-DESCRIPTION:“And so on November 11th\, 1918\, the guns fell silent and 
- peace returned. / The End. / Very good\, Bart.”\nThe Simpsons\, Specia
- l Edna (a.k.a. Love and Marking) (2003)\nA perfect history report. Every
- one is as surprised as you are.\n\nPicture: https://enragedantelope.gith
- ub.io/Zeitgeist365/cards/11-11.jpg
+SUMMARY:Green Acres: I'd Like to Enter That One
+DESCRIPTION:“First prize is an all-expense vacation to Verdun to watch 
+ the Kaiser sign the armistice. / I'd like to enter that one. / Sorry\, b
+ ut you have to send in your entry blank before November 11th\, 1918.”\
+ nGreen Acres\, Guess Who's Not Going to the Luau? (1968)\nSam Drucker's 
+ general store does not rotate its stock.\n\nPicture: https://enragedante
+ lope.github.io/Zeitgeist365/cards/11-11.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#11-11
 END:VEVENT
 BEGIN:VEVENT
@@ -4759,12 +4779,11 @@ DTSTART;VALUE=DATE:20241114
 DTEND;VALUE=DATE:20241115
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:How I Met Your Mother: Five Mysterious Lights
-DESCRIPTION:“November 14th\, 1982. Everglades National Park\, Florida. 
- / Five mysterious lights dance in the night sky.”\nHow I Met Your Moth
- er\, Tailgate (2012)\nA ray shoots down\, lifting the park ranger. Marsh
- all believes.\n\nPicture: https://enragedantelope.github.io/Zeitgeist365
- /cards/11-14.jpg
+SUMMARY:How I Met Your Mother: We Played Hacky Sack Once
+DESCRIPTION:“We played Hacky Sack together once freshman year\, Daryl. 
+ Once. / November 14\, 1996. That is the best memory ever.”\nHow I Met 
+ Your Mother\, The Final Page (1) (2012)\nDaryl has made merchandise.\n\n
+ Picture: https://enragedantelope.github.io/Zeitgeist365/cards/11-14.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#11-14
 END:VEVENT
 BEGIN:VEVENT
@@ -4819,14 +4838,13 @@ DTSTART;VALUE=DATE:20241118
 DTEND;VALUE=DATE:20241119
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:Lois & Clark: The New Adventures of Superman: Easiest 10 Spot I E
- ver Made
-DESCRIPTION:“Shall I tell you your birthday? / Got 10 bucks says you ca
- n't do it. / It's November 18th\, 1949. / Not even close. August 24th\, 
- 1951. Easiest 10 spot I ever made.”\nLois & Clark: The New Adventures 
- of Superman\, TV series\, from 1993\nFaster than a speeding bullet. Wors
- e than a carnival guesser.\n\nPicture: https://enragedantelope.github.io
- /Zeitgeist365/cards/11-18.jpg
+SUMMARY:South Park: At Groobie Hill's Funland
+DESCRIPTION:“It is with a very heavy heart that I must inform you that 
+ your son Kenny was killed in battle / on the morning of November 18 at G
+ roobie Hill's Funland in Chattanooga!”\nSouth Park\, The Red Badge of 
+ Gayness (1999)\nCartman takes a historical reenactment one theme park to
+ o far. You know who was the only casualty.\n\nPicture: https://enragedan
+ telope.github.io/Zeitgeist365/cards/11-18.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#11-18
 END:VEVENT
 BEGIN:VEVENT
@@ -4866,12 +4884,12 @@ DTSTART;VALUE=DATE:20241121
 DTEND;VALUE=DATE:20241122
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:Doctor Who: Sheffield It Is!
-DESCRIPTION:“...or Ian Dury at the Top Rank\, Sheffield\, England\, Ear
- th\, 21st November 1979\, what do you think? / Sheffield it is! / Hold o
- n tight.”\nDoctor Who\, Tooth and Claw (2006)\nThey land in 1879 with 
- a werewolf. Close enough.\n\nPicture: https://enragedantelope.github.io/
- Zeitgeist365/cards/11-21.jpg
+SUMMARY:Doctor Who: I Should... Go.
+DESCRIPTION:“Tell me the exact date. / November 21st\, 2059. / Right. O
+ kay. Fine. / Is there something wrong? / I should... go. I... really sho
+ uld go.”\nDoctor Who\, The Waters of Mars (2009)\nWhen the Doctor asks
+  you for the date and then backs toward the door\, follow him.\n\nPictur
+ e: https://enragedantelope.github.io/Zeitgeist365/cards/11-21.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#11-21
 END:VEVENT
 BEGIN:VEVENT
@@ -4881,12 +4899,12 @@ DTSTART;VALUE=DATE:20241122
 DTEND;VALUE=DATE:20241123
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:Angel: There Was No Second Gunman
-DESCRIPTION:“Dallas\, November 22nd\, 1963. There was no second gunman.
-  Oswald acted alone. / Oh\, my God.”\nAngel\, The Magic Bullet (2003)\
- nA conspiracy bookstore owner hears the one theory he was not ready for.
- \n\nPicture: https://enragedantelope.github.io/Zeitgeist365/cards/11-22.
- jpg
+SUMMARY:American Vandal: The Turd Burglar Card
+DESCRIPTION:“If you first saw the Turd Burglar card in DeMarcus' wallet
+  on November 9th\, / then why did you wait two weeks until November 22nd
+  to say something?”\nAmerican Vandal\, TV series\, from 2017\nTelevisi
+ on's most serious investigation of its least serious crime.\n\nPicture: 
+ https://enragedantelope.github.io/Zeitgeist365/cards/11-22.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#11-22
 END:VEVENT
 BEGIN:VEVENT
@@ -4896,12 +4914,11 @@ DTSTART;VALUE=DATE:20241123
 DTEND;VALUE=DATE:20241124
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:Doctor Who: Always Liked That Date
-DESCRIPTION:“There is no Clara Oswald. I invented her. I made her up. B
- orn 23rd November\, 1986. / Yeah\, I chose that date. Always liked it.
- ”\nDoctor Who\, Death in Heaven (2014)\nSo does everyone here: Doctor 
- Who first aired on November 23\, 1963.\n\nPicture: https://enragedantelo
- pe.github.io/Zeitgeist365/cards/11-23.jpg
+SUMMARY:Good Luck Charlie: July 12th. November 23rd. Got It.
+DESCRIPTION:“Oh\, yeah? When's my birthday? / July 12th. / November 23r
+ d. / Got it.”\nGood Luck Charlie\, TV series\, from 2010\nDad of the y
+ ear missed by 134 days.\n\nPicture: https://enragedantelope.github.io/Ze
+ itgeist365/cards/11-23.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#11-23
 END:VEVENT
 BEGIN:VEVENT
@@ -4911,13 +4928,12 @@ DTSTART;VALUE=DATE:20241124
 DTEND;VALUE=DATE:20241125
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:Prison Break: 30-Day Drunk and Disorderly
-DESCRIPTION:“But how could I have hijacked a plane in Portland on Novem
- ber 24th when I was in Folsom finishing up a 30-day drunk and disorderly
- ?”\nPrison Break\, The Old Head (2005)\nThe real D.B. Cooper jumped ou
- t of a plane on November 24\, 1971\, and nobody has heard from him since
- .\n\nPicture: https://enragedantelope.github.io/Zeitgeist365/cards/11-24
- .jpg
+SUMMARY:Rowan & Martin's Laugh-In: You Mind Not Sitting Together?
+DESCRIPTION:“You mind not sitting together? / That'll be all right. / G
+ ood. I've got one for April the 6th and one for November 24th.”\nRowan
+  & Martin's Laugh-In\, Outtakes (1968)\nThe theater has excellent seats.
+  They are 232 days apart.\n\nPicture: https://enragedantelope.github.io/
+ Zeitgeist365/cards/11-24.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#11-24
 END:VEVENT
 BEGIN:VEVENT
@@ -4927,12 +4943,12 @@ DTSTART;VALUE=DATE:20241125
 DTEND;VALUE=DATE:20241126
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:Cheers: Don't Tell Vera the Number
-DESCRIPTION:“Look\, if anybody asks\, on November 25th\, I bought you a
-  Mercedes for business reasons. / It's got one of those car phones\, rig
- ht? / Yeah. / Don't tell Vera the number.”\nCheers\, TV series\, from 
- 1982\nNorm Peterson has his priorities in order.\n\nPicture: https://enr
- agedantelope.github.io/Zeitgeist365/cards/11-25.jpg
+SUMMARY:Red Dwarf: Gazpacho Soup Day
+DESCRIPTION:“Next entry... July 17th: Auntie Maggie's birthday. / Novem
+ ber 25th: Gazpacho soup day. / That's six weeks before the crew got wipe
+ d out.”\nRed Dwarf\, Me² (1988)\nHappy Gazpacho Soup Day. It's served
+  cold. Do not send it back.\n\nPicture: https://enragedantelope.github.i
+ o/Zeitgeist365/cards/11-25.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#11-25
 END:VEVENT
 BEGIN:VEVENT
@@ -4942,11 +4958,12 @@ DTSTART;VALUE=DATE:20241126
 DTEND;VALUE=DATE:20241127
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:Code Black: You've Been Served
-DESCRIPTION:“...born November 26th\, 1990? / Well\, then\, son\, you've
-  been served.”\nCode Black\, The Same as Air (2018)\nWishing a happy b
- irthday is the oldest trick in the process server's book.\n\nPicture: ht
- tps://enragedantelope.github.io/Zeitgeist365/cards/11-26.jpg
+SUMMARY:Ted Lasso: Tina Turner? November 26th.
+DESCRIPTION:“I know everybody's birthday. / Really? Liam Neeson. / June
+  7th. / Tina Turner. / November 26th.”\nTed Lasso\, Midnight Train to 
+ Royston (2021)\nCorrect again: Tina Turner was born November 26\, 1939. 
+ Simply the best.\n\nPicture: https://enragedantelope.github.io/Zeitgeist
+ 365/cards/11-26.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#11-26
 END:VEVENT
 BEGIN:VEVENT
@@ -5181,11 +5198,11 @@ DTSTART;VALUE=DATE:20241212
 DTEND;VALUE=DATE:20241213
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:The Simpsons: Dear Sally
-DESCRIPTION:“Dear Sally. In response to your letter of December 12\, 19
- 66\, / me favorite color is blue...”\nThe Simpsons\, Brush with Greatn
- ess (1991)\nRingo Starr answers every piece of fan mail. He's just a lit
- tle behind.\n\nPicture: https://enragedantelope.github.io/Zeitgeist365/c
+SUMMARY:Reba: 19-None of Your Business
+DESCRIPTION:“What is your full name? / Reba Nell Hart. / And what's you
+ r date of birth? / December the 12th. / 19... / 19-none of your business
+ . Move on.”\nReba\, TV series\, from 2001\nThe witness is friendly up 
+ to a point.\n\nPicture: https://enragedantelope.github.io/Zeitgeist365/c
  ards/12-12.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#12-12
 END:VEVENT
@@ -5364,9 +5381,9 @@ SUMMARY:The Simpsons: Christmas in Hollis
 DESCRIPTION:“♪ It was December 24th\, on Hollis Ave in the dark ♪ /
   ♪ When I seen a man chillin' with his dog at the park ♪”\nThe Sim
  psons\, The Fight Before Christmas (2010)\nRun-DMC's "Christmas in Holli
- s" plays at the North Pole office party. Santa is Krusty\, and the budge
- t is on fire.\n\nPicture: https://enragedantelope.github.io/Zeitgeist365
- /cards/12-24.jpg
+ s" plays at the North Pole office party. Santa is Krusty. The workshop h
+ as seen better days.\n\nPicture: https://enragedantelope.github.io/Zeitg
+ eist365/cards/12-24.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#12-24
 END:VEVENT
 BEGIN:VEVENT
@@ -5378,9 +5395,9 @@ RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
 SUMMARY:The Simpsons: We Hate Springfield Day
 DESCRIPTION:“I declare today\, December 25\, "We Hate Springfield Day."
- ”\nThe Simpsons\, Bart-Mangled Banner (2004)\nCongress makes it offici
- al. Merry Christmas\, Springfield.\n\nPicture: https://enragedantelope.g
- ithub.io/Zeitgeist365/cards/12-25.jpg
+ ”\nThe Simpsons\, Bart-Mangled Banner (2004)\nOne town\, unanimously h
+ ated\, by official decree. Merry Christmas\, Springfield.\n\nPicture: ht
+ tps://enragedantelope.github.io/Zeitgeist365/cards/12-25.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#12-25
 END:VEVENT
 BEGIN:VEVENT
@@ -5406,12 +5423,12 @@ DTSTART;VALUE=DATE:20241227
 DTEND;VALUE=DATE:20241228
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:Oz: One of Them TV Evangelists
-DESCRIPTION:“Convicted December 27th\, 2000\; embezzlement and petty la
- rceny. Nine years\, up for parole in five. / He's one of them TV evangel
- ists.”\nOz\, Conversions (2001)\nLuke Perry plays the preacher. Please
-  give generously.\n\nPicture: https://enragedantelope.github.io/Zeitgeis
- t365/cards/12-27.jpg
+SUMMARY:All Rise: Hit Me.
+DESCRIPTION:“Where were you on December 27th? / Hmm. Oh! That's the day
+  of the robbery\, right? / I'm gonna need you to be more matter-of-fact 
+ with your answers\, so let's start again. / Hit me.”\nAll Rise\, TV se
+ ries\, from 2019\nWitness prep is going great.\n\nPicture: https://enrag
+ edantelope.github.io/Zeitgeist365/cards/12-27.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#12-27
 END:VEVENT
 BEGIN:VEVENT
@@ -5421,12 +5438,12 @@ DTSTART;VALUE=DATE:20241228
 DTEND;VALUE=DATE:20241229
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:Silver Linings Playbook: Same Day as the Dance Competition
-DESCRIPTION:“When is the game? / December 28\, last game of the season.
-  / Oh\, my God. Same day as the Benjamin Franklin Hotel open dance compe
- tition.”\nSilver Linings Playbook\, David O. Russell (2012)\nEagles\, 
- Cowboys\, a parlay\, and a big lift. Nothing can go wrong.\n\nPicture: h
- ttps://enragedantelope.github.io/Zeitgeist365/cards/12-28.jpg
+SUMMARY:Ted Lasso: Sexy December 28th
+DESCRIPTION:“We can do Sexy Boxing Day. / Can't. I've got a match all d
+ ay. / Sexy December 28th. / 28th. Sexiest of all the days.”\nTed Lasso
+ \, Carol of the Bells (2021)\nSexy Christmas has been postponed. Wear th
+ e bow anyway.\n\nPicture: https://enragedantelope.github.io/Zeitgeist365
+ /cards/12-28.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#12-28
 END:VEVENT
 BEGIN:VEVENT
@@ -5436,12 +5453,15 @@ DTSTART;VALUE=DATE:20241229
 DTEND;VALUE=DATE:20241230
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:The Path: The Day Our Book Was Finished
-DESCRIPTION:“December 29th will forever be marked as the day our book w
- as finished\, / and the day our lives truly began.”\nThe Path\, The Mi
- racle (2016)\nThe leader of a cult would like you to save the date. Don'
- t sign anything.\n\nPicture: https://enragedantelope.github.io/Zeitgeist
- 365/cards/12-29.jpg
+SUMMARY:The War of the Worlds: Next Century: A Day on Which We Celebrate 
+ No Anniversary
+DESCRIPTION:“Today is December 29\, an exceptional day. / A day on whic
+ h we celebrate no anniversary! / Today\, there have been no noteworthy d
+ eaths\, but maybe there have been some worthwhile births.”\nThe War of
+  the Worlds: Next Century\, Piotr Szulkin (1981)\nThe Martians have land
+ ed and the local news has run out of things to say. This calendar takes 
+ it personally.\n\nPicture: https://enragedantelope.github.io/Zeitgeist36
+ 5/cards/12-29.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#12-29
 END:VEVENT
 BEGIN:VEVENT
@@ -5466,11 +5486,12 @@ DTSTART;VALUE=DATE:20241231
 DTEND;VALUE=DATE:20250101
 RRULE:FREQ=YEARLY
 TRANSP:TRANSPARENT
-SUMMARY:Futurama: December 31\, 2999
-DESCRIPTION:“Wait a minute. Is that blimp accurate? / Yup. It's Decembe
- r 31\, 2999.”\nFuturama\, Space Pilot 3000 (1999)\nHappy New Year! Sta
- y away from the cryogenic tubes. Three... two... one...\n\nPicture: http
- s://enragedantelope.github.io/Zeitgeist365/cards/12-31.jpg
+SUMMARY:Futurama: Hovering Squid World 97A
+DESCRIPTION:“What happened to me\, Philip J. Fry\, on the night of Dece
+ mber 31\, 1999? / Clarification request. Are you the Philip J. Fry from 
+ Earth or the Philip J. Fry from Hovering Squid World 97-A?”\nFuturama\
+ , The Why of Fry (2003)\nAlways specify which Philip J. Fry.\n\nPicture:
+  https://enragedantelope.github.io/Zeitgeist365/cards/12-31.jpg
 URL:https://enragedantelope.github.io/Zeitgeist365/#12-31
 END:VEVENT
 END:VCALENDAR

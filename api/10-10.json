@@ -21,7 +21,7 @@
    "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/10-10.jpg",
    "link": "https://enragedantelope.github.io/Zeitgeist365/#10-10",
    "credit": "Frinkiac",
-   "creditUrl": "https://frinkiac.com/caption/S36E16/339047"
+   "creditUrl": "https://frinkiac.com/caption/S36E16/334042"
   },
   {
    "id": "10-10-2",
@@ -45,6 +45,26 @@
   },
   {
    "id": "10-10-3",
+   "title": "That's Astrology, Not Astronomy",
+   "quote": "What star sign are you if you was born on the 10th of October? / That's astrology, not astronomy. / What's the difference?",
+   "show": "Detectorists",
+   "where": "TV series, from 2014",
+   "why": "Libra, for the record.",
+   "kind": "said",
+   "main": true,
+   "still": "series",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/10-10-3.webp",
+   "width": 1280,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/10-10-3.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/10-10-3.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/10-10-3.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#10-10-3",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com/shows/3451/detectorists"
+  },
+  {
+   "id": "10-10-4",
    "title": "Greetings, My Friend",
    "quote": "",
    "show": "Ed Wood",
@@ -53,18 +73,18 @@
    "kind": "born",
    "main": false,
    "still": "",
-   "image": "https://enragedantelope.github.io/Zeitgeist365/img/10-10-3.webp",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/10-10-4.webp",
    "width": 1280,
    "height": 696,
-   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/10-10-3.webp",
-   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/10-10-3.jpg",
-   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/10-10-3.jpg",
-   "link": "https://enragedantelope.github.io/Zeitgeist365/#10-10-3",
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/10-10-4.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/10-10-4.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/10-10-4.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#10-10-4",
    "credit": "FilmGrab",
    "creditUrl": "https://film-grab.com/2016/04/12/ed-wood/"
   },
   {
-   "id": "10-10-4",
+   "id": "10-10-5",
    "title": "Bart the Murderer",
    "quote": "",
    "show": "The Simpsons",
@@ -73,15 +93,15 @@
    "kind": "aired",
    "main": false,
    "still": "",
-   "image": "https://enragedantelope.github.io/Zeitgeist365/img/10-10-4.webp",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/10-10-5.webp",
    "width": 960,
-   "height": 720,
-   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/10-10-4.webp",
-   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/10-10-4.jpg",
-   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/10-10-4.jpg",
-   "link": "https://enragedantelope.github.io/Zeitgeist365/#10-10-4",
+   "height": 590,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/10-10-5.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/10-10-5.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/10-10-5.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#10-10-5",
    "credit": "Frinkiac",
-   "creditUrl": "https://frinkiac.com/caption/S03E04/397230"
+   "creditUrl": "https://frinkiac.com/caption/S03E04/599307"
   }
  ]
 }

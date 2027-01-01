@@ -5,11 +5,11 @@
  "options": [
   {
    "id": "07-12",
-   "title": "The President Is a Duck",
-   "quote": "July 12th. The President of the United States... is a duck?",
-   "show": "South Park",
-   "where": "You're Getting Old (2011)",
-   "why": "Trailer voice: \"A duck is president, and the whole country is going to the dogs.\"",
+   "title": "When's My Birthday?",
+   "quote": "I was fully involved in the raising of three kids. / Oh, yeah? When's my birthday? / July 12th. / November 23rd. / Got it.",
+   "show": "Good Luck Charlie",
+   "where": "Study Date (2010)",
+   "why": "He did not have it.",
    "kind": "said",
    "main": true,
    "still": "episode",
@@ -21,7 +21,7 @@
    "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/07-12.jpg",
    "link": "https://enragedantelope.github.io/Zeitgeist365/#07-12",
    "credit": "TVmaze",
-   "creditUrl": "https://www.tvmaze.com/episodes/8134/south-park-15x07-youre-getting-old"
+   "creditUrl": "https://www.tvmaze.com/episodes/66990/good-luck-charlie-1x01-study-date"
   },
   {
    "id": "07-12-2",

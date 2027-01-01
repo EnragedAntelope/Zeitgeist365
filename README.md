@@ -2,7 +2,7 @@
 
 A nerdy TV or movie screenshot for every day of the year, on a retro TV whose living room redecorates itself to match the show.
 
-366 days (February 29 included), 1,194 screenshots. Every day opens on a quote that says the date, shown as a subtitle, from The Simpsons, Futurama, Twin Peaks, 30 Rock, Red Dwarf, Star Trek, Fawlty Towers and about 230 other shows and films. The funniest line comes first. Where there is more than one such quote, the site picks at random.
+366 days (February 29 included), 1,268 screenshots. Every day opens on a quote that says the date, shown as a subtitle, from The Simpsons, Futurama, Twin Peaks, 30 Rock, Red Dwarf, Star Trek, Fawlty Towers and about 390 other shows and films. The funniest line comes first. Where there is more than one such quote, the site picks at random.
 
 The **Another one** button goes through the rest: what happens in a story that day, what premiered, birthdays, and real (or "real") holidays. That is where most of Star Wars lives, since nobody in that galaxy uses our calendar.
 
@@ -24,7 +24,7 @@ python3 tools/build.py --cards
 python3 -m http.server
 ```
 
-Then open http://localhost:8000. The `--cards` step draws the wallpapers, about 340 MB, which is why they are not in the repository.
+Then open http://localhost:8000. The `--cards` step draws the wallpapers, about 375 MB, which is why they are not in the repository.
 
 ## Use it from other things
 

@@ -5,11 +5,11 @@
  "options": [
   {
    "id": "06-21",
-   "title": "Invoking the Bro Code",
-   "quote": "I'm invoking the bro code. / June 21st, 2010, who covered for you when Vanessa caught you flirting with that unnaturally enhanced waitress?",
-   "show": "Baby Daddy",
-   "where": "I Told You So (2012)",
-   "why": "The statute of limitations on this is never.",
+   "title": "17 Billion Snake Lives",
+   "quote": "17 billion snake lives ended on June 21, 2026.",
+   "show": "Rick and Morty",
+   "where": "Rattlestar Ricklactica (2019)",
+   "why": "The snakes had their own Terminator. It did not go well for the snakes.",
    "kind": "said",
    "main": true,
    "still": "episode",
@@ -21,18 +21,18 @@
    "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/06-21.jpg",
    "link": "https://enragedantelope.github.io/Zeitgeist365/#06-21",
    "credit": "TVmaze",
-   "creditUrl": "https://www.tvmaze.com/episodes/32832/baby-daddy-1x02-i-told-you-so"
+   "creditUrl": "https://www.tvmaze.com/episodes/1751881/rick-and-morty-4x05-rattlestar-ricklactica"
   },
   {
    "id": "06-21-2",
-   "title": "Burt Macklin, FBI",
-   "quote": "Burt Macklin, FBI.",
-   "show": "Parks and Recreation",
-   "where": "Chris Pratt as Andy Dwyer",
-   "why": "Chris Pratt was born June 21, 1979. You thought he was dead. So did the president's enemies.",
-   "kind": "born",
-   "main": false,
-   "still": "",
+   "title": "Invoking the Bro Code",
+   "quote": "I'm invoking the bro code. / June 21st, 2010, who covered for you when Vanessa caught you flirting with that unnaturally enhanced waitress?",
+   "show": "Baby Daddy",
+   "where": "I Told You So (2012)",
+   "why": "The statute of limitations on this is never.",
+   "kind": "said",
+   "main": true,
+   "still": "show",
    "image": "https://enragedantelope.github.io/Zeitgeist365/img/06-21-2.webp",
    "width": 1280,
    "height": 720,
@@ -41,7 +41,7 @@
    "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/06-21-2.jpg",
    "link": "https://enragedantelope.github.io/Zeitgeist365/#06-21-2",
    "credit": "TVmaze",
-   "creditUrl": "https://www.tvmaze.com"
+   "creditUrl": "https://www.tvmaze.com/shows/351/baby-daddy"
   }
  ]
 }

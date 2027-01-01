@@ -5,11 +5,11 @@
  "options": [
   {
    "id": "08-05",
-   "title": "A Sad Day Down Here in Savannah",
-   "quote": "August 5th, 1955. It's a sad day down here in Savannah. / Local magnate Bill Bourbon was killed last night, and all y'all have congregated tonight for a meal to celebrate Bill...",
-   "show": "The Office",
-   "where": "Murder (2009)",
-   "why": "The company may be going under, so Michael Scott does the accent for the rest of the day.",
+   "title": "Say What Now?",
+   "quote": "This is shaping up to be a really horrible Saturday. / It is no longer Saturday. It is now Friday, August 5, 2072. / Say what now?",
+   "show": "Jessie",
+   "where": "The Jessie-nator: Grudgement Day (2013)",
+   "why": "On the bright side, it's the weekend tomorrow. August 5, 2072 really is a Friday.",
    "kind": "said",
    "main": true,
    "still": "episode",
@@ -21,7 +21,7 @@
    "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/08-05.jpg",
    "link": "https://enragedantelope.github.io/Zeitgeist365/#08-05",
    "credit": "TVmaze",
-   "creditUrl": "https://www.tvmaze.com/episodes/47749/the-office-6x10-murder"
+   "creditUrl": "https://www.tvmaze.com/episodes/46464/jessie-2x23-the-jessie-nator-grudgement-day"
   },
   {
    "id": "08-05-2",
@@ -34,34 +34,14 @@
    "main": true,
    "still": "",
    "image": "https://enragedantelope.github.io/Zeitgeist365/img/08-05-2.webp",
-   "width": 720,
-   "height": 406,
+   "width": 516,
+   "height": 309,
    "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/08-05-2.webp",
    "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/08-05-2.jpg",
    "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/08-05-2.jpg",
    "link": "https://enragedantelope.github.io/Zeitgeist365/#08-05-2",
    "credit": "TVQA",
    "creditUrl": "https://huggingface.co/datasets/Yuxuan0701/tvqa-frames"
-  },
-  {
-   "id": "08-05-3",
-   "title": "National Underwear Day",
-   "quote": "My name is Walter Hartwell White.",
-   "show": "Breaking Bad",
-   "where": "Pilot (2008)",
-   "why": "The tighty-whities, the green shirt, the RV. Dress for the job you want.",
-   "kind": "holiday",
-   "main": false,
-   "still": "",
-   "image": "https://enragedantelope.github.io/Zeitgeist365/img/08-05-3.webp",
-   "width": 1280,
-   "height": 720,
-   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/08-05-3.webp",
-   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/08-05-3.jpg",
-   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/08-05-3.jpg",
-   "link": "https://enragedantelope.github.io/Zeitgeist365/#08-05-3",
-   "credit": "TVmaze",
-   "creditUrl": "https://www.tvmaze.com"
   }
  ]
 }

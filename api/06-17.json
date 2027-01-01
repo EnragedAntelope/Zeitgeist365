@@ -25,23 +25,23 @@
   },
   {
    "id": "06-17-2",
-   "title": "Nixon's Back",
-   "quote": "That's my style. I like to kick 'em when they're down.",
-   "show": "Futurama",
-   "where": "A Head in the Polls (1999)",
-   "why": "Burglars were caught at the Watergate on June 17, 1972. A thousand years on, he's still not a crook. Aroooo!",
-   "kind": "real",
-   "main": false,
-   "still": "",
+   "title": "That's Six Months Away",
+   "quote": "The next appointment with a dermatologist is... June 17, 2018. / That's six months away.",
+   "show": "Superstore",
+   "where": "TV series, from 2015",
+   "why": "Please hold.",
+   "kind": "said",
+   "main": true,
+   "still": "series",
    "image": "https://enragedantelope.github.io/Zeitgeist365/img/06-17-2.webp",
-   "width": 960,
+   "width": 1280,
    "height": 720,
    "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/06-17-2.webp",
    "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/06-17-2.jpg",
    "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/06-17-2.jpg",
    "link": "https://enragedantelope.github.io/Zeitgeist365/#06-17-2",
-   "credit": "Morbotron",
-   "creditUrl": "https://morbotron.com/caption/S02E07/717550"
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com/shows/1864/superstore"
   }
  ]
 }

@@ -5,23 +5,23 @@
  "options": [
   {
    "id": "06-22",
-   "title": "The Golden Mile",
-   "quote": "It was June the 22nd, 1990, our final day of school.",
-   "show": "The World's End",
-   "where": "Edgar Wright (2013)",
-   "why": "Twelve pubs, twelve pints, one alien invasion. Gary King would like another go at it.",
+   "title": "WPC Cardboard Cutout",
+   "quote": "Interview Room B4. Friday 22nd June, 12.20 pm. / Present are myself, DI Jack Cloth, DC Anne Oldman, WPC Cardboard Cutout.",
+   "show": "A Touch of Cloth",
+   "where": "The First Case (2012)",
+   "why": "The paperwork has to be accurate. June 22, 2012 was a Friday, too.",
    "kind": "said",
    "main": true,
-   "still": "film",
+   "still": "episode",
    "image": "https://enragedantelope.github.io/Zeitgeist365/img/06-22.webp",
-   "width": 1280,
-   "height": 544,
+   "width": 750,
+   "height": 425,
    "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/06-22.webp",
    "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/06-22.jpg",
    "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/06-22.jpg",
    "link": "https://enragedantelope.github.io/Zeitgeist365/#06-22",
-   "credit": "FilmGrab",
-   "creditUrl": "https://film-grab.com/2014/04/21/the-worlds-end/"
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com/episodes/183887/a-touch-of-cloth-1x01-the-first-case-part-one"
   },
   {
    "id": "06-22-2",

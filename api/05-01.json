@@ -5,23 +5,23 @@
  "options": [
   {
    "id": "05-01",
-   "title": "The Greatest Bartender in the Universe",
-   "quote": "\"To Jay Pritchett, the greatest bartender in the universe. Dean Martin. May 1, 1983.\" / Since when was Dad a bartender?",
-   "show": "Modern Family",
-   "where": "Legacy (2020)",
-   "why": "Everybody's dad has one of these. Ain't that a kick in the head?",
+   "title": "No Different from a Can of Pineapple",
+   "quote": "As May 1 begins, realization dawns. / In May's eyes, I'm no different from a can of pineapple.",
+   "show": "Chungking Express",
+   "where": "Wong Kar-wai (1994)",
+   "why": "So he eats all thirty cans. Happy birthday, Cop 223.",
    "kind": "said",
    "main": true,
-   "still": "show",
+   "still": "film",
    "image": "https://enragedantelope.github.io/Zeitgeist365/img/05-01.webp",
-   "width": 1280,
+   "width": 1200,
    "height": 720,
    "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/05-01.webp",
    "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/05-01.jpg",
    "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/05-01.jpg",
    "link": "https://enragedantelope.github.io/Zeitgeist365/#05-01",
-   "credit": "TVmaze",
-   "creditUrl": "https://www.tvmaze.com/shows/80/modern-family"
+   "credit": "FilmGrab",
+   "creditUrl": "https://film-grab.com/2014/10/20/chungking-express/"
   },
   {
    "id": "05-01-2",

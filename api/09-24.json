@@ -5,23 +5,23 @@
  "options": [
   {
    "id": "09-24",
-   "title": "Day One",
-   "quote": "Today is September 24, 2007, Day One. / Today I made contact with the Intersect, Charles Irving Bartowski, or rather, Chuck.",
-   "show": "Chuck",
-   "where": "Chuck Versus Sarah (2012)",
-   "why": "And September 24, 2007 is the day Chuck premiered. Say hi to the Buy More.",
+   "title": "If Man Is Still Alive",
+   "quote": "50 years... September 24th, 2041... at 12:30, enter. / If man is still alive.",
+   "show": "Mystery Science Theater 3000",
+   "where": "Time Chasers (1997)",
+   "why": "In the year 2525? Start with 2041. They're flying a time machine that is clearly a small Cessna.",
    "kind": "said",
    "main": true,
-   "still": "episode",
+   "still": "show",
    "image": "https://enragedantelope.github.io/Zeitgeist365/img/09-24.webp",
-   "width": 1280,
-   "height": 721,
+   "width": 592,
+   "height": 360,
    "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/09-24.webp",
    "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/09-24.jpg",
    "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/09-24.jpg",
    "link": "https://enragedantelope.github.io/Zeitgeist365/#09-24",
    "credit": "TVmaze",
-   "creditUrl": "https://www.tvmaze.com/episodes/12190/chuck-5x12-chuck-versus-sarah"
+   "creditUrl": "https://www.tvmaze.com/shows/19499/mystery-science-theater-3000"
   },
   {
    "id": "09-24-2",

@@ -5,23 +5,23 @@
  "options": [
   {
    "id": "11-22",
-   "title": "There Was No Second Gunman",
-   "quote": "Dallas, November 22nd, 1963. There was no second gunman. Oswald acted alone. / Oh, my God.",
-   "show": "Angel",
-   "where": "The Magic Bullet (2003)",
-   "why": "A conspiracy bookstore owner hears the one theory he was not ready for.",
+   "title": "The Turd Burglar Card",
+   "quote": "If you first saw the Turd Burglar card in DeMarcus' wallet on November 9th, / then why did you wait two weeks until November 22nd to say something?",
+   "show": "American Vandal",
+   "where": "TV series, from 2017",
+   "why": "Television's most serious investigation of its least serious crime.",
    "kind": "said",
    "main": true,
-   "still": "episode",
+   "still": "series",
    "image": "https://enragedantelope.github.io/Zeitgeist365/img/11-22.webp",
-   "width": 1192,
-   "height": 672,
+   "width": 1280,
+   "height": 720,
    "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/11-22.webp",
    "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/11-22.jpg",
    "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/11-22.jpg",
    "link": "https://enragedantelope.github.io/Zeitgeist365/#11-22",
    "credit": "TVmaze",
-   "creditUrl": "https://www.tvmaze.com/episodes/40260/angel-4x19-the-magic-bullet"
+   "creditUrl": "https://www.tvmaze.com/shows/30955/american-vandal"
   },
   {
    "id": "11-22-2",
@@ -54,14 +54,14 @@
    "main": false,
    "still": "",
    "image": "https://enragedantelope.github.io/Zeitgeist365/img/11-22-3.webp",
-   "width": 1280,
+   "width": 960,
    "height": 720,
    "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/11-22-3.webp",
    "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/11-22-3.jpg",
    "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/11-22-3.jpg",
    "link": "https://enragedantelope.github.io/Zeitgeist365/#11-22-3",
-   "credit": "TVmaze",
-   "creditUrl": "https://www.tvmaze.com"
+   "credit": "Frinkiac",
+   "creditUrl": "https://frinkiac.com/caption/S02E07/530280"
   }
  ]
 }

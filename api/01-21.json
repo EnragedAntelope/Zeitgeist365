@@ -5,14 +5,14 @@
  "options": [
   {
    "id": "01-21",
-   "title": "Instructions, to the Letter",
-   "quote": "Assuming my instructions have been followed to the letter, today is January 21st, 1993, and you were just inaugurated.",
-   "show": "Watchmen",
-   "where": "Little Fear of Lightning (2019)",
-   "why": "Adrian Veidt pre-recorded his congratulations for President Robert Redford in 1985. It's called planning ahead.",
+   "title": "They Teach You That at Pageant School? (Again)",
+   "quote": "January 21st, you said, \"Wow, did they teach you that at pageant school?\"",
+   "show": "Superstore",
+   "where": "TV series, from 2015",
+   "why": "Yes, the same insult two days running. Sandra logged both.",
    "kind": "said",
    "main": true,
-   "still": "episode",
+   "still": "series",
    "image": "https://enragedantelope.github.io/Zeitgeist365/img/01-21.webp",
    "width": 1280,
    "height": 720,
@@ -21,7 +21,7 @@
    "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/01-21.jpg",
    "link": "https://enragedantelope.github.io/Zeitgeist365/#01-21",
    "credit": "TVmaze",
-   "creditUrl": "https://www.tvmaze.com/episodes/1730786/watchmen-1x05-little-fear-of-lightning"
+   "creditUrl": "https://www.tvmaze.com/shows/1864/superstore"
   },
   {
    "id": "01-21-2",
@@ -49,7 +49,7 @@
    "quote": "I am the Lizard Queen!",
    "show": "The Simpsons",
    "where": "Selma's Choice (1993)",
-   "why": "First aired January 21, 1993. Do not drink the water at Duff Gardens.",
+   "why": "First aired January 21, 1993. Lisa had one bad boat ride at Duff Gardens and woke up royalty.",
    "kind": "aired",
    "main": false,
    "still": "",

@@ -5,14 +5,14 @@
  "options": [
   {
    "id": "01-20",
-   "title": "Just the Inauguration",
-   "quote": "January 20. / The President is giving two speeches on the 20th? / No, just the Inauguration.",
-   "show": "The West Wing",
-   "where": "Arctic Radar (2002)",
-   "why": "Inauguration Day has been January 20 since 1937. One speech is plenty.",
+   "title": "They Teach You That at Pageant School?",
+   "quote": "January 20th, you said, \"Wow, did they teach you that at pageant school?\"",
+   "show": "Superstore",
+   "where": "TV series, from 2015",
+   "why": "Entry one of two. Come back tomorrow.",
    "kind": "said",
    "main": true,
-   "still": "",
+   "still": "series",
    "image": "https://enragedantelope.github.io/Zeitgeist365/img/01-20.webp",
    "width": 1280,
    "height": 720,
@@ -20,8 +20,8 @@
    "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/01-20.jpg",
    "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/01-20.jpg",
    "link": "https://enragedantelope.github.io/Zeitgeist365/#01-20",
-   "credit": "Capital Beat",
-   "creditUrl": "https://capitalbeat.us/caption/S04E10/672881"
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com/shows/1864/superstore"
   },
   {
    "id": "01-20-2",

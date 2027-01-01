@@ -5,23 +5,23 @@
  "options": [
   {
    "id": "01-26",
-   "title": "Gossip Girl Day",
-   "quote": "I, Michael R. Bloomberg, mayor of the city of New York, do hereby proclaim Thursday, January 26th, 2012, as \"Gossip Girl\" Day.",
-   "show": "Gossip Girl",
-   "where": "A Big Farewell and XOXO (2012)",
-   "why": "The mayor of New York really did this. XOXO, City Hall.",
+   "title": "Only the Real Minogue",
+   "quote": "When's your mum's birthday? / January 25th. / January 26. / It's 26. / January 26. / Only the real Minogue would forget his own mum's birthday.",
+   "show": "Wellington Paranormal",
+   "where": "Series 2, Episode 4 (2019)",
+   "why": "How to spot an impostor: he gets it right.",
    "kind": "said",
    "main": true,
-   "still": "show",
+   "still": "episode",
    "image": "https://enragedantelope.github.io/Zeitgeist365/img/01-26.webp",
    "width": 1280,
-   "height": 720,
+   "height": 700,
    "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/01-26.webp",
    "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/01-26.jpg",
    "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/01-26.jpg",
    "link": "https://enragedantelope.github.io/Zeitgeist365/#01-26",
    "credit": "TVmaze",
-   "creditUrl": "https://www.tvmaze.com/shows/567/gossip-girl"
+   "creditUrl": "https://www.tvmaze.com/episodes/1748059/wellington-paranormal-2x04-episode-4"
   },
   {
    "id": "01-26-2",

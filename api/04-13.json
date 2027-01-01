@@ -5,23 +5,23 @@
  "options": [
   {
    "id": "04-13",
-   "title": "A Dark Night, Indeed",
-   "quote": "There was a curly fry in your regular fries, and you thought someone might be trying to slip you a mickey. / April 13... / A dark night, indeed.",
-   "show": "The Big Bang Theory",
-   "where": "The Raiders Minimization (2013)",
-   "why": "Never trust a curly fry you didn't order.",
+   "title": "I Don't Know What You're Talking About",
+   "quote": "How long has it been? / April 13, 2009. / No way. You sure? / Well, I can't be 100% sure, since I don't know what you're talking about.",
+   "show": "Corner Gas",
+   "where": "You've Been Great, Good Night (2009)",
+   "why": "April 13, 2009 is the day the last episode aired. Pictured: the world's largest hoe.",
    "kind": "said",
    "main": true,
-   "still": "",
+   "still": "show",
    "image": "https://enragedantelope.github.io/Zeitgeist365/img/04-13.webp",
-   "width": 640,
+   "width": 480,
    "height": 360,
    "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/04-13.webp",
    "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/04-13.jpg",
    "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/04-13.jpg",
    "link": "https://enragedantelope.github.io/Zeitgeist365/#04-13",
-   "credit": "TVQA",
-   "creditUrl": "https://huggingface.co/datasets/Yuxuan0701/tvqa-frames"
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com/shows/4641/corner-gas"
   },
   {
    "id": "04-13-2",

@@ -11,6 +11,8 @@
    "where": "Summer of 4 Ft. 2 (1996)",
    "why": "Happy Independence Day. Homer's fireworks plan went into the dishwasher, and so did the kitchen.",
    "kind": "said",
+   "main": true,
+   "still": "",
    "image": "https://enragedantelope.github.io/Zeitgeist365/img/07-04.webp",
    "width": 960,
    "height": 720,
@@ -20,6 +22,26 @@
    "link": "https://enragedantelope.github.io/Zeitgeist365/#07-04",
    "credit": "Frinkiac",
    "creditUrl": "https://frinkiac.com/caption/S07E25/972388"
+  },
+  {
+   "id": "07-04-2",
+   "title": "Never on the Same Day",
+   "quote": "We show girls love on Valentine's Day, and they let us blow stuff up on the Fourth of July. / I just pray they never fall on the same day.",
+   "show": "The Simpsons",
+   "where": "The Daughter Also Rises (2012)",
+   "why": "Homer's been worrying about this for years.",
+   "kind": "said",
+   "main": true,
+   "still": "",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/07-04-2.webp",
+   "width": 1280,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/07-04-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/07-04-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/07-04-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#07-04-2",
+   "credit": "Frinkiac",
+   "creditUrl": "https://frinkiac.com/caption/S23E13/231022"
   }
  ]
 }

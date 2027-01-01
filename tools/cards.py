@@ -42,6 +42,10 @@ def fit(d, text, face, size, width, rows):
         if (len(lines) <= rows and max(d.textlength(x, font=f) for x in lines) <= width) or size < 22: return f, lines
         size *= .94
 
+def rows(text, least, spare, most):
+    """How many lines a quote may take: back-and-forth dialogue needs one per speaker, plus a few for wrapping."""
+    return max(least, min(most, text.count("\n") + 1 + spare + (len(text) > 110)))
+
 def caption(o):
     face, color, edge, k, caps = STYLE[o["theme"]]; text = (o["quote"] or o["title"]).replace(" / ", "\n")
     return face, color, edge, k, text.upper() if caps else text
@@ -62,7 +66,7 @@ def wide(o, date, pic):
     im.paste(pic.resize((w, h), Image.LANCZOS), ((W - w) // 2, (H - h) // 2))
     fd = font("Caprasimo", 58)
     if o.get("baked"): d.text((W // 2, 26), date, font=fd, fill=MUSTARD, anchor="ma", stroke_width=6, stroke_fill="#000"); return im
-    face, color, edge, k, text = caption(o); f, lines = fit(d, text, face, 62 * k, min(w, 1400) * .9, 3)
+    face, color, edge, k, text = caption(o); f, lines = fit(d, text, face, 62 * k, min(w, 1400) * .9, rows(text, 3, 1, 5))
     top = H - 62 - len(lines) * int(f.size * 1.12)
     d.text((W // 2, top - 74), date, font=fd, fill=MUSTARD, anchor="ma", stroke_width=6, stroke_fill="#000")
     block(d, lines, f, W // 2, top, color, edge, max(4, f.size // 11)); return im
@@ -70,7 +74,7 @@ def wide(o, date, pic):
 def banded(o, date, pic):
     """For pictures that already contain writing: the caption goes under the picture, not over it."""
     W, H = 1600, 900; im = art("wide-" + o["theme"]).resize((W, H)); d = ImageDraw.Draw(im); face, color, edge, k, text = caption(o)
-    f, lines = fit(d, text, face, 50 * k, 1300, 2); fd = font("Caprasimo", 48); band = 62 + len(lines) * int(f.size * 1.12) + 52; h = H - band - 14; w = round(h * pic.width / pic.height)
+    f, lines = fit(d, text, face, 50 * k, 1300, rows(text, 2, 0, 4)); fd = font("Caprasimo", 48); band = 62 + len(lines) * int(f.size * 1.12) + 52; h = H - band - 14; w = round(h * pic.width / pic.height)
     if w > W - 60: w = W - 60; h = round(w * pic.height / pic.width)
     d.rectangle((0, H - band, W, H), fill=PLUM); d.rectangle(((W - w) // 2 - 10, 0, (W + w) // 2 + 10, H - band), fill="#120a16"); im.paste(pic.resize((w, h), Image.LANCZOS), ((W - w) // 2, (H - band - h) // 2))
     d.text((W // 2, H - band + 6), date, font=fd, fill=MUSTARD, anchor="ma"); block(d, lines, f, W // 2, H - band + 64, color); return im
@@ -80,7 +84,7 @@ def phone(o, date, pic):
     pw = x1 - x0 - 2 * pad; ph = round(pw * pic.height / pic.width)
     if ph > 800: ph = 800; iw = round(ph * pic.width / pic.height)
     else: iw = pw
-    face, color, edge, k, text = caption(o); f, lines = fit(d, text, face, 70 * k, pw - 40, 5)
+    face, color, edge, k, text = caption(o); f, lines = fit(d, text, face, 70 * k, pw - 40, rows(text, 5, 3, 8))
     fs = font("Figtree", 34); sub = f"{o['show']}" if not o["quote"] else f"{o['title']} · {o['show']}"; sl = balanced(d, sub, fs, pw - 40)
     words = 0 if o.get("baked") else len(lines) * int(f.size * 1.12) + 16
     tail = 24 + words + len(sl) * 42 + 30; box = pad + ph + tail

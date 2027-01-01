@@ -4,7 +4,8 @@ const SITE = "https://enragedantelope.github.io/Zeitgeist365/";
 const now = new Date();
 const two = n => String(n).padStart(2, "0");
 const day = await new Request(`${SITE}api/${two(now.getMonth() + 1)}-${two(now.getDate())}.json`).loadJSON();
-const pick = day.options[Math.floor(Math.random() * day.options.length)];
+const mains = day.options.filter(o => o.main); // the ones that say the date
+const pick = mains[Math.floor(Math.random() * mains.length)];
 const widget = new ListWidget();
 widget.backgroundColor = new Color("#2a1533");
 widget.setPadding(0, 0, 0, 0);

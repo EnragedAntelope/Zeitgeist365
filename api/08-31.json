@@ -6,11 +6,13 @@
   {
    "id": "08-31",
    "title": "My Birthday Is August 31",
-   "quote": "And you know, my birthday is August 31.",
+   "quote": "You can celebrate any holiday. / And you know, my birthday is August 31.",
    "show": "The Simpsons",
    "where": "She of Little Faith (2001)",
    "why": "Richard Gere, Springfield's resident Buddhist, really was born on August 31, 1949.",
    "kind": "said",
+   "main": true,
+   "still": "",
    "image": "https://enragedantelope.github.io/Zeitgeist365/img/08-31.webp",
    "width": 960,
    "height": 720,
@@ -20,6 +22,26 @@
    "link": "https://enragedantelope.github.io/Zeitgeist365/#08-31",
    "credit": "Frinkiac",
    "creditUrl": "https://frinkiac.com/caption/S13E06/1211585"
+  },
+  {
+   "id": "08-31-2",
+   "title": "Your Minimum Payment",
+   "quote": "Thank you for your minimum payment. / At the current rate, your student loan debt will be paid off by August 31st, 2042. / Main menu...",
+   "show": "Bless This Mess",
+   "where": "Scare Night (2019)",
+   "why": "Scarier than anything else in the Halloween episode.",
+   "kind": "said",
+   "main": true,
+   "still": "episode",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/08-31-2.webp",
+   "width": 1280,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/08-31-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/08-31-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/08-31-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#08-31-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com/episodes/1732815/bless-this-mess-2x05-scare-night"
   }
  ]
 }

@@ -36,7 +36,7 @@ if ($Install) {
 [Net.ServicePointManager]::SecurityProtocol = [Net.ServicePointManager]::SecurityProtocol -bor [Net.SecurityProtocolType]::Tls12
 $today = (Get-Date).ToString('MM-dd', [Globalization.CultureInfo]::InvariantCulture)
 $day = Invoke-RestMethod -Uri "${Site}api/$today.json" -UseBasicParsing
-$pick = $day.options | Get-Random
+$pick = $day.options | Where-Object { $_.main } | Get-Random   # the ones that say the date
 $file = Join-Path $dir "$($pick.id).jpg"
 Invoke-WebRequest -Uri "${Site}cards/$($pick.id).jpg" -OutFile $file -UseBasicParsing
 

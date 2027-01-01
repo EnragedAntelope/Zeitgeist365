@@ -13,6 +13,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 MONTHS = "January February March April May June July August September October November December".split()
 KINDS = {"said", "canon", "holiday", "aired", "born", "real"}
+STILLS = {None, "episode", "film", "show"}
 THEMES = {"simpsons", "futurama", "starwars", "twinpeaks", "trek", "zone", "seventies"}
 SITE = json.loads((ROOT / "data/site.json").read_text("utf-8"))
 URL = (os.environ.get("SITE_URL") or SITE["url"]).rstrip("/") + "/"
@@ -44,15 +45,19 @@ def load():
                 if not o.get(f): bad.append(f"{i}: '{f}' is empty")
             if o["kind"] not in KINDS: bad.append(f"{i}: unknown kind {o['kind']}")
             if o["theme"] not in THEMES: bad.append(f"{i}: unknown theme {o['theme']}")
+            if o.get("still") not in STILLS: bad.append(f"{i}: unknown still {o['still']}")
+            o["main"] = o["kind"] == "said" and not o.get("spare")
             img = ROOT / f"img/{i}.webp"
             if not img.exists(): bad.append(f"{i}: img/{i}.webp is missing"); continue
             o["w"], o["h"] = webp_size(img)
+        mains = [bool(o.get("main")) for o in options]
+        if not any(mains) or mains != sorted(mains, reverse=True): bad.append(f"{md}: the screenshots that say the date must come first, and there must be at least one")
     if bad: sys.exit("Problems found:\n  " + "\n  ".join(bad))
     return dict(sorted(data.items()))
 
 def public(o):
     i = o["id"]
-    return {"id": i, "title": o["title"], "quote": o["quote"], "show": o["show"], "where": o["where"], "why": o["why"], "kind": o["kind"],
+    return {"id": i, "title": o["title"], "quote": o["quote"], "show": o["show"], "where": o["where"], "why": o["why"], "kind": o["kind"], "main": o["main"], "still": o.get("still", ""),
             "image": f"{URL}img/{i}.webp", "width": o["w"], "height": o["h"], "thumb": f"{URL}thumb/{i}.webp",
             "wallpaper": f"{URL}cards/{i}.jpg", "phoneWallpaper": f"{URL}phone/{i}.jpg", "link": f"{URL}#{i}", "credit": o["credit"], "creditUrl": o["creditUrl"]}
 
@@ -63,7 +68,7 @@ def write(path, text):
 
 def build_static(data):
     keys = ("id", "title", "show", "where", "quote", "why", "kind", "theme", "credit", "creditUrl")
-    slim = {md: [{**{k: o[k] for k in keys}, "ar": round(o["w"] / o["h"], 3), **{k: 1 for k in ("baked", "clear") if o.get(k)}} for o in v] for md, v in data.items()}
+    slim = {md: [{**{k: o[k] for k in keys}, "ar": round(o["w"] / o["h"], 3), **({"still": o["still"]} if o.get("still") else {}), **{k: 1 for k in ("main", "baked", "clear", "backward") if o.get(k)}} for o in v] for md, v in data.items()}
     write("days.js", "// Made by tools/build.py from data/screenshots.json. Edit that file instead.\nwindow.SITE=" + dump(URL) + ";\nwindow.DAYS={\n" + ",\n".join(f'"{md}":{dump(v, separators=(",", ":"))}' for md, v in slim.items()) + "\n};\n")
     days = {md: day(md, v) for md, v in data.items()}
     for md, d in days.items(): write(f"api/{md}.json", dump(d, indent=1) + "\n")
@@ -86,10 +91,10 @@ def calendar(data):
     with open(ROOT / "calendar.ics", "w", encoding="utf-8", newline="") as f: f.write("\r\n".join(fold(l) for l in L + ["END:VCALENDAR"]) + "\r\n")
 
 def build_daily(data, today=None):
-    """Feeds hold the last 14 days. Days with several screenshots take turns by year."""
+    """Feeds hold the last 14 days. When several screenshots say the date, they take turns by year."""
     today = today or dt.datetime.now(dt.timezone.utc).date(); items = []
     for back in range(14):
-        d = today - dt.timedelta(back); md = d.strftime("%m-%d"); items.append((d, public(data[md][d.year % len(data[md])])))
+        d = today - dt.timedelta(back); md = d.strftime("%m-%d"); mains = [o for o in data[md] if o["main"]]; items.append((d, public(mains[d.year % len(mains)])))
     e = lambda s: html.escape(s, quote=True)
     body = lambda p: f'<p><img src="{e(p["wallpaper"])}" alt="{e(p["show"] + ": " + (p["quote"] or p["title"]))}"></p>' + (f'<p><b>“{e(p["quote"])}”</b></p>' if p["quote"] else "") + f'<p>{e(p["why"])}</p><p>{e(p["show"])}, {e(p["where"])}. Image: {e(p["credit"])}.</p>'
     name = lambda d, p: f"{pretty(d.strftime('%m-%d'))}: {p['title']} ({p['show']})"

@@ -24,7 +24,7 @@ const now=()=>{const d=new Date();return two(d.getMonth()+1)+'-'+two(d.getDate()
 let shown='';
 function draw(){
   const md=DAYS[Q.get('date')]?Q.get('date'):now();if(md===shown)return;shown=md;
-  const v=DAYS[md],n=+Q.get('option')||0,o=v[n-1]||v[Math.random()*v.length|0],text=Q.get('caption')!=='0';
+  const v=DAYS[md],n=+Q.get('option')||0,m=v.filter(o=>o.main),o=v[n-1]||m[Math.random()*m.length|0],text=Q.get('caption')!=='0';
   $('w').dataset.theme=o.theme;$('w').href='index.html#'+o.id;$('i').src='img/'+o.id+'.webp';$('i').alt=o.show+': '+(o.quote||o.title);
   $('d').textContent=M[+md.slice(0,2)-1]+' '+ +md.slice(3);$('d').hidden=!text;$('s').textContent=text&&!o.baked?(o.quote||o.title).replace(/ \/ /g,'\n'):'';$('w').classList.toggle('clear',!!(o.clear&&text));$('s').classList.toggle('long',o.quote.length>85);
 }

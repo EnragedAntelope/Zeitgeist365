@@ -9,6 +9,9 @@ const two=n=>String(n).padStart(2,'0');
 const todayKey=()=>{const d=new Date();return two(d.getMonth()+1)+'-'+two(d.getDate())};
 const pretty=md=>MONTHS[+md.slice(0,2)-1]+' '+ +md.slice(3);
 const channel=md=>KEYS.indexOf(md)+1;
+// A day opens on a picture whose quote says the date. "Another one" goes through the rest
+const openers=list=>list.filter(o=>o.main).length||list.length;
+const STILL={episode:'The line is from this episode; the picture may be another moment in it.',film:'The line is from this film; the picture may be another moment in it.',show:'The line is from this episode; the picture is from elsewhere in the show.'};
 const favs=new Set(store.get('favs',[]));
 let md=todayKey(), at=0, opened=todayKey(), ticket=0, room='';
 
@@ -24,12 +27,12 @@ function subtitle(el,t){el.replaceChildren(...t.replace(/ \/ /g,'\n').split(/(\S
 let osdT;
 function show(day,option,quiet){
   const list=DAYS[day]; md=day;
-  if(option==null){const last=store.get('last',{})[day];do at=Math.random()*list.length|0;while(list.length>1&&at===last)}else at=(option+list.length)%list.length;
+  if(option==null){const last=store.get('last',{})[day];const n=openers(list);do at=Math.random()*n|0;while(n>1&&at===last)}else at=(option+list.length)%list.length;
   const last=store.get('last',{});last[day]=at;store.set('last',last);
   const o=list[at], me=++ticket, t0=performance.now(), pic=$('pic');
   $('date').textContent=pretty(day); $('title').textContent=o.title; $('led').textContent=String(channel(day)).padStart(3,'0');
   $('kind').textContent=KIND[o.kind]; $('show').textContent=o.show; $('where').textContent=o.where; $('why').textContent=o.why;
-  $('credit').textContent='Image: '; const c=document.createElement(o.creditUrl?'a':'span'); if(o.creditUrl)c.href=o.creditUrl; c.textContent=o.credit; $('credit').append(c);
+  $('credit').textContent='Image: '; const c=document.createElement(o.creditUrl?'a':'span'); if(o.creditUrl)c.href=o.creditUrl; c.textContent=o.credit; $('credit').append(c,o.still?'. '+STILL[o.still]:'');
   $('another').hidden=list.length<2; $('count').textContent=`${at+1} of ${list.length}`;
   $('dcard').src=`cards/${o.id}.jpg`; $('dphone').src=`phone/${o.id}.jpg`;
   heart(o); snow(true); $('sub').textContent='';
@@ -43,7 +46,7 @@ function show(day,option,quiet){
     },wait)};
   const pre=new Image(); pre.onload=ready; pre.onerror=ready; pre.src=`img/${o.id}.webp`;
   document.title=`${pretty(day)}: ${o.title} · Zeitgeist365`;
-  document.body.classList.toggle('backward',day=='01-31'&&at==0);
+  document.body.classList.toggle('backward',!!o.backward);
   if(!quiet&&location.hash!=='#'+o.id)location.hash=o.id;
   mark();
 }
@@ -113,7 +116,7 @@ $('filters').onclick=e=>{const b=e.target.closest('button');if(b){pick=b.dataset
 $('months').replaceChildren(...MONTHS.map((m,i)=>{const b=document.createElement('button');b.type='button';b.dataset.m=i+1;b.textContent=m;return b}));
 $('months').onclick=e=>{const b=e.target.closest('button');if(b){month=+b.dataset.m;render()}};
 $('q').oninput=e=>{q=e.target.value;limit=60;render()};
-$('grid').onclick=e=>{const b=e.target.closest('button');if(!b)return;const plain=pick=='all'&&!q.trim();show(b.dataset.k,plain?null:+b.dataset.i);scrollTo({top:0})};
+$('grid').onclick=e=>{const b=e.target.closest('button');if(!b)return;show(b.dataset.k,+b.dataset.i);scrollTo({top:0})};
 $('jm').replaceChildren(...MONTHS.map((m,i)=>new Option(m,i+1)));
 const days=()=>{const v=+$('jd').value||1,n=new Date(2024,+$('jm').value,0).getDate();$('jd').replaceChildren(...Array.from({length:n},(_,i)=>new Option(i+1,i+1)));$('jd').value=Math.min(v,n)};
 $('jm').value=+md.slice(0,2);days();$('jd').value=+md.slice(3);$('jm').onchange=days;

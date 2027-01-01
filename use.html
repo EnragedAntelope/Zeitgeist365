@@ -27,8 +27,8 @@ ol{margin:0;padding-left:1.4em}li{margin:6px 0;max-width:62ch}.how p{max-width:6
   <header><a class="logo" href="index.html">Zeitgeist365</a><nav><a href="index.html">Back to the TV</a></nav></header>
   <div class="in">
     <div><h1>Today's screenshot, everywhere you look</h1>
-    <p>Every day has a finished picture with the date and the quote already on it, at an address your device can work out by itself: month, dash, day. Two days in three have extra screenshots as well, with -2, -3 and so on at the end.</p></div>
-    <div class="fan"><img id="f1" alt="Phone wallpaper for February 24, Twin Peaks"><img id="f2" alt="Phone wallpaper for today"><img id="f3" alt="Phone wallpaper for May 4, Star Wars"></div>
+    <p>Every day has a finished picture where somebody says the date, with the quote already on it, at an address your device can work out by itself: month, dash, day. Extra screenshots for the same day have -2, -3 and so on at the end.</p></div>
+    <div class="fan"><img id="f1" alt="Phone wallpaper for February 16, Twin Peaks"><img id="f2" alt="Phone wallpaper for today"><img id="f3" alt="Phone wallpaper for July 15, The Simpsons"></div>
   </div>
 </section>
 <nav class="jump" aria-label="On this page"><div><a href="#iphone">iPhone</a><a href="#android">Android</a><a href="#windows">Windows</a><a href="#mac">Mac</a><a href="#calendar">Calendar and RSS</a><a href="#website">Website widget</a><a href="#api">Apps and code</a></div></nav>
@@ -62,7 +62,7 @@ ol{margin:0;padding-left:1.4em}li{margin:6px 0;max-width:62ch}.how p{max-width:6
 Invoke-WebRequest "{B}extras/zeitgeist365.ps1" -OutFile $f -UseBasicParsing
 powershell -ExecutionPolicy Bypass -File $f -Install -Site "{B}"'></pre></div></li>
   <li>To turn it off again:<div class="code"><pre data-t='powershell -ExecutionPolicy Bypass -File "$env:LOCALAPPDATA\Zeitgeist365\zeitgeist365.ps1" -Uninstall'></pre></div></li></ol>
-  <p class="note">It picks one of the day's screenshots at random. You can <a href="extras/zeitgeist365.ps1">read the script</a> first. It is short.</p>
+  <p class="note">On days when more than one screenshot says the date, it picks one of them at random. You can <a href="extras/zeitgeist365.ps1">read the script</a> first. It is short.</p>
 </div></div></section>
 
 <section class="how" id="mac"><div class="in"><div><h2>Mac</h2><p class="lead">The same idea, for your desktop picture.</p></div><div>
@@ -97,7 +97,8 @@ SITE="{B}" bash /tmp/zeitgeist365-mac.sh install'></pre></div></li>
   <div class="code"><pre data-t='const d = new Date(), two = n => String(n).padStart(2, "0");
 const key = two(d.getMonth() + 1) + "-" + two(d.getDate());
 const day = await (await fetch(`{B}api/${key}.json`)).json();
-const pick = day.options[Math.floor(Math.random() * day.options.length)];
+const mains = day.options.filter(o => o.main); // these say the date
+const pick = mains[Math.floor(Math.random() * mains.length)];
 console.log(day.day, pick.show, pick.quote, pick.image);'></pre></div>
   <p class="note">There is also <code>api/today.json</code>, refreshed once a day around 10:00 UTC. Working out the date on the device is better, since it is always right for your time zone.</p>
 </div></div></section>
@@ -110,8 +111,8 @@ console.log(day.day, pick.show, pick.quote, pick.image);'></pre></div>
 // The address of this copy of the site. Previews and local copies show the public address instead.
 const here=new URL('.',location.href).href, B=/^https:/.test(here)&&!/claude/.test(location.hostname)?here:window.SITE;
 const two=n=>String(n).padStart(2,'0'),d=new Date(),today=two(d.getMonth()+1)+'-'+two(d.getDate());
-[['f1','02-24'],['f2',today],['f3','05-04']].forEach(([i,k])=>document.getElementById(i).src=`phone/${k}.jpg`);
-const o=DAYS['05-04'][0],base={id:o.id,title:o.title,quote:o.quote,show:o.show,where:o.where,why:o.why,kind:o.kind,image:B+'img/05-04.webp',wallpaper:B+'cards/05-04.jpg',phoneWallpaper:B+'phone/05-04.jpg',link:B+'#05-04',credit:o.credit};
+[['f1','02-16'],['f2',today],['f3','07-15']].forEach(([i,k])=>document.getElementById(i).src=`phone/${k}.jpg`);
+const o=DAYS['05-04'][0],base={id:o.id,title:o.title,quote:o.quote,show:o.show,where:o.where,why:o.why,kind:o.kind,main:true,image:B+'img/05-04.webp',wallpaper:B+'cards/05-04.jpg',phoneWallpaper:B+'phone/05-04.jpg',link:B+'#05-04',credit:o.credit};
 document.getElementById('sample').textContent=JSON.stringify({date:'05-04',day:'May 4',channel:125,options:[base,'…']},null,2);
 const toast=t=>{const e=document.getElementById('toast');e.textContent=t;e.classList.add('on');clearTimeout(toast.t);toast.t=setTimeout(()=>e.classList.remove('on'),2500)};
 for(const p of document.querySelectorAll('.code pre')){

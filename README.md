@@ -2,9 +2,11 @@
 
 A nerdy TV or movie screenshot for every day of the year, on a retro TV whose living room redecorates itself to match the show.
 
-366 days (February 29 included), 658 screenshots. Heavy on The Simpsons, Star Wars and Twin Peaks, with Futurama, Star Trek, The Twilight Zone, Seinfeld and a few dozen films filling in. On days with more than one, the site picks at random and there is a button for another.
+366 days (February 29 included), 1,046 screenshots. Every day opens on a quote that says the date, shown as a subtitle, from The Simpsons, Futurama, Twin Peaks, The Goldbergs, Friends, Doctor Who and about 150 other shows and films. Where there is more than one such quote, the site picks at random.
 
-Each picture earns its date: someone says it on screen, it happens in the story, it premiered that day, it's someone's birthday, or it's a real (or "real") holiday.
+The **Another one** button goes through the rest: what happens in a story that day, what premiered, birthdays, and real (or "real") holidays. That is where most of Star Wars lives, since nobody in that galaxy uses our calendar.
+
+The lines come from subtitles and transcripts. The picture is not always the exact frame: on many days it is a still from elsewhere in the same episode or film, and on a few it is from another episode. The site says so under the picture.
 
 ## Put it online
 
@@ -22,7 +24,7 @@ python3 tools/build.py --cards
 python3 -m http.server
 ```
 
-Then open http://localhost:8000. The `--cards` step draws the wallpapers, about 170 MB, which is why they are not in the repository.
+Then open http://localhost:8000. The `--cards` step draws the wallpapers, about 290 MB, which is why they are not in the repository.
 
 ## Use it from other things
 
@@ -37,7 +39,7 @@ Then open http://localhost:8000. The `--cards` step draws the wallpapers, about 
 
 For apps, everything is a file named after the date, so the device uses its own clock and there are no time zone surprises:
 
-- `api/01-01.json`: one day, with every option
+- `api/01-01.json`: one day, with every option. The ones with `"main": true` say the date, and the first is the day's main one
 - `api/days.json`: the whole year
 - `api/today.json`: today by UTC, refreshed by the daily job
 - `img/01-01.webp`: the plain screenshot. Second and third options are `01-01-2`, `01-01-3`
@@ -46,19 +48,21 @@ For apps, everything is a file named after the date, so the device uses its own 
 
 ## Change or add a screenshot
 
-Everything lives in `data/screenshots.json`. Each day is a list, and the first entry is the main one.
+Everything lives in `data/screenshots.json`. Each day is a list, and the first entry is the main one. Entries where someone says the date come first.
 
 1. Save the picture as `img/MM-DD.webp`, or `img/MM-DD-2.webp` for a second option, and so on in list order.
 2. Add or edit the entry:
    - `title`, `show`, `where` (episode or film and year), `why` (the line under the TV) and `credit`
    - `quote`: the subtitle. Use ` / ` for a line break, or leave it empty
    - `kind`: `said`, `canon`, `holiday`, `aired`, `born` or `real`
+   - `still`: leave it out if the picture is the exact moment. Otherwise `episode`, `film` or `show`, for where else the picture is from
+   - `"spare": true` on a `said` entry that should not open the day
    - `theme`: which living room. `simpsons`, `starwars`, `twinpeaks`, `futurama`, `trek`, `zone` or `seventies`
    - `"baked": true` if the words are already in the picture, `"clear": true` to put the caption under it instead of over it
 3. Run `python3 tools/build.py --cards MM-DD`. It checks everything and tells you what is missing.
 
 ## Credits
 
-Frames come from [Frinkiac](https://frinkiac.com) and [Morbotron](https://morbotron.com), [FilmGrab](https://film-grab.com), and [TVmaze](https://www.tvmaze.com) under [CC BY-SA](https://creativecommons.org/licenses/by-sa/4.0/). January 1 is by Four Finger Discount. Every entry names its source. Fonts are from Google Fonts under the SIL Open Font License.
+Frames come from [Frinkiac](https://frinkiac.com), [Morbotron](https://morbotron.com) and [Capital Beat](https://capitalbeat.us), [FilmGrab](https://film-grab.com), [TVQA](https://huggingface.co/datasets/Yuxuan0701/tvqa-frames) research frames, trailers and public domain episodes on the [Internet Archive](https://archive.org), and [TVmaze](https://www.tvmaze.com) under [CC BY-SA](https://creativecommons.org/licenses/by-sa/4.0/). January 1 is by Four Finger Discount. Every entry names its source. Fonts are from Google Fonts under the SIL Open Font License.
 
 This is a fan project, not affiliated with or endorsed by any studio or network. The screenshots belong to their owners.

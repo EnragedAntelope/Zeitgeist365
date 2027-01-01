@@ -11,6 +11,8 @@
    "where": "Marge Gets a Job (1992)",
    "why": "Beware the Ides of March, mostly because there's nothing on.",
    "kind": "said",
+   "main": true,
+   "still": "",
    "image": "https://enragedantelope.github.io/Zeitgeist365/img/03-15.webp",
    "width": 960,
    "height": 720,

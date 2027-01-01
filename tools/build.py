@@ -93,7 +93,8 @@ def build_daily(data, today=None):
     e = lambda s: html.escape(s, quote=True)
     body = lambda p: f'<p><img src="{e(p["wallpaper"])}" alt="{e(p["show"] + ": " + (p["quote"] or p["title"]))}"></p>' + (f'<p><b>“{e(p["quote"])}”</b></p>' if p["quote"] else "") + f'<p>{e(p["why"])}</p><p>{e(p["show"])}, {e(p["where"])}. Image: {e(p["credit"])}.</p>'
     name = lambda d, p: f"{pretty(d.strftime('%m-%d'))}: {p['title']} ({p['show']})"
-    size = lambda p: (ROOT / f"cards/{p['id']}.jpg").stat().st_size
+    def size(p):  # 0 means "unknown" when the wallpapers have not been drawn yet
+        f = ROOT / f"cards/{p['id']}.jpg"; return f.stat().st_size if f.exists() else 0
     rss = ['<?xml version="1.0" encoding="UTF-8"?>', '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">', "<channel>", f"<title>{e(SITE['title'])}</title>", f"<link>{e(URL)}</link>",
            f"<description>{e(SITE['description'])}</description>", "<language>en</language>", f'<atom:link href="{e(URL)}feed.xml" rel="self" type="application/rss+xml"/>', "<ttl>360</ttl>"]
     for d, p in items:
@@ -111,4 +112,6 @@ if __name__ == "__main__":
         cards.make(data, only=[a for a in args if a[0].isdigit()])
     if "--daily" not in args: build_static(data)
     build_daily(data)
+    undrawn = sum(not (ROOT / f"{d}/{o['id']}.jpg").exists() for v in data.values() for o in v for d in ("cards", "phone"))
+    if undrawn: print(f"Note: {undrawn} wallpapers are not drawn yet. Run with --cards to draw them.")
     print(f"{len(data)} days, {sum(map(len, data.values()))} screenshots. Address: {URL}")

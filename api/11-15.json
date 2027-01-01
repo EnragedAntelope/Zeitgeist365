@@ -1,0 +1,61 @@
+{
+ "date": "11-15",
+ "day": "November 15",
+ "channel": 320,
+ "options": [
+  {
+   "id": "11-15",
+   "title": "Nuke the Fridge Day",
+   "quote": "",
+   "show": "Indiana Jones",
+   "where": "Kingdom of the Crystal Skull (2008)",
+   "why": "It's Clean Out Your Refrigerator Day. Make room. You may need to climb in.",
+   "kind": "holiday",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/11-15.webp",
+   "width": 1280,
+   "height": 533,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/11-15.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/11-15.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/11-15.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#11-15",
+   "credit": "FilmGrab",
+   "creditUrl": "https://film-grab.com/2026/05/25/indiana-jones-and-the-kingdom-of-the-crystal-skull/"
+  },
+  {
+   "id": "11-15-2",
+   "title": "The Child",
+   "quote": "",
+   "show": "Star Wars: The Mandalorian",
+   "where": "S1E2 · The Child · 2019",
+   "why": "The second chapter: no lines for half of it, one mud-soaked rhino and the moment Baby Yoda lifted it. Merchandise followed.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/11-15-2.webp",
+   "width": 1280,
+   "height": 536,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/11-15-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/11-15-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/11-15-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#11-15-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  },
+  {
+   "id": "11-15-3",
+   "title": "Dead Putting Society",
+   "quote": "",
+   "show": "The Simpsons",
+   "where": "S2E6 · Dead Putting Society · 1990",
+   "why": "Bart vs. Todd in miniature golf, loser's father mows the lawn in his wife's Sunday dress. What is the sound of one hand clapping?",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/11-15-3.webp",
+   "width": 1280,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/11-15-3.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/11-15-3.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/11-15-3.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#11-15-3",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

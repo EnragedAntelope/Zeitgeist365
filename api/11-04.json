@@ -1,0 +1,61 @@
+{
+ "date": "11-04",
+ "day": "November 4",
+ "channel": 309,
+ "options": [
+  {
+   "id": "11-04",
+   "title": "Remember Me!",
+   "quote": "Remember me!",
+   "show": "Futurama",
+   "where": "A Pharaoh to Remember (2002)",
+   "why": "Howard Carter's team found King Tut's tomb on November 4, 1922. Bender wants a bigger one.",
+   "kind": "real",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/11-04.webp",
+   "width": 960,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/11-04.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/11-04.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/11-04.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#11-04",
+   "credit": "Morbotron",
+   "creditUrl": "https://morbotron.com/caption/S04E07/1046211"
+  },
+  {
+   "id": "11-04-2",
+   "title": "The Howling Man",
+   "quote": "",
+   "show": "The Twilight Zone",
+   "where": "S2E5 · The Howling Man · 1960",
+   "why": "Some monks have a prisoner. They say he's the Devil. He says he isn't. Here's a free tip: leave the staff where it is.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/11-04-2.webp",
+   "width": 450,
+   "height": 337,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/11-04-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/11-04-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/11-04-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#11-04-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  },
+  {
+   "id": "11-04-3",
+   "title": "Beware the Gray Ghost",
+   "quote": "",
+   "show": "Batman: The Animated Series",
+   "where": "S1E32 · Beware the Gray Ghost · 1992",
+   "why": "Adam West guest-stars as the TV hero who inspired a young Bruce Wayne. We're not crying, it's the smoke bomb.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/11-04-3.webp",
+   "width": 958,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/11-04-3.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/11-04-3.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/11-04-3.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#11-04-3",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

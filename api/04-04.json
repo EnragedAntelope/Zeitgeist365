@@ -1,0 +1,43 @@
+{
+ "date": "04-04",
+ "day": "April 4",
+ "channel": 95,
+ "options": [
+  {
+   "id": "04-04",
+   "title": "A Bright Cold Day in April",
+   "quote": "War is peace. Freedom is slavery. Ignorance is strength.",
+   "show": "Nineteen Eighty-Four",
+   "where": "Michael Radford (1984)",
+   "why": "Winston Smith starts his illegal diary on April 4, 1984. The clocks were striking thirteen.",
+   "kind": "canon",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/04-04.webp",
+   "width": 1280,
+   "height": 694,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/04-04.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/04-04.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/04-04.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#04-04",
+   "credit": "FilmGrab",
+   "creditUrl": "https://film-grab.com/2020/03/20/1984/"
+  },
+  {
+   "id": "04-04-2",
+   "title": "Simpsons Bible Stories",
+   "quote": "",
+   "show": "The Simpsons",
+   "where": "S10E18 · Simpsons Bible Stories · 1999",
+   "why": "The family dozes off in church and dreams the Old Testament. Everyone in Springfield gets a part, bagpipes included.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/04-04-2.webp",
+   "width": 576,
+   "height": 448,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/04-04-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/04-04-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/04-04-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#04-04-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

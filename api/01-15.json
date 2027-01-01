@@ -1,0 +1,43 @@
+{
+ "date": "01-15",
+ "day": "January 15",
+ "channel": 15,
+ "options": [
+  {
+   "id": "01-15",
+   "title": "Best Possible Information Day",
+   "quote": "Wikipedia is the best thing ever. Anyone in the world can write anything they want about any subject, so you know you are getting the best possible information.",
+   "show": "The Office",
+   "where": "The Negotiation (2007)",
+   "why": "Wikipedia launched January 15, 2001. Michael Scott remains its greatest advocate.",
+   "kind": "real",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/01-15.webp",
+   "width": 400,
+   "height": 225,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/01-15.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/01-15.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/01-15.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#01-15",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  },
+  {
+   "id": "01-15-2",
+   "title": "The Pez Dispenser",
+   "quote": "",
+   "show": "Seinfeld",
+   "where": "S3E14 · The Pez Dispenser · 1992",
+   "why": "One Tweety Bird Pez dispenser, one piano recital, one laugh that cannot be stopped. Be careful where you set your candy today.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/01-15-2.webp",
+   "width": 500,
+   "height": 375,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/01-15-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/01-15-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/01-15-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#01-15-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

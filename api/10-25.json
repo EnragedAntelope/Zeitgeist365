@@ -1,0 +1,43 @@
+{
+ "date": "10-25",
+ "day": "October 25",
+ "channel": 299,
+ "options": [
+  {
+   "id": "10-25",
+   "title": "The First Treehouse",
+   "quote": "",
+   "show": "The Simpsons",
+   "where": "Treehouse of Horror (1990)",
+   "why": "The first Treehouse of Horror aired October 25, 1990. Blow the dust off the title. Keep blowing.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/10-25.webp",
+   "width": 960,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/10-25.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/10-25.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/10-25.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#10-25",
+   "credit": "Frinkiac",
+   "creditUrl": "https://frinkiac.com/caption/S02E03/881464"
+  },
+  {
+   "id": "10-25-2",
+   "title": "Cellular Peptide Cake",
+   "quote": "It's a cellular peptide cake... with mint frosting.",
+   "show": "Star Trek: The Next Generation",
+   "where": "S7E6 · Phantasms · 1993",
+   "why": "Data's nightmares turn Deanna Troi into dessert. Starfleet counselors are not covered for this.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/10-25-2.webp",
+   "width": 1280,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/10-25-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/10-25-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/10-25-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#10-25-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

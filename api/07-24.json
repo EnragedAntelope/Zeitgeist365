@@ -1,0 +1,43 @@
+{
+ "date": "07-24",
+ "day": "July 24",
+ "channel": 206,
+ "options": [
+  {
+   "id": "07-24",
+   "title": "Wonder Woman's Birthday Twirl",
+   "quote": "",
+   "show": "Wonder Woman",
+   "where": "The Man Who Made Volcanoes (1977)",
+   "why": "Lynda Carter was born July 24, 1951. She came up with the spin herself, and a generation of kids got dizzy.",
+   "kind": "born",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/07-24.webp",
+   "width": 1280,
+   "height": 960,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/07-24.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/07-24.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/07-24.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#07-24",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  },
+  {
+   "id": "07-24-2",
+   "title": "Amelia Earhart, Found",
+   "quote": "",
+   "show": "Star Trek: Voyager",
+   "where": "The 37's (1995)",
+   "why": "Amelia Earhart was born July 24, 1897. Voyager found her on the other side of the galaxy.",
+   "kind": "born",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/07-24-2.webp",
+   "width": 320,
+   "height": 240,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/07-24-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/07-24-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/07-24-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#07-24-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "date": "02-10",
+ "day": "February 10",
+ "channel": 41,
+ "options": [
+  {
+   "id": "02-10",
+   "title": "Diane Day",
+   "quote": "",
+   "show": "Twin Peaks",
+   "where": "The Return (2017)",
+   "why": "Laura Dern was born February 10, 1967. After 27 years of one-way tapes, we finally met Diane.",
+   "kind": "born",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/02-10.webp",
+   "width": 1280,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/02-10.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/02-10.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/02-10.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#02-10",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  },
+  {
+   "id": "02-10-2",
+   "title": "The Sea Was Angry That Day",
+   "quote": "The sea was angry that day, my friends. Like an old man trying to send back soup in a deli.",
+   "show": "Seinfeld",
+   "where": "S5E14 · The Marine Biologist · 1994",
+   "why": "George finally gets to be a marine biologist. Is anyone here a marine biologist?",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/02-10-2.webp",
+   "width": 500,
+   "height": 375,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/02-10-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/02-10-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/02-10-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#02-10-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

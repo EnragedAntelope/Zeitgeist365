@@ -1,0 +1,61 @@
+{
+ "date": "12-23",
+ "day": "December 23",
+ "channel": 358,
+ "options": [
+  {
+   "id": "12-23",
+   "title": "Festivus",
+   "quote": "I got a lot of problems with you people, and now you're gonna hear about it!",
+   "show": "Seinfeld",
+   "where": "The Strike (1997)",
+   "why": "A Festivus for the rest of us. Aluminum pole, Airing of Grievances, Feats of Strength. Serenity now.",
+   "kind": "holiday",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/12-23.webp",
+   "width": 1280,
+   "height": 738,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/12-23.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/12-23.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/12-23.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#12-23",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  },
+  {
+   "id": "12-23-2",
+   "title": "A Tale of Two Santas",
+   "quote": "",
+   "show": "Futurama",
+   "where": "S4E2 · A Tale of Two Santas · 2001",
+   "why": "Bender fills in for Robot Santa and gets arrested for his crimes. Kwanzaa-bot and the Chanukah Zombie stop by.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/12-23-2.webp",
+   "width": 1280,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/12-23-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/12-23-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/12-23-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#12-23-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  },
+  {
+   "id": "12-23-3",
+   "title": "The Night of the Meek",
+   "quote": "",
+   "show": "The Twilight Zone",
+   "where": "S2E11 · The Night of the Meek · 1960",
+   "why": "Art Carney is a broke, drunk department-store Santa who finds a bag that gives everyone what they want. Television's kindest half hour.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/12-23-3.webp",
+   "width": 500,
+   "height": 375,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/12-23-3.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/12-23-3.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/12-23-3.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#12-23-3",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

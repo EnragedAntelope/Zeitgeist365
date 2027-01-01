@@ -1,0 +1,43 @@
+{
+ "date": "07-01",
+ "day": "July 1",
+ "channel": 183,
+ "options": [
+  {
+   "id": "07-01",
+   "title": "Canada Day",
+   "quote": "We are Sex Bob-omb!",
+   "show": "Scott Pilgrim vs. the World",
+   "where": "Edgar Wright (2010)",
+   "why": "Happy Canada Day from Toronto, which for once gets to play Toronto. Defeat seven evil exes, then have some garlic bread.",
+   "kind": "holiday",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/07-01.webp",
+   "width": 1024,
+   "height": 552,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/07-01.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/07-01.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/07-01.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#07-01",
+   "credit": "FilmGrab",
+   "creditUrl": "https://film-grab.com/2013/06/07/scott-pilgrim-vs-the-world/"
+  },
+  {
+   "id": "07-01-2",
+   "title": "It's the Stay Puft Marshmallow Man",
+   "quote": "It's the Stay Puft Marshmallow Man.",
+   "show": "Ghostbusters",
+   "where": "Ivan Reitman (1984)",
+   "why": "Dan Aykroyd was born July 1, 1952. He tried to think of the most harmless thing. Something that could never, ever possibly destroy us.",
+   "kind": "born",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/07-01-2.webp",
+   "width": 1280,
+   "height": 534,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/07-01-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/07-01-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/07-01-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#07-01-2",
+   "credit": "FilmGrab",
+   "creditUrl": "https://film-grab.com/2015/01/08/ghostbusters/"
+  }
+ ]
+}

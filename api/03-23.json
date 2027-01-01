@@ -1,0 +1,43 @@
+{
+ "date": "03-23",
+ "day": "March 23",
+ "channel": 83,
+ "options": [
+  {
+   "id": "03-23",
+   "title": "See My Vest",
+   "quote": "See my vest, see my vest, made from real gorilla chest!",
+   "show": "The Simpsons",
+   "where": "Two Dozen and One Greyhounds (1995)",
+   "why": "It's National Puppy Day. Keep them away from Mr. Burns's tailor.",
+   "kind": "holiday",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/03-23.webp",
+   "width": 960,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/03-23.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/03-23.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/03-23.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#03-23",
+   "credit": "Frinkiac",
+   "creditUrl": "https://frinkiac.com/caption/S06E20/1009091"
+  },
+  {
+   "id": "03-23-2",
+   "title": "All Hands, Abandon Ship",
+   "quote": "All hands, abandon ship! All hands, aban...",
+   "show": "Star Trek: The Next Generation",
+   "where": "S5E18 · Cause and Effect · 1992",
+   "why": "The Enterprise blows up before the opening credits. Then it does it again. And again. And again.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/03-23-2.webp",
+   "width": 1280,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/03-23-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/03-23-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/03-23-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#03-23-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

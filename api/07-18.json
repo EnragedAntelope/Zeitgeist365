@@ -1,0 +1,25 @@
+{
+ "date": "07-18",
+ "day": "July 18",
+ "channel": 200,
+ "options": [
+  {
+   "id": "07-18",
+   "title": "Why So Serious?",
+   "quote": "Why so serious?",
+   "show": "The Dark Knight",
+   "where": "Christopher Nolan (2008)",
+   "why": "The Dark Knight opened July 18, 2008. Some of us just want to watch the calendar burn.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/07-18.webp",
+   "width": 1024,
+   "height": 424,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/07-18.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/07-18.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/07-18.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#07-18",
+   "credit": "FilmGrab",
+   "creditUrl": "https://film-grab.com/2010/10/02/the-dark-knight/"
+  }
+ ]
+}

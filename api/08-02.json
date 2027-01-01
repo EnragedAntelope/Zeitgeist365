@@ -1,0 +1,25 @@
+{
+ "date": "08-02",
+ "day": "August 2",
+ "channel": 215,
+ "options": [
+  {
+   "id": "08-02",
+   "title": "What's Your Favorite Scary Movie?",
+   "quote": "What's your favorite scary movie?",
+   "show": "Scream",
+   "where": "Wes Craven (1996)",
+   "why": "Wes Craven was born August 2, 1939. Do not answer the phone. Do not say you'll be right back.",
+   "kind": "born",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/08-02.webp",
+   "width": 1279,
+   "height": 544,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/08-02.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/08-02.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/08-02.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#08-02",
+   "credit": "FilmGrab",
+   "creditUrl": "https://film-grab.com/2016/06/06/scream/"
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "date": "11-16",
+ "day": "November 16",
+ "channel": 321,
+ "options": [
+  {
+   "id": "11-16",
+   "title": "Waugh, Waugh, Waugh!",
+   "quote": "Waugh, waugh, waugh!",
+   "show": "Batman",
+   "where": "Burgess Meredith as the Penguin",
+   "why": "Burgess Meredith was born November 16, 1907. Smoking, he says, made him quack.",
+   "kind": "born",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/11-16.webp",
+   "width": 1280,
+   "height": 962,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/11-16.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/11-16.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/11-16.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#11-16",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  },
+  {
+   "id": "11-16-2",
+   "title": "Welcome to Diagon Alley",
+   "quote": "Welcome, Harry, to Diagon Alley.",
+   "show": "Harry Potter",
+   "where": "and the Philosopher's Stone (2001)",
+   "why": "The first Harry Potter film opened November 16, 2001. Three up, two across, tap the brick, mind the goblins.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/11-16-2.webp",
+   "width": 1279,
+   "height": 533,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/11-16-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/11-16-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/11-16-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#11-16-2",
+   "credit": "FilmGrab",
+   "creditUrl": "https://film-grab.com/2016/06/23/harry-potter-and-the-philosophers-stone/"
+  }
+ ]
+}

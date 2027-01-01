@@ -1,0 +1,25 @@
+{
+ "date": "08-21",
+ "day": "August 21",
+ "channel": 234,
+ "options": [
+  {
+   "id": "08-21",
+   "title": "Old Man Yells at Cloud",
+   "quote": "",
+   "show": "The Simpsons",
+   "where": "The Old Man and the Key (2002)",
+   "why": "It's National Senior Citizens Day. The cloud started it.",
+   "kind": "holiday",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/08-21.webp",
+   "width": 960,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/08-21.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/08-21.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/08-21.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#08-21",
+   "credit": "Frinkiac",
+   "creditUrl": "https://frinkiac.com/caption/S13E13/354688"
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "date": "01-23",
+ "day": "January 23",
+ "channel": 23,
+ "options": [
+  {
+   "id": "01-23",
+   "title": "National Pie Day",
+   "quote": "This must be where pies go when they die.",
+   "show": "Twin Peaks",
+   "where": "The Double R Diner",
+   "why": "It's National Pie Day. The Double R's cherry pie is not optional.",
+   "kind": "holiday",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/01-23.webp",
+   "width": 1280,
+   "height": 960,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/01-23.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/01-23.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/01-23.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#01-23",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  },
+  {
+   "id": "01-23-2",
+   "title": "Daddy-Daughter Day",
+   "quote": "",
+   "show": "The Simpsons",
+   "where": "S3E14 · Lisa the Greek · 1992",
+   "why": "Lisa picks football winners, Homer gets rich, Malibu Stacy gets a wardrobe. Everyone learns something about point spreads.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/01-23-2.webp",
+   "width": 798,
+   "height": 598,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/01-23-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/01-23-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/01-23-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#01-23-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

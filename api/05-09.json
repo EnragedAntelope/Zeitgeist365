@@ -1,0 +1,43 @@
+{
+ "date": "05-09",
+ "day": "May 9",
+ "channel": 130,
+ "options": [
+  {
+   "id": "05-09",
+   "title": "Goku Day",
+   "quote": "Kamehameha!",
+   "show": "Dragon Ball Z",
+   "where": "Son Goku",
+   "why": "In Japanese, 5/9 can be read \"go-ku,\" so May 9 is officially Goku Day. Your power level is fine. It's fine.",
+   "kind": "holiday",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/05-09.webp",
+   "width": 926,
+   "height": 521,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/05-09.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/05-09.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/05-09.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#05-09",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  },
+  {
+   "id": "05-09-2",
+   "title": "Radioactive Man #1",
+   "quote": "",
+   "show": "The Simpsons",
+   "where": "S2E21 · Three Men and a Comic Book · 1991",
+   "why": "Bart, Milhouse and Martin pool their money for one comic book and share it like three little Gollums in a storm.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/05-09-2.webp",
+   "width": 1280,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/05-09-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/05-09-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/05-09-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#05-09-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

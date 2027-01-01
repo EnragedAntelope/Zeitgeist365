@@ -1,0 +1,25 @@
+{
+ "date": "08-12",
+ "day": "August 12",
+ "channel": 225,
+ "options": [
+  {
+   "id": "08-12",
+   "title": "Stampy Day",
+   "quote": "",
+   "show": "The Simpsons",
+   "where": "Bart Gets an Elephant (1994)",
+   "why": "It's World Elephant Day. Some of them act badly because they've had a hard life. Others, like people, are just jerks.",
+   "kind": "holiday",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/08-12.webp",
+   "width": 960,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/08-12.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/08-12.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/08-12.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#08-12",
+   "credit": "Frinkiac",
+   "creditUrl": "https://frinkiac.com/caption/S05E17/700033"
+  }
+ ]
+}

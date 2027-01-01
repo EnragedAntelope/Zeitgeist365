@@ -1,0 +1,43 @@
+{
+ "date": "04-24",
+ "day": "April 24",
+ "channel": 115,
+ "options": [
+  {
+   "id": "04-24",
+   "title": "Yada Yada Yada",
+   "quote": "Yada yada yada.",
+   "show": "Seinfeld",
+   "where": "The Yada Yada (1997)",
+   "why": "First aired April 24, 1997. We skipped over the best part.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/04-24.webp",
+   "width": 1280,
+   "height": 738,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/04-24.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/04-24.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/04-24.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#04-24",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  },
+  {
+   "id": "04-24-2",
+   "title": "Ahsoka vs. Maul",
+   "quote": "",
+   "show": "Star Wars: The Clone Wars",
+   "where": "S7E10 · The Phantom Apprentice · 2020",
+   "why": "The duel used motion capture from Ray Park, the original Darth Maul. You can tell.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/04-24-2.webp",
+   "width": 1280,
+   "height": 544,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/04-24-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/04-24-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/04-24-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#04-24-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

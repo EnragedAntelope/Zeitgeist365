@@ -1,0 +1,25 @@
+{
+ "date": "06-11",
+ "day": "June 11",
+ "channel": 163,
+ "options": [
+  {
+   "id": "06-11",
+   "title": "Welcome to Jurassic Park",
+   "quote": "Hold on to your butts.",
+   "show": "Jurassic Park",
+   "where": "Steven Spielberg (1993)",
+   "why": "Jurassic Park opened June 11, 1993. We spared no expense on this card.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/06-11.webp",
+   "width": 922,
+   "height": 498,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/06-11.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/06-11.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/06-11.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#06-11",
+   "credit": "FilmGrab",
+   "creditUrl": "https://film-grab.com/2015/05/11/jurassic-park/"
+  }
+ ]
+}

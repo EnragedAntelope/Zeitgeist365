@@ -1,0 +1,43 @@
+{
+ "date": "10-10",
+ "day": "October 10",
+ "channel": 284,
+ "options": [
+  {
+   "id": "10-10",
+   "title": "Greetings, My Friend",
+   "quote": "",
+   "show": "Ed Wood",
+   "where": "Tim Burton (1994)",
+   "why": "Edward D. Wood Jr. was born October 10, 1924. We are all interested in the future, for that is where you and I are going to spend the rest of our lives.",
+   "kind": "born",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/10-10.webp",
+   "width": 1280,
+   "height": 696,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/10-10.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/10-10.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/10-10.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#10-10",
+   "credit": "FilmGrab",
+   "creditUrl": "https://film-grab.com/2016/04/12/ed-wood/"
+  },
+  {
+   "id": "10-10-2",
+   "title": "Bart the Murderer",
+   "quote": "",
+   "show": "The Simpsons",
+   "where": "S3E4 · Bart the Murderer · 1991",
+   "why": "Bart falls in with Fat Tony, mixes a superb Manhattan and learns where the truckload of Laramies came from.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/10-10-2.webp",
+   "width": 960,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/10-10-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/10-10-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/10-10-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#10-10-2",
+   "credit": "Frinkiac",
+   "creditUrl": "https://frinkiac.com/caption/S03E04/397230"
+  }
+ ]
+}

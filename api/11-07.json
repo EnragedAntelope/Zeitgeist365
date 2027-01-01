@@ -1,0 +1,43 @@
+{
+ "date": "11-07",
+ "day": "November 7",
+ "channel": 312,
+ "options": [
+  {
+   "id": "11-07",
+   "title": "In Rod We Trust",
+   "quote": "Hey, what is that? / It's an inanimate carbon rod!",
+   "show": "The Simpsons",
+   "where": "Deep Space Homer (1994)",
+   "why": "Marie Curie, who discovered two radioactive elements, was born November 7, 1867. Here's Springfield's greatest scientific hero.",
+   "kind": "born",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/11-07.webp",
+   "width": 960,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/11-07.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/11-07.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/11-07.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#11-07",
+   "credit": "Frinkiac",
+   "creditUrl": "https://frinkiac.com/caption/S05E15/1255171"
+  },
+  {
+   "id": "11-07-2",
+   "title": "Lisa's Pony",
+   "quote": "",
+   "show": "The Simpsons",
+   "where": "S3E8 · Lisa's Pony · 1991",
+   "why": "Homer works nights at the Kwik-E-Mart to pay for a pony named Princess. She gave it back. \"There's a big dumb animal I love even more.\"",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/11-07-2.webp",
+   "width": 960,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/11-07-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/11-07-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/11-07-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#11-07-2",
+   "credit": "Frinkiac",
+   "creditUrl": "https://frinkiac.com/caption/S03E08/721095"
+  }
+ ]
+}

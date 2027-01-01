@@ -1,0 +1,25 @@
+{
+ "date": "08-01",
+ "day": "August 1",
+ "channel": 214,
+ "options": [
+  {
+   "id": "08-01",
+   "title": "I Want My MTV",
+   "quote": "",
+   "show": "Daria",
+   "where": "MTV (1997-2002)",
+   "why": "MTV went on air August 1, 1981, with \"Video Killed the Radio Star.\" It peaked when Daria Morgendorffer arrived and was not impressed.",
+   "kind": "real",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/08-01.webp",
+   "width": 1280,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/08-01.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/08-01.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/08-01.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#08-01",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "date": "11-03",
+ "day": "November 3",
+ "channel": 308,
+ "options": [
+  {
+   "id": "11-03",
+   "title": "Godzilla Day",
+   "quote": "Gojira...",
+   "show": "Godzilla",
+   "where": "Ishirō Honda (1954)",
+   "why": "Godzilla surfaced in Japanese theaters on November 3, 1954. Tokyo has been rebuilding ever since.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/11-03.webp",
+   "width": 960,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/11-03.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/11-03.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/11-03.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#11-03",
+   "credit": "FilmGrab",
+   "creditUrl": "https://film-grab.com/2021/02/09/godzilla-1954/"
+  },
+  {
+   "id": "11-03-2",
+   "title": "It's a Good Life",
+   "quote": "",
+   "show": "The Twilight Zone",
+   "where": "S3E8 · It's a Good Life · 1961",
+   "why": "A six-year-old can read your mind and send you to the cornfield, so everyone thinks happy thoughts. Any parent will find this familiar.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/11-03-2.webp",
+   "width": 500,
+   "height": 375,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/11-03-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/11-03-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/11-03-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#11-03-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

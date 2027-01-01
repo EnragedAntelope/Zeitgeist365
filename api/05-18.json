@@ -1,0 +1,43 @@
+{
+ "date": "05-18",
+ "day": "May 18",
+ "channel": 139,
+ "options": [
+  {
+   "id": "05-18",
+   "title": "3:15 p.m., May 18th!",
+   "quote": "3:15 p.m., May 18th!",
+   "show": "The Simpsons",
+   "where": "Thank God It's Doomsday (2005)",
+   "why": "Homer calculated the Rapture for this afternoon. Plan dinner accordingly.",
+   "kind": "said",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/05-18.webp",
+   "width": 960,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/05-18.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/05-18.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/05-18.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#05-18",
+   "credit": "Frinkiac",
+   "creditUrl": "https://frinkiac.com/caption/S16E19/465006"
+  },
+  {
+   "id": "05-18-2",
+   "title": "Hell Is Other Robots",
+   "quote": "",
+   "show": "Futurama",
+   "where": "S1E9 · Hell Is Other Robots · 1999",
+   "why": "Bender finds religion, loses it, and goes to Robot Hell, which is in New Jersey and has a great musical number.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/05-18-2.webp",
+   "width": 1280,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/05-18-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/05-18-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/05-18-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#05-18-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "date": "03-12",
+ "day": "March 12",
+ "channel": 72,
+ "options": [
+  {
+   "id": "03-12",
+   "title": "The Events of March 12th",
+   "quote": "Mrs. Simpson, please walk us through the events of March 12th.",
+   "show": "The Simpsons",
+   "where": "Convenience Airways (2024)",
+   "why": "Get your alibi straight before midnight.",
+   "kind": "said",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/03-12.webp",
+   "width": 1280,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/03-12.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/03-12.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/03-12.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#03-12",
+   "credit": "Frinkiac",
+   "creditUrl": "https://frinkiac.com/caption/S36E08/41041"
+  },
+  {
+   "id": "03-12-2",
+   "title": "The Golden Ticket",
+   "quote": "",
+   "show": "The Office",
+   "where": "S5E19 · Golden Ticket · 2009",
+   "why": "Michael Scott puts on a Wonka hat and hides five coupons for 10% off. One customer finds all five. Math happens.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/03-12-2.webp",
+   "width": 400,
+   "height": 225,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/03-12-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/03-12-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/03-12-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#03-12-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

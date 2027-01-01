@@ -1,0 +1,43 @@
+{
+ "date": "11-19",
+ "day": "November 19",
+ "channel": 324,
+ "options": [
+  {
+   "id": "11-19",
+   "title": "Call Mr. Plow",
+   "quote": "Call Mr. Plow, that's my name. That name again is Mr. Plow.",
+   "show": "The Simpsons",
+   "where": "Mr. Plow (1992)",
+   "why": "First aired November 19, 1992. The jacket is real suede.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/11-19.webp",
+   "width": 960,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/11-19.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/11-19.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/11-19.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#11-19",
+   "credit": "Frinkiac",
+   "creditUrl": "https://frinkiac.com/caption/S04E09/598890"
+  },
+  {
+   "id": "11-19-2",
+   "title": "Mother Simpson",
+   "quote": "",
+   "show": "The Simpsons",
+   "where": "S7E8 · Mother Simpson · 1995",
+   "why": "Homer's mother comes back from the dead and has to leave again. The ending is just him, his car and the stars.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/11-19-2.webp",
+   "width": 510,
+   "height": 384,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/11-19-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/11-19-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/11-19-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#11-19-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

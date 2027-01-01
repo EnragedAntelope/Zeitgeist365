@@ -1,0 +1,43 @@
+{
+ "date": "02-02",
+ "day": "February 2",
+ "channel": 33,
+ "options": [
+  {
+   "id": "02-02",
+   "title": "Groundhog Day",
+   "quote": "Well, it's Groundhog Day... again.",
+   "show": "Groundhog Day",
+   "where": "Harold Ramis (1993)",
+   "why": "Okay, campers, rise and shine! This is the same card you'll see tomorrow. Probably.",
+   "kind": "canon",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/02-02.webp",
+   "width": 997,
+   "height": 552,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/02-02.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/02-02.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/02-02.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#02-02",
+   "credit": "FilmGrab",
+   "creditUrl": "https://film-grab.com/2015/02/02/groundhog-day/"
+  },
+  {
+   "id": "02-02-2",
+   "title": "Cad Bane Rides In",
+   "quote": "",
+   "show": "Star Wars: The Book of Boba Fett",
+   "where": "S1E6 · From the Desert Comes a Stranger · 2022",
+   "why": "A tall blue stranger walked out of the desert and the whole Clone Wars fandom stood up in its living room.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/02-02-2.webp",
+   "width": 1280,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/02-02-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/02-02-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/02-02-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#02-02-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

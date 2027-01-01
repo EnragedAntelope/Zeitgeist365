@@ -1,0 +1,61 @@
+{
+ "date": "05-14",
+ "day": "May 14",
+ "channel": 135,
+ "options": [
+  {
+   "id": "05-14",
+   "title": "George Lucas Day",
+   "quote": "",
+   "show": "Star Wars",
+   "where": "The Empire Strikes Back (1980)",
+   "why": "George Lucas was born May 14, 1944, in Modesto, California. He would like to make a few small changes to this card.",
+   "kind": "born",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/05-14.webp",
+   "width": 1280,
+   "height": 544,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/05-14.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/05-14.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/05-14.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#05-14",
+   "credit": "FilmGrab",
+   "creditUrl": "https://film-grab.com/2014/07/21/the-empire-strikes-back/"
+  },
+  {
+   "id": "05-14-2",
+   "title": "Shelbyville Must Pay",
+   "quote": "",
+   "show": "The Simpsons",
+   "where": "S6E24 · Lemon of Troy · 1995",
+   "why": "They stole the lemon tree. The same lemon tree our ancestors planted so they could marry their cousins. No, wait.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/05-14-2.webp",
+   "width": 517,
+   "height": 402,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/05-14-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/05-14-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/05-14-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#05-14-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  },
+  {
+   "id": "05-14-3",
+   "title": "The Finale",
+   "quote": "",
+   "show": "Seinfeld",
+   "where": "S9E23 · The Finale (1) · 1998",
+   "why": "76 million people watched four terrible friends go to jail for being terrible. They talked about a button.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/05-14-3.webp",
+   "width": 1280,
+   "height": 738,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/05-14-3.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/05-14-3.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/05-14-3.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#05-14-3",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

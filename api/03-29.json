@@ -1,0 +1,43 @@
+{
+ "date": "03-29",
+ "day": "March 29",
+ "channel": 89,
+ "options": [
+  {
+   "id": "03-29",
+   "title": "A Wizard Did It",
+   "quote": "Whenever you notice something like that, a wizard did it.",
+   "show": "The Simpsons",
+   "where": "Treehouse of Horror X (1999)",
+   "why": "Lucy Lawless was born March 29, 1968. She has an answer for your continuity question.",
+   "kind": "born",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/03-29.webp",
+   "width": 960,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/03-29.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/03-29.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/03-29.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#03-29",
+   "credit": "Frinkiac",
+   "creditUrl": "https://frinkiac.com/caption/S11E04/592634"
+  },
+  {
+   "id": "03-29-2",
+   "title": "Homer Joins the Navy",
+   "quote": "",
+   "show": "The Simpsons",
+   "where": "S9E19 · Simpson Tide · 1998",
+   "why": "Homer ends up commanding a nuclear submarine during a naval exercise. Ralph has been informed.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/03-29-2.webp",
+   "width": 510,
+   "height": 384,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/03-29-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/03-29-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/03-29-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#03-29-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "date": "09-07",
+ "day": "September 7",
+ "channel": 251,
+ "options": [
+  {
+   "id": "09-07",
+   "title": "Good News, Everyone!",
+   "quote": "Good news, everyone! I've invented a device which allows you to operate equipment from great distances.",
+   "show": "Futurama",
+   "where": "Professor Hubert J. Farnsworth",
+   "why": "Philo Farnsworth sent the first all-electronic TV picture on September 7, 1927. The Professor is his namesake. You're welcome, screens.",
+   "kind": "real",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/09-07.webp",
+   "width": 960,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/09-07.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/09-07.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/09-07.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#09-07",
+   "credit": "Morbotron",
+   "creditUrl": "https://morbotron.com/caption/S02E20/41666"
+  },
+  {
+   "id": "09-07-2",
+   "title": "Heart of Ice",
+   "quote": "",
+   "show": "Batman: The Animated Series",
+   "where": "S1E3 · Heart of Ice · 1992",
+   "why": "Mr. Freeze used to be a joke about ice cream. One half-hour later he was a tragedy, and the show had an Emmy.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/09-07-2.webp",
+   "width": 224,
+   "height": 126,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/09-07-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/09-07-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/09-07-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#09-07-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

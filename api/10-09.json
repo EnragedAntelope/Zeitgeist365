@@ -1,0 +1,43 @@
+{
+ "date": "10-09",
+ "day": "October 9",
+ "channel": 283,
+ "options": [
+  {
+   "id": "10-09",
+   "title": "Happy Leif Erikson Day!",
+   "quote": "Hey everybody, it's Leif Erikson Day! Hinga dinga durgen!",
+   "show": "SpongeBob SquarePants",
+   "where": "Bubble Buddy (2000)",
+   "why": "It's a real U.S. observance, proclaimed every October 9. You didn't learn that in school. You learned it in Bikini Bottom.",
+   "kind": "said",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/10-09.webp",
+   "width": 1280,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/10-09.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/10-09.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/10-09.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#10-09",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  },
+  {
+   "id": "10-09-2",
+   "title": "Mayor Terwilliger",
+   "quote": "No truth-handler, you! Bah! I deride your truth-handling abilities!",
+   "show": "The Simpsons",
+   "where": "S6E5 · Sideshow Bob Roberts · 1994",
+   "why": "Sideshow Bob runs for office and wins with votes from every pet cemetery in town.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/10-09-2.webp",
+   "width": 1018,
+   "height": 768,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/10-09-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/10-09-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/10-09-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#10-09-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

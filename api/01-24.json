@@ -1,0 +1,43 @@
+{
+ "date": "01-24",
+ "day": "January 24",
+ "channel": 24,
+ "options": [
+  {
+   "id": "01-24",
+   "title": "Mapple Day",
+   "quote": "",
+   "show": "The Simpsons",
+   "where": "Mypods and Boomsticks (2008)",
+   "why": "Apple introduced the Macintosh on January 24, 1984. Springfield's version has more P's and the same prices.",
+   "kind": "real",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/01-24.webp",
+   "width": 960,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/01-24.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/01-24.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/01-24.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#01-24",
+   "credit": "Frinkiac",
+   "creditUrl": "https://frinkiac.com/caption/S20E07/172214"
+  },
+  {
+   "id": "01-24-2",
+   "title": "Poison Blowfish Night",
+   "quote": "",
+   "show": "The Simpsons",
+   "where": "S2E11 · One Fish, Two Fish, Blowfish, Blue Fish · 1991",
+   "why": "Homer eats the wrong bit of blowfish and gets about a day to live. He makes a list. It is mostly beer.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/01-24-2.webp",
+   "width": 1280,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/01-24-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/01-24-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/01-24-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#01-24-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

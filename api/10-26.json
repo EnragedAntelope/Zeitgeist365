@@ -1,0 +1,43 @@
+{
+ "date": "10-26",
+ "day": "October 26",
+ "channel": 300,
+ "options": [
+  {
+   "id": "10-26",
+   "title": "Twin Pines Mall, 1:15 a.m.",
+   "quote": "When this baby hits 88 miles per hour, you're gonna see some serious s***.",
+   "show": "Back to the Future",
+   "where": "Robert Zemeckis (1985)",
+   "why": "The DeLorean's first time-travel test: October 26, 1985, in a mall parking lot. Good dog, Einstein.",
+   "kind": "canon",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/10-26.webp",
+   "width": 1280,
+   "height": 693,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/10-26.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/10-26.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/10-26.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#10-26",
+   "credit": "FilmGrab",
+   "creditUrl": "https://film-grab.com/2015/10/20/back-to-the-future/"
+  },
+  {
+   "id": "10-26-2",
+   "title": "Treehouse of Horror VIII",
+   "quote": "",
+   "show": "The Simpsons",
+   "where": "S9E4 · Treehouse of Horror VIII · 1997",
+   "why": "Homer's the last man in Springfield, Bart's a fly, and somebody had to invent trick-or-treating. Kang and Kodos send drool.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/10-26-2.webp",
+   "width": 510,
+   "height": 384,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/10-26-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/10-26-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/10-26-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#10-26-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

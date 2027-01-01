@@ -1,0 +1,43 @@
+{
+ "date": "04-14",
+ "day": "April 14",
+ "channel": 105,
+ "options": [
+  {
+   "id": "04-14",
+   "title": "Steamed Hams",
+   "quote": "And you call them steamed hams despite the fact they are obviously grilled.",
+   "show": "The Simpsons",
+   "where": "22 Short Films About Springfield (1996)",
+   "why": "First aired April 14, 1996. At this time of year, at this time of day, in this part of the country, localized entirely within your kitchen.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/04-14.webp",
+   "width": 960,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/04-14.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/04-14.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/04-14.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#04-14",
+   "credit": "Frinkiac",
+   "creditUrl": "https://frinkiac.com/caption/S07E21/598056"
+  },
+  {
+   "id": "04-14-2",
+   "title": "Let's All Go to the Lobby",
+   "quote": "",
+   "show": "The Simpsons",
+   "where": "S5E18 · Burns' Heir · 1994",
+   "why": "Mr. Burns needs an heir and buys a movie trailer to find one. The snacks sing. So should yours.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/04-14-2.webp",
+   "width": 500,
+   "height": 375,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/04-14-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/04-14-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/04-14-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#04-14-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

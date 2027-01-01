@@ -1,0 +1,61 @@
+{
+ "date": "10-30",
+ "day": "October 30",
+ "channel": 304,
+ "options": [
+  {
+   "id": "10-30",
+   "title": "No TV and No Beer",
+   "quote": "No TV and no beer make Homer something something. / Go crazy? / Don't mind if I do!",
+   "show": "The Simpsons",
+   "where": "Treehouse of Horror V (1994)",
+   "why": "\"The Shinning\" aired October 30, 1994. Don't mind if I do!",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/10-30.webp",
+   "width": 960,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/10-30.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/10-30.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/10-30.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#10-30",
+   "credit": "Frinkiac",
+   "creditUrl": "https://frinkiac.com/caption/S06E06/340090"
+  },
+  {
+   "id": "10-30-2",
+   "title": "The Marshal",
+   "quote": "",
+   "show": "Star Wars: The Mandalorian",
+   "where": "S2E1 · The Marshal · 2020",
+   "why": "Timothy Olyphant shows up on Tatooine in Boba Fett's armor and everybody politely agrees to fight a dragon.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/10-30-2.webp",
+   "width": 1280,
+   "height": 536,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/10-30-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/10-30-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/10-30-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#10-30-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  },
+  {
+   "id": "10-30-3",
+   "title": "The Parking Garage",
+   "quote": "",
+   "show": "Seinfeld",
+   "where": "S3E6 · The Parking Garage · 1991",
+   "why": "An entire episode spent looking for a car. At the end it really wouldn't start. That wasn't in the script.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/10-30-3.webp",
+   "width": 500,
+   "height": 375,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/10-30-3.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/10-30-3.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/10-30-3.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#10-30-3",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

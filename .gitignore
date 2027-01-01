@@ -1,0 +1,9 @@
+# Drawn by: python3 tools/build.py --cards   (the GitHub Action does this on every deploy)
+/cards/
+/phone/
+# Changes every day, so the GitHub Action writes them
+/feed.xml
+/feed.json
+/api/today.json
+__pycache__/
+*.tmp

@@ -1,0 +1,25 @@
+{
+ "date": "01-17",
+ "day": "January 17",
+ "channel": 17,
+ "options": [
+  {
+   "id": "01-17",
+   "title": "Lack of Faith Day",
+   "quote": "I find your lack of faith disturbing.",
+   "show": "Star Wars",
+   "where": "A New Hope (1977)",
+   "why": "James Earl Jones, the voice of Darth Vader, was born January 17, 1931.",
+   "kind": "born",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/01-17.webp",
+   "width": 1280,
+   "height": 544,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/01-17.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/01-17.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/01-17.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#01-17",
+   "credit": "FilmGrab",
+   "creditUrl": "https://film-grab.com/2014/07/21/star-wars/"
+  }
+ ]
+}

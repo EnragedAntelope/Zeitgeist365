@@ -1,0 +1,61 @@
+{
+ "date": "04-22",
+ "day": "April 22",
+ "channel": 113,
+ "options": [
+  {
+   "id": "04-22",
+   "title": "Earth Day",
+   "quote": "Directive?",
+   "show": "WALL-E",
+   "where": "Andrew Stanton (2008)",
+   "why": "It's Earth Day. Be the trash-compacting robot you wish to see in the world.",
+   "kind": "holiday",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/04-22.webp",
+   "width": 1280,
+   "height": 533,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/04-22.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/04-22.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/04-22.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#04-22",
+   "credit": "FilmGrab",
+   "creditUrl": "https://film-grab.com/2021/02/22/wall-e/"
+  },
+  {
+   "id": "04-22-2",
+   "title": "He Is Not a Merry Man",
+   "quote": "Sir, I protest. I am not a merry man!",
+   "show": "Star Trek: The Next Generation",
+   "where": "S4E20 · Qpid · 1991",
+   "why": "Q turns the crew into Robin Hood's band. Worf does not enjoy it. Everyone else does, including Patrick Stewart's tights.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/04-22-2.webp",
+   "width": 1280,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/04-22-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/04-22-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/04-22-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#04-22-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  },
+  {
+   "id": "04-22-3",
+   "title": "One Year Later",
+   "quote": "",
+   "show": "Star Wars: Andor",
+   "where": "S2E1 · One Year Later · 2025",
+   "why": "Season two of Andor arrived today. Somebody is definitely going to have to dance at that wedding.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/04-22-3.webp",
+   "width": 1280,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/04-22-3.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/04-22-3.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/04-22-3.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#04-22-3",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

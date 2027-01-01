@@ -1,0 +1,43 @@
+{
+ "date": "04-11",
+ "day": "April 11",
+ "channel": 102,
+ "options": [
+  {
+   "id": "04-11",
+   "title": "Le Grille?!",
+   "quote": "Le Grille? What the hell is that?",
+   "show": "The Simpsons",
+   "where": "Mom and Pop Art (1999)",
+   "why": "First aired April 11, 1999. Homer's barbecue kit became outsider art. Some assembly regretted.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/04-11.webp",
+   "width": 960,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/04-11.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/04-11.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/04-11.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#04-11",
+   "credit": "Frinkiac",
+   "creditUrl": "https://frinkiac.com/caption/S10E19/275025"
+  },
+  {
+   "id": "04-11-2",
+   "title": "Windom Earle Is in the Woods",
+   "quote": "",
+   "show": "Twin Peaks",
+   "where": "S2E19 · Variations and Relations · 1991",
+   "why": "Coop's old partner is out there playing chess with real pieces. Bring a flashlight.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/04-11-2.webp",
+   "width": 1280,
+   "height": 960,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/04-11-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/04-11-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/04-11-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#04-11-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

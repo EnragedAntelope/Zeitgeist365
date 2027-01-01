@@ -1,0 +1,43 @@
+{
+ "date": "11-26",
+ "day": "November 26",
+ "channel": 331,
+ "options": [
+  {
+   "id": "11-26",
+   "title": "Here's Looking at You",
+   "quote": "Here's looking at you, kid.",
+   "show": "Casablanca",
+   "where": "Michael Curtiz (1942)",
+   "why": "Casablanca premiered in New York on November 26, 1942. Nobody in it says \"Play it again, Sam.\"",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/11-26.webp",
+   "width": 986,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/11-26.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/11-26.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/11-26.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#11-26",
+   "credit": "FilmGrab",
+   "creditUrl": "https://film-grab.com/2015/05/29/casablanca/"
+  },
+  {
+   "id": "11-26-2",
+   "title": "Sideshow Bob's Last Gleaming",
+   "quote": "",
+   "show": "The Simpsons",
+   "where": "S7E9 · Sideshow Bob's Last Gleaming · 1995",
+   "why": "Bob steals a nuclear bomb at an air show to make everybody turn off the TV. It expired in 1959.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/11-26-2.webp",
+   "width": 512,
+   "height": 384,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/11-26-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/11-26-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/11-26-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#11-26-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

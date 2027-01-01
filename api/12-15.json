@@ -1,0 +1,43 @@
+{
+ "date": "12-15",
+ "day": "December 15",
+ "channel": 350,
+ "options": [
+  {
+   "id": "12-15",
+   "title": "Cat Herders Day",
+   "quote": "",
+   "show": "The Simpsons",
+   "where": "Eleanor Abernathy, M.D., J.D.",
+   "why": "For everyone whose job feels like herding cats. She has found that throwing them works too.",
+   "kind": "holiday",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/12-15.webp",
+   "width": 960,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/12-15.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/12-15.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/12-15.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#12-15",
+   "credit": "Frinkiac",
+   "creditUrl": "https://frinkiac.com/caption/S09E21/817859"
+  },
+  {
+   "id": "12-15-2",
+   "title": "Balance of Terror",
+   "quote": "You and I are of a kind. In a different reality, I could have called you friend.",
+   "show": "Star Trek",
+   "where": "S1E14 · Balance of Terror · 1966",
+   "why": "First look at the Romulans. They look just like Spock, and the bridge gets awkward.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/12-15-2.webp",
+   "width": 1280,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/12-15-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/12-15-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/12-15-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#12-15-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

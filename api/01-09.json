@@ -1,0 +1,43 @@
+{
+ "date": "01-09",
+ "day": "January 9",
+ "channel": 9,
+ "options": [
+  {
+   "id": "01-09",
+   "title": "Whaled on Jimbo Day",
+   "quote": "January 9th, whaled on Jimbo with this book.",
+   "show": "The Simpsons",
+   "where": "Moms I'd Like to Forget (2011)",
+   "why": "Keep a diary. It's how history remembers who you whaled on.",
+   "kind": "said",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/01-09.webp",
+   "width": 1280,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/01-09.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/01-09.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/01-09.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#01-09",
+   "credit": "Frinkiac",
+   "creditUrl": "https://frinkiac.com/caption/S22E10/441024"
+  },
+  {
+   "id": "01-09-2",
+   "title": "Timmy O'Toole Is Stuck in the Well",
+   "quote": "",
+   "show": "The Simpsons",
+   "where": "S3E13 · Radio Bart · 1992",
+   "why": "Bart drops a radio down a well and Sting drops by to dig him out. Sending our love down the well.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/01-09-2.webp",
+   "width": 446,
+   "height": 335,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/01-09-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/01-09-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/01-09-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#01-09-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

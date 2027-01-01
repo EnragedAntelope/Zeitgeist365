@@ -1,0 +1,25 @@
+{
+ "date": "04-07",
+ "day": "April 7",
+ "channel": 98,
+ "options": [
+  {
+   "id": "04-07",
+   "title": "Hi, Everybody!",
+   "quote": "Hi, everybody!",
+   "show": "The Simpsons",
+   "where": "Dr. Nick Riviera",
+   "why": "It's World Health Day. Hi, Dr. Nick!",
+   "kind": "holiday",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/04-07.webp",
+   "width": 960,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/04-07.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/04-07.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/04-07.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#04-07",
+   "credit": "Frinkiac",
+   "creditUrl": "https://frinkiac.com/caption/S07E07/247706"
+  }
+ ]
+}

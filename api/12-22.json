@@ -1,0 +1,43 @@
+{
+ "date": "12-22",
+ "day": "December 22",
+ "channel": 357,
+ "options": [
+  {
+   "id": "12-22",
+   "title": "Three Simple Rules",
+   "quote": "Never feed him after midnight.",
+   "show": "Gremlins",
+   "where": "Joe Dante (1984)",
+   "why": "Three days to Christmas. If your last-minute gift came from a mysterious little shop, read the instructions.",
+   "kind": "holiday",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/12-22.webp",
+   "width": 1280,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/12-22.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/12-22.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/12-22.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#12-22",
+   "credit": "FilmGrab",
+   "creditUrl": "https://film-grab.com/2020/09/22/gremlins/"
+  },
+  {
+   "id": "12-22-2",
+   "title": "Five Characters in Search of an Exit",
+   "quote": "",
+   "show": "The Twilight Zone",
+   "where": "S3E14 · Five Characters in Search of an Exit · 1961",
+   "why": "A clown, a hobo, a bagpiper, a ballerina and a major wake up in a metal cylinder. If you got a toy-drive box this week, be gentle with it.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/12-22-2.webp",
+   "width": 246,
+   "height": 164,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/12-22-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/12-22-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/12-22-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#12-22-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

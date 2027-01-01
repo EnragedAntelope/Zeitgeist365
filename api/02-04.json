@@ -1,0 +1,43 @@
+{
+ "date": "02-04",
+ "day": "February 4",
+ "channel": 35,
+ "options": [
+  {
+   "id": "02-04",
+   "title": "You've Got Red on You",
+   "quote": "You've got red on you.",
+   "show": "Shaun of the Dead",
+   "where": "Edgar Wright (2004)",
+   "why": "George A. Romero, father of the modern zombie, was born February 4, 1940. Meet at the Winchester.",
+   "kind": "born",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/02-04.webp",
+   "width": 997,
+   "height": 435,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/02-04.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/02-04.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/02-04.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#02-04",
+   "credit": "FilmGrab",
+   "creditUrl": "https://film-grab.com/2010/09/13/shaun-of-the-dead/"
+  },
+  {
+   "id": "02-04-2",
+   "title": "Bigger Brothers Day",
+   "quote": "",
+   "show": "The Simpsons",
+   "where": "S4E14 · Brother from the Same Planet · 1993",
+   "why": "Homer vs. Tom, man to man, over a fire hydrant. It ends with a spine and a hydrant becoming one.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/02-04-2.webp",
+   "width": 960,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/02-04-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/02-04-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/02-04-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#02-04-2",
+   "credit": "Frinkiac",
+   "creditUrl": "https://frinkiac.com/caption/S04E14/1028486"
+  }
+ ]
+}

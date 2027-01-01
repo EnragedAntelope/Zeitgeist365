@@ -1,0 +1,43 @@
+{
+ "date": "12-26",
+ "day": "December 26",
+ "channel": 361,
+ "options": [
+  {
+   "id": "12-26",
+   "title": "Boxing Day",
+   "quote": "",
+   "show": "The Simpsons",
+   "where": "The Homer They Fall (1996)",
+   "why": "Happy Boxing Day. We know it isn't about boxing. Homer doesn't.",
+   "kind": "holiday",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/12-26.webp",
+   "width": 960,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/12-26.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/12-26.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/12-26.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#12-26",
+   "credit": "Frinkiac",
+   "creditUrl": "https://frinkiac.com/caption/S08E03/1162370"
+  },
+  {
+   "id": "12-26-2",
+   "title": "I Married Marge",
+   "quote": "",
+   "show": "The Simpsons",
+   "where": "S3E12 · I Married Marge · 1991",
+   "why": "How Homer got his job, his son and a wedding ring made of onion.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/12-26-2.webp",
+   "width": 510,
+   "height": 376,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/12-26-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/12-26-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/12-26-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#12-26-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

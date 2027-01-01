@@ -1,0 +1,43 @@
+{
+ "date": "09-23",
+ "day": "September 23",
+ "channel": 267,
+ "options": [
+  {
+   "id": "09-23",
+   "title": "But I Don't Want to Be a Pirate!",
+   "quote": "But I don't want to be a pirate!",
+   "show": "Seinfeld",
+   "where": "The Puffy Shirt (1993)",
+   "why": "First aired September 23, 1993. The shirt is now in the Smithsonian.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/09-23.webp",
+   "width": 1280,
+   "height": 853,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/09-23.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/09-23.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/09-23.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#09-23",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  },
+  {
+   "id": "09-23-2",
+   "title": "The Flukeman",
+   "quote": "",
+   "show": "The X-Files",
+   "where": "S2E2 · The Host · 1994",
+   "why": "A human-sized parasite lives in the New Jersey sewers. Mulder thinks this is a punishment assignment. Sleep tight.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/09-23-2.webp",
+   "width": 1280,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/09-23-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/09-23-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/09-23-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#09-23-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "date": "01-05",
+ "day": "January 5",
+ "channel": 5,
+ "options": [
+  {
+   "id": "01-05",
+   "title": "Space Coyote Day",
+   "quote": "",
+   "show": "The Simpsons",
+   "where": "El Viaje Misterioso de Nuestro Jomer (1997)",
+   "why": "Homer ate the Guatemalan insanity peppers on this night in 1997 and met a talking coyote voiced by Johnny Cash.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/01-05.webp",
+   "width": 960,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/01-05.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/01-05.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/01-05.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#01-05",
+   "credit": "Frinkiac",
+   "creditUrl": "https://frinkiac.com/caption/S08E09/772397"
+  },
+  {
+   "id": "01-05-2",
+   "title": "Madam Garsa Will Validate Your Parking",
+   "quote": "",
+   "show": "Star Wars: The Book of Boba Fett",
+   "where": "S1E2 · The Tribes of Tatooine · 2022",
+   "why": "Boba Fett's second chapter opens the doors of the Sanctuary in Mos Espa. Leave your helmet at the door. It will be polished.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/01-05-2.webp",
+   "width": 1280,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/01-05-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/01-05-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/01-05-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#01-05-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

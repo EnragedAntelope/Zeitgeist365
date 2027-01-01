@@ -1,0 +1,43 @@
+{
+ "date": "08-29",
+ "day": "August 29",
+ "channel": 242,
+ "options": [
+  {
+   "id": "08-29",
+   "title": "Judgment Day",
+   "quote": "Three billion human lives ended on August 29th, 1997.",
+   "show": "Terminator 2: Judgment Day",
+   "where": "James Cameron (1991)",
+   "why": "Skynet became self-aware at 2:14 a.m. Eastern. If you're reading this, it worked.",
+   "kind": "canon",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/08-29.webp",
+   "width": 1280,
+   "height": 544,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/08-29.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/08-29.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/08-29.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#08-29",
+   "credit": "FilmGrab",
+   "creditUrl": "https://film-grab.com/2018/04/25/terminator-2-judgement-day/"
+  },
+  {
+   "id": "08-29-2",
+   "title": "Shin Hati Has You in Her Sights",
+   "quote": "",
+   "show": "Star Wars: Ahsoka",
+   "where": "S1E3 · Time to Fly · 2023",
+   "why": "Time to Fly: Sabine trains, Ahsoka sits on a wing in a space suit with two lightsabers, and the purrgil go by like buses.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/08-29-2.webp",
+   "width": 1280,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/08-29-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/08-29-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/08-29-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#08-29-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

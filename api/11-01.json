@@ -1,0 +1,43 @@
+{
+ "date": "11-01",
+ "day": "November 1",
+ "channel": 306,
+ "options": [
+  {
+   "id": "11-01",
+   "title": "Level Five Vegan",
+   "quote": "I'm a level five vegan. I won't eat anything that casts a shadow.",
+   "show": "The Simpsons",
+   "where": "Lisa the Tree Hugger (2000)",
+   "why": "It's World Vegan Day. Pocket-mulch?",
+   "kind": "holiday",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/11-01.webp",
+   "width": 960,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/11-01.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/11-01.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/11-01.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#11-01",
+   "credit": "Frinkiac",
+   "creditUrl": "https://frinkiac.com/caption/S12E04/515473"
+  },
+  {
+   "id": "11-01-2",
+   "title": "My Name Is Talky Tina",
+   "quote": "My name is Talky Tina, and I'm going to kill you.",
+   "show": "The Twilight Zone",
+   "where": "S5E6 · Living Doll · 1963",
+   "why": "Be nice to the doll. Telly Savalas was not nice to the doll.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/11-01-2.webp",
+   "width": 1280,
+   "height": 963,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/11-01-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/11-01-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/11-01-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#11-01-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

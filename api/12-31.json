@@ -1,0 +1,43 @@
+{
+ "date": "12-31",
+ "day": "December 31",
+ "channel": 366,
+ "options": [
+  {
+   "id": "12-31",
+   "title": "December 31, 2999",
+   "quote": "Yup. It's December 31, 2999.",
+   "show": "Futurama",
+   "where": "Space Pilot 3000 (1999)",
+   "why": "Happy New Year! Stay away from the cryogenic tubes. Three... two... one...",
+   "kind": "said",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/12-31.webp",
+   "width": 960,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/12-31.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/12-31.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/12-31.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#12-31",
+   "credit": "Morbotron",
+   "creditUrl": "https://morbotron.com/caption/S01E01/279404"
+  },
+  {
+   "id": "12-31-2",
+   "title": "Zero Friends Again",
+   "quote": "",
+   "show": "Star Wars: Skeleton Crew",
+   "where": "S1E6 · Zero Friends Again · 2024",
+   "why": "Fern and KB aren't talking, and there is a whole planet to cross. Text somebody you haven't talked to this year.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/12-31-2.webp",
+   "width": 1280,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/12-31-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/12-31-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/12-31-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#12-31-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

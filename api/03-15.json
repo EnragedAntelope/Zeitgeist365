@@ -1,0 +1,25 @@
+{
+ "date": "03-15",
+ "day": "March 15",
+ "channel": 75,
+ "options": [
+  {
+   "id": "03-15",
+   "title": "March 15: I Wish I Brought a TV",
+   "quote": "March 15. I wish I brought a TV. Oh, God, how I miss TV.",
+   "show": "The Simpsons",
+   "where": "Marge Gets a Job (1992)",
+   "why": "Beware the Ides of March, mostly because there's nothing on.",
+   "kind": "said",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/03-15.webp",
+   "width": 960,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/03-15.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/03-15.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/03-15.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#03-15",
+   "credit": "Frinkiac",
+   "creditUrl": "https://frinkiac.com/caption/S04E07/263764"
+  }
+ ]
+}

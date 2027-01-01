@@ -1,0 +1,43 @@
+{
+ "date": "02-13",
+ "day": "February 13",
+ "channel": 44,
+ "options": [
+  {
+   "id": "02-13",
+   "title": "Galentine's Day",
+   "quote": "Ladies celebrating ladies.",
+   "show": "Parks and Recreation",
+   "where": "Galentine's Day (2010)",
+   "why": "\"What's Galentine's Day? Oh, it's only the best day of the year.\" Leslie Knope invented it. The rest of us just brunch.",
+   "kind": "holiday",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/02-13.webp",
+   "width": 1280,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/02-13.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/02-13.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/02-13.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#02-13",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  },
+  {
+   "id": "02-13-2",
+   "title": "The Measure of a Man",
+   "quote": "",
+   "show": "Star Trek: The Next Generation",
+   "where": "S2E9 · The Measure of a Man · 1989",
+   "why": "Is Data a person or property? Starfleet puts it to a judge, makes Riker argue the wrong side, and gives us the best courtroom hour in space.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/02-13-2.webp",
+   "width": 1280,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/02-13-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/02-13-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/02-13-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#02-13-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "date": "01-14",
+ "day": "January 14",
+ "channel": 14,
+ "options": [
+  {
+   "id": "01-14",
+   "title": "Monorail Day",
+   "quote": "Monorail! Monorail! Monorail!",
+   "show": "The Simpsons",
+   "where": "Marge vs. the Monorail (1993)",
+   "why": "First aired January 14, 1993. Like a genuine, bona fide, electrified, six-car anniversary.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/01-14.webp",
+   "width": 960,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/01-14.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/01-14.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/01-14.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#01-14",
+   "credit": "Frinkiac",
+   "creditUrl": "https://frinkiac.com/caption/S04E12/517142"
+  },
+  {
+   "id": "01-14-2",
+   "title": "Bart the Green Genius",
+   "quote": "",
+   "show": "The Simpsons",
+   "where": "S1E2 · Bart the Genius · 1990",
+   "why": "Bart swaps test papers with Martin, turns himself green, and learns the episode's real lesson: never do your own chemistry.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/01-14-2.webp",
+   "width": 1280,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/01-14-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/01-14-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/01-14-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#01-14-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

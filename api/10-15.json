@@ -1,0 +1,43 @@
+{
+ "date": "10-15",
+ "day": "October 15",
+ "channel": 289,
+ "options": [
+  {
+   "id": "10-15",
+   "title": "Speed It Up!",
+   "quote": "Speed it up a little!",
+   "show": "I Love Lucy",
+   "where": "CBS (1951-1957)",
+   "why": "I Love Lucy premiered October 15, 1951. Lucille Ball's studio, Desilu, later bankrolled Star Trek, so thank her for Spock.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/10-15.webp",
+   "width": 1280,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/10-15.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/10-15.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/10-15.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#10-15",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  },
+  {
+   "id": "10-15-2",
+   "title": "You Don't Win Friends with Salad",
+   "quote": "You don't win friends with salad!",
+   "show": "The Simpsons",
+   "where": "S7E5 · Lisa the Vegetarian · 1995",
+   "why": "Troy McClure explains the food chain in \"Meat and You: Partners in Freedom.\" Lisa explains it better.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/10-15-2.webp",
+   "width": 510,
+   "height": 384,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/10-15-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/10-15-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/10-15-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#10-15-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

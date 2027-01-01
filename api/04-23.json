@@ -1,0 +1,43 @@
+{
+ "date": "04-23",
+ "day": "April 23",
+ "channel": 114,
+ "options": [
+  {
+   "id": "04-23",
+   "title": "Talk Like Shakespeare Day",
+   "quote": "",
+   "show": "The Simpsons",
+   "where": "Tales from the Public Domain (2002)",
+   "why": "Shakespeare's birthday is traditionally marked on April 23. Here's Bart as the Melancholy Dane.",
+   "kind": "born",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/04-23.webp",
+   "width": 960,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/04-23.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/04-23.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/04-23.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#04-23",
+   "credit": "Frinkiac",
+   "creditUrl": "https://frinkiac.com/caption/S13E14/1081455"
+  },
+  {
+   "id": "04-23-2",
+   "title": "Skinner Takes the Wheel",
+   "quote": "",
+   "show": "The Simpsons",
+   "where": "S3E22 · The Otto Show · 1992",
+   "why": "With Otto off the bus, Principal Skinner drives the kids himself and discovers that nobody in Springfield will let you merge.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/04-23-2.webp",
+   "width": 960,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/04-23-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/04-23-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/04-23-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#04-23-2",
+   "credit": "Frinkiac",
+   "creditUrl": "https://frinkiac.com/caption/S03E22/774274"
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "date": "09-26",
+ "day": "September 26",
+ "channel": 270,
+ "options": [
+  {
+   "id": "09-26",
+   "title": "Sarah Connor Day",
+   "quote": "No fate but what we make.",
+   "show": "Terminator 2: Judgment Day",
+   "where": "James Cameron (1991)",
+   "why": "Linda Hamilton was born September 26, 1956. On this date in 1983, Soviet officer Stanislav Petrov decided a missile alarm was false, and Judgment Day was postponed.",
+   "kind": "born",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/09-26.webp",
+   "width": 1280,
+   "height": 544,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/09-26.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/09-26.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/09-26.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#09-26",
+   "credit": "FilmGrab",
+   "creditUrl": "https://film-grab.com/2018/04/25/terminator-2-judgement-day/"
+  },
+  {
+   "id": "09-26-2",
+   "title": "Mr. Lisa Goes to Washington",
+   "quote": "",
+   "show": "The Simpsons",
+   "where": "S3E2 · Mr. Lisa Goes to Washington · 1991",
+   "why": "Lisa wins a trip to the capital with an essay and finds a congressman taking a bribe next to a national monument.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/09-26-2.webp",
+   "width": 576,
+   "height": 432,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/09-26-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/09-26-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/09-26-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#09-26-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

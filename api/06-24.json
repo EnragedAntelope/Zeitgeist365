@@ -1,0 +1,43 @@
+{
+ "date": "06-24",
+ "day": "June 24",
+ "channel": 176,
+ "options": [
+  {
+   "id": "06-24",
+   "title": "Klaatu Barada Nikto",
+   "quote": "Klaatu barada nikto.",
+   "show": "The Day the Earth Stood Still",
+   "where": "Robert Wise (1951)",
+   "why": "Pilot Kenneth Arnold reported nine fast objects near Mount Rainier on June 24, 1947, and headlines gave us \"flying saucer.\"",
+   "kind": "real",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/06-24.webp",
+   "width": 1280,
+   "height": 960,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/06-24.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/06-24.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/06-24.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#06-24",
+   "credit": "FilmGrab",
+   "creditUrl": "https://film-grab.com/2015/11/04/the-day-the-earth-stood-still/"
+  },
+  {
+   "id": "06-24-2",
+   "title": "Rebirth",
+   "quote": "",
+   "show": "Futurama",
+   "where": "S6E1 · Rebirth · 2010",
+   "why": "Seven years after being cancelled, everybody gets regrown from pink goo. That is also roughly how TV revivals work.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/06-24-2.webp",
+   "width": 1280,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/06-24-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/06-24-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/06-24-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#06-24-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

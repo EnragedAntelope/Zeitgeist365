@@ -1,0 +1,43 @@
+{
+ "date": "12-14",
+ "day": "December 14",
+ "channel": 349,
+ "options": [
+  {
+   "id": "12-14",
+   "title": "Outpost 31",
+   "quote": "Why don't we just wait here for a little while. See what happens.",
+   "show": "The Thing",
+   "where": "John Carpenter (1982)",
+   "why": "Roald Amundsen reached the South Pole on December 14, 1911. MacReady had a worse time down there.",
+   "kind": "real",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/12-14.webp",
+   "width": 768,
+   "height": 335,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/12-14.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/12-14.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/12-14.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#12-14",
+   "credit": "FilmGrab",
+   "creditUrl": "https://film-grab.com/2011/02/26/the-thing/"
+  },
+  {
+   "id": "12-14-2",
+   "title": "Hush",
+   "quote": "",
+   "show": "Buffy the Vampire Slayer",
+   "where": "S4E10 · Hush · 1999",
+   "why": "The Gentlemen float into town and steal everybody's voice. 27 minutes without a spoken word, and an Emmy nomination for the writing.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/12-14-2.webp",
+   "width": 829,
+   "height": 567,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/12-14-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/12-14-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/12-14-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#12-14-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

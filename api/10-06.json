@@ -1,0 +1,61 @@
+{
+ "date": "10-06",
+ "day": "October 6",
+ "channel": 280,
+ "options": [
+  {
+   "id": "10-06",
+   "title": "Mad Hatter Day",
+   "quote": "",
+   "show": "Batman: The Animated Series",
+   "where": "Mad as a Hatter (1992)",
+   "why": "The card in the Hatter's hat reads 10/6. Gotham's Jervis Tetch takes the bit much too far.",
+   "kind": "holiday",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/10-06.webp",
+   "width": 958,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/10-06.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/10-06.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/10-06.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#10-06",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  },
+  {
+   "id": "10-06-2",
+   "title": "Mirror, Mirror",
+   "quote": "",
+   "show": "Star Trek",
+   "where": "S2E4 · Mirror, Mirror · 1967",
+   "why": "How to spot an evil twin: a beard, a dagger, a sash. Star Trek invented the evil goatee today. You're welcome.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/10-06-2.webp",
+   "width": 1280,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/10-06-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/10-06-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/10-06-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#10-06-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  },
+  {
+   "id": "10-06-3",
+   "title": "Breakfast at the Great Northern",
+   "quote": "",
+   "show": "Twin Peaks",
+   "where": "S2E2 · Coma · 1990",
+   "why": "Agent Rosenfield, Agent Cooper, a barbershop quartet and the full Tibetan history of the Dalai Lama before the eggs get cold.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/10-06-3.webp",
+   "width": 1280,
+   "height": 960,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/10-06-3.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/10-06-3.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/10-06-3.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#10-06-3",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

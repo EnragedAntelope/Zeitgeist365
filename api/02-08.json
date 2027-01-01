@@ -1,0 +1,43 @@
+{
+ "date": "02-08",
+ "day": "February 8",
+ "channel": 39,
+ "options": [
+  {
+   "id": "02-08",
+   "title": "Binary Sunset",
+   "quote": "",
+   "show": "Star Wars",
+   "where": "A New Hope (1977)",
+   "why": "John Williams was born February 8, 1932. You're already humming it.",
+   "kind": "born",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/02-08.webp",
+   "width": 1280,
+   "height": 544,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/02-08.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/02-08.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/02-08.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#02-08",
+   "credit": "FilmGrab",
+   "creditUrl": "https://film-grab.com/2014/07/21/star-wars/"
+  },
+  {
+   "id": "02-08-2",
+   "title": "All Hail the Leader",
+   "quote": "",
+   "show": "The Simpsons",
+   "where": "S9E13 · The Joy of Sect · 1998",
+   "why": "The Movementarians promise Blisstonia. Homer resists every brainwashing trick until somebody sings the Batman theme.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/02-08-2.webp",
+   "width": 512,
+   "height": 384,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/02-08-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/02-08-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/02-08-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#02-08-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

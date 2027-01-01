@@ -1,0 +1,43 @@
+{
+ "date": "01-03",
+ "day": "January 3",
+ "channel": 3,
+ "options": [
+  {
+   "id": "01-03",
+   "title": "No Trash Pickup",
+   "quote": "And there's no trash pickup till January 3rd.",
+   "show": "Futurama",
+   "where": "Xmas Story (1999)",
+   "why": "The holidays are officially over. Take out the tree before it takes out you.",
+   "kind": "said",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/01-03.webp",
+   "width": 960,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/01-03.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/01-03.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/01-03.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#01-03",
+   "credit": "Morbotron",
+   "creditUrl": "https://morbotron.com/caption/S02E08/1119618"
+  },
+  {
+   "id": "01-03-2",
+   "title": "The Shire",
+   "quote": "",
+   "show": "The Lord of the Rings",
+   "where": "The Fellowship of the Ring (2001)",
+   "why": "J.R.R. Tolkien was born January 3, 1892. Every year on this day, fans raise a glass at 9 p.m. and say \"The Professor!\"",
+   "kind": "born",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/01-03-2.webp",
+   "width": 1280,
+   "height": 532,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/01-03-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/01-03-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/01-03-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#01-03-2",
+   "credit": "FilmGrab",
+   "creditUrl": "https://film-grab.com/2014/08/25/the-lord-of-the-rings-the-fellowship-of-the-ring/"
+  }
+ ]
+}

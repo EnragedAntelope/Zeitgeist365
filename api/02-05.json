@@ -1,0 +1,43 @@
+{
+ "date": "02-05",
+ "day": "February 5",
+ "channel": 36,
+ "options": [
+  {
+   "id": "02-05",
+   "title": "The Space Jockey",
+   "quote": "In space, no one can hear you scream.",
+   "show": "Alien",
+   "where": "Ridley Scott (1979)",
+   "why": "H.R. Giger, who designed the alien and a lot of people's nightmares, was born February 5, 1940.",
+   "kind": "born",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/02-05.webp",
+   "width": 1024,
+   "height": 437,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/02-05.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/02-05.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/02-05.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#02-05",
+   "credit": "FilmGrab",
+   "creditUrl": "https://film-grab.com/2013/07/24/alien/"
+  },
+  {
+   "id": "02-05-2",
+   "title": "Look Up",
+   "quote": "",
+   "show": "The Simpsons",
+   "where": "S6E14 · Bart's Comet · 1995",
+   "why": "Bart discovers a comet. It is heading for Springfield. The plan is to fire one missile at it and take out the only bridge.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/02-05-2.webp",
+   "width": 517,
+   "height": 402,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/02-05-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/02-05-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/02-05-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#02-05-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

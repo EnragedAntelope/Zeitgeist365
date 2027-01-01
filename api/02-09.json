@@ -1,0 +1,43 @@
+{
+ "date": "02-09",
+ "day": "February 9",
+ "channel": 40,
+ "options": [
+  {
+   "id": "02-09",
+   "title": "Worst. Episode. Ever.",
+   "quote": "Worst. Episode. Ever.",
+   "show": "The Simpsons",
+   "where": "The Itchy & Scratchy & Poochie Show (1997)",
+   "why": "First aired February 9, 1997. Poochie died on the way back to his home planet.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/02-09.webp",
+   "width": 960,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/02-09.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/02-09.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/02-09.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#02-09",
+   "credit": "Frinkiac",
+   "creditUrl": "https://frinkiac.com/caption/S08E14/960710"
+  },
+  {
+   "id": "02-09-2",
+   "title": "Battle for Mos Espa",
+   "quote": "",
+   "show": "Star Wars: The Book of Boba Fett",
+   "where": "S1E7 · In the Name of Honor · 2022",
+   "why": "Rancor against war droid, downtown, at street level. Insurance does not cover this.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/02-09-2.webp",
+   "width": 1280,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/02-09-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/02-09-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/02-09-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#02-09-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

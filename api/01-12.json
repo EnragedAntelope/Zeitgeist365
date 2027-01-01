@@ -1,0 +1,43 @@
+{
+ "date": "01-12",
+ "day": "January 12",
+ "channel": 12,
+ "options": [
+  {
+   "id": "01-12",
+   "title": "HAL 9000's Birthday",
+   "quote": "I'm sorry, Dave. I'm afraid I can't do that.",
+   "show": "2001: A Space Odyssey",
+   "where": "Stanley Kubrick (1968)",
+   "why": "HAL became operational at the H.A.L. plant in Urbana, Illinois on January 12, 1992. (The novel says 1997.) Sing him \"Daisy.\"",
+   "kind": "canon",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/01-12.webp",
+   "width": 1024,
+   "height": 477,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/01-12.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/01-12.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/01-12.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#01-12",
+   "credit": "FilmGrab",
+   "creditUrl": "https://film-grab.com/2010/07/06/2001-a-space-odyssey/"
+  },
+  {
+   "id": "01-12-2",
+   "title": "The Truth Is Not Out There",
+   "quote": "",
+   "show": "The Simpsons",
+   "where": "S8E10 · The Springfield Files · 1997",
+   "why": "Mulder and Scully investigate Homer's glowing alien. \"The Springfield Files\" is a lie, but it is an entertaining lie, and in the end isn't that the real truth?",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/01-12-2.webp",
+   "width": 510,
+   "height": 384,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/01-12-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/01-12-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/01-12-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#01-12-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

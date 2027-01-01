@@ -1,0 +1,25 @@
+{
+ "date": "01-04",
+ "day": "January 4",
+ "channel": 4,
+ "options": [
+  {
+   "id": "01-04",
+   "title": "Laws of Thermodynamics Day",
+   "quote": "In this house, we obey the laws of thermodynamics!",
+   "show": "The Simpsons",
+   "where": "The PTA Disbands (1995)",
+   "why": "Isaac Newton was born January 4, 1643 (Gregorian calendar). Homer has strong feelings about perpetual motion.",
+   "kind": "born",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/01-04.webp",
+   "width": 960,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/01-04.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/01-04.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/01-04.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#01-04",
+   "credit": "Frinkiac",
+   "creditUrl": "https://frinkiac.com/caption/S06E21/803678"
+  }
+ ]
+}

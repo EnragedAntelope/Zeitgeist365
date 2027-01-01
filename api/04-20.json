@@ -1,0 +1,43 @@
+{
+ "date": "04-20",
+ "day": "April 20",
+ "channel": 111,
+ "options": [
+  {
+   "id": "04-20",
+   "title": "Oh Myyy",
+   "quote": "",
+   "show": "Star Trek",
+   "where": "Shore Leave (1966)",
+   "why": "George Takei was born April 20, 1937. Helmsman, swordsman, botanist, and eventually everybody's favorite uncle on the internet.",
+   "kind": "born",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/04-20.webp",
+   "width": 1280,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/04-20.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/04-20.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/04-20.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#04-20",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  },
+  {
+   "id": "04-20-2",
+   "title": "Fear of a Bot Planet",
+   "quote": "",
+   "show": "Futurama",
+   "where": "S1E5 · Fear of a Bot Planet · 1999",
+   "why": "Blernsball season! Like baseball, except they fixed the parts where it's boring, and now nobody understands it.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/04-20-2.webp",
+   "width": 1280,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/04-20-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/04-20-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/04-20-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#04-20-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

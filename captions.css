@@ -1,0 +1,23 @@
+/* Fonts and per-show subtitle styles, shared by the site and the embed widget. */
+@font-face{font-family:"Patrick Hand SC";src:url(fonts/PatrickHandSC.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Archivo Narrow";src:url(fonts/ArchivoNarrow.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:Jost;src:url(fonts/Jost.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:Antonio;src:url(fonts/Antonio.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:Righteous;src:url(fonts/Righteous.woff2) format("woff2");font-display:swap}
+@font-face{font-family:VT323;src:url(fonts/VT323.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Caprasimo;src:url(fonts/Caprasimo.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Figtree;src:url(fonts/Figtree.woff2) format("woff2");font-weight:400 800;font-display:swap}
+
+.sub{position:absolute;left:5%;right:5%;bottom:5%;margin:0;text-align:center;text-wrap:balance;white-space:pre-line;pointer-events:none;
+  font:700 clamp(17px,5.2cqw,40px)/1.12 "Archivo Narrow",Arial,sans-serif;color:#fff27a;--edge:#000;
+  -webkit-text-stroke:.16em var(--edge);paint-order:stroke fill;text-shadow:0 .06em .12em rgba(0,0,0,.6)}
+.sub.long{font-size:clamp(14px,3.9cqw,30px)}
+.sub:empty{display:none}
+[data-theme=simpsons] .sub{font-family:"Patrick Hand SC","Comic Sans MS",cursive;font-weight:700;text-transform:uppercase;color:#fff;letter-spacing:.02em}
+[data-theme=futurama] .sub{font-family:Righteous,sans-serif;font-weight:400;color:#8ff5e0;--edge:#06302f}
+[data-theme=starwars] .sub{color:#ffe81f}
+[data-theme=twinpeaks] .sub{font-family:Jost,Futura,sans-serif;font-weight:600;color:#6cf07c;--edge:#4a1509}
+[data-theme=trek] .sub{font-family:Antonio,Impact,sans-serif;color:#ffb13d;letter-spacing:.02em}
+[data-theme=zone] .sub{font-family:Jost,Futura,sans-serif;font-weight:600;color:#fff}
+/* Pictures that already contain writing: the caption goes under the picture */
+.clear img{height:81%}.clear .sub{top:81%;bottom:0;left:3%;right:3%;display:grid;place-content:center;font-size:clamp(14px,3.9cqw,30px)}.clear .sub:empty{display:none}

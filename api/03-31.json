@@ -1,0 +1,61 @@
+{
+ "date": "03-31",
+ "day": "March 31",
+ "channel": 91,
+ "options": [
+  {
+   "id": "03-31",
+   "title": "Hello There",
+   "quote": "Hello there.",
+   "show": "Star Wars",
+   "where": "Revenge of the Sith (2005)",
+   "why": "Ewan McGregor was born March 31, 1971. General Kenobi! (You are a bold one.)",
+   "kind": "born",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/03-31.webp",
+   "width": 1280,
+   "height": 544,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/03-31.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/03-31.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/03-31.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#03-31",
+   "credit": "FilmGrab",
+   "creditUrl": "https://film-grab.com/2020/07/13/star-wars-episode-iii-revenge-of-the-sith/"
+  },
+  {
+   "id": "03-31-2",
+   "title": "Bart on the Road",
+   "quote": "",
+   "show": "The Simpsons",
+   "where": "S7E20 · Bart on the Road · 1996",
+   "why": "Spring break: a fake ID, a rented car and a trip to the World's Fair in Knoxville. The Sunsphere is now a wig shop.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/03-31-2.webp",
+   "width": 960,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/03-31-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/03-31-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/03-31-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#03-31-2",
+   "credit": "Frinkiac",
+   "creditUrl": "https://frinkiac.com/caption/S07E20/592425"
+  },
+  {
+   "id": "03-31-3",
+   "title": "The Desert of the Real",
+   "quote": "Welcome to the desert of the real.",
+   "show": "The Matrix",
+   "where": "The Wachowskis (1999)",
+   "why": "The Matrix opened March 31, 1999, and every black coat on Earth sold out.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/03-31-3.webp",
+   "width": 1280,
+   "height": 551,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/03-31-3.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/03-31-3.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/03-31-3.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#03-31-3",
+   "credit": "FilmGrab",
+   "creditUrl": "https://film-grab.com/2017/02/13/the-matrix/"
+  }
+ ]
+}

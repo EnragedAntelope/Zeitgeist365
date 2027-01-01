@@ -1,0 +1,25 @@
+{
+ "date": "09-18",
+ "day": "September 18",
+ "channel": 262,
+ "options": [
+  {
+   "id": "09-18",
+   "title": "Burger of the Day",
+   "quote": "",
+   "show": "Bob's Burgers",
+   "where": "Fox (2011-)",
+   "why": "It's National Cheeseburger Day. Today's special is the \"One Fish, Two Fish, Red Fish, Hamburger.\"",
+   "kind": "holiday",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/09-18.webp",
+   "width": 653,
+   "height": 367,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/09-18.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/09-18.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/09-18.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#09-18",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

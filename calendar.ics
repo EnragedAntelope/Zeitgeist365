@@ -1,0 +1,5167 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Zeitgeist365//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Zeitgeist365
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VEVENT
+UID:01-01@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240101
+DTEND;VALUE=DATE:20240102
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Simpsons: Tax Season Opens
+DESCRIPTION:“Ooh\, January 1. Better get going on those taxes\, Neddy!
+ ”\nThe Simpsons\, The Trouble with Trillions (1998)\nNed Flanders file
+ s before the fireworks are over. You have until April. Ned has until bre
+ akfast.\n\nPicture: https://enragedantelope.github.io/Zeitgeist365/cards
+ /01-01.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#01-01
+END:VEVENT
+BEGIN:VEVENT
+UID:01-02@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240102
+DTEND;VALUE=DATE:20240103
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Star Trek: The Next Generation: Positronic Brain Day
+DESCRIPTION:Star Trek: The Next Generation\, Data's Day (1991)\nIsaac Asi
+ mov\, whose positronic robots Data was built to honor\, celebrated his b
+ irthday on January 2. Here the finest positronic brain in Starfleet lear
+ ns to tap dance.\n\nPicture: https://enragedantelope.github.io/Zeitgeist
+ 365/cards/01-02.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#01-02
+END:VEVENT
+BEGIN:VEVENT
+UID:01-03@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240103
+DTEND;VALUE=DATE:20240104
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Futurama: No Trash Pickup
+DESCRIPTION:“And there's no trash pickup till January 3rd.”\nFuturama
+ \, Xmas Story (1999)\nThe holidays are officially over. Take out the tre
+ e before it takes out you.\n\nPicture: https://enragedantelope.github.io
+ /Zeitgeist365/cards/01-03.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#01-03
+END:VEVENT
+BEGIN:VEVENT
+UID:01-04@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240104
+DTEND;VALUE=DATE:20240105
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Simpsons: Laws of Thermodynamics Day
+DESCRIPTION:“In this house\, we obey the laws of thermodynamics!”\nTh
+ e Simpsons\, The PTA Disbands (1995)\nIsaac Newton was born January 4\, 
+ 1643 (Gregorian calendar). Homer has strong feelings about perpetual mot
+ ion.\n\nPicture: https://enragedantelope.github.io/Zeitgeist365/cards/01
+ -04.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#01-04
+END:VEVENT
+BEGIN:VEVENT
+UID:01-05@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240105
+DTEND;VALUE=DATE:20240106
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Simpsons: Space Coyote Day
+DESCRIPTION:The Simpsons\, El Viaje Misterioso de Nuestro Jomer (1997)\nH
+ omer ate the Guatemalan insanity peppers on this night in 1997 and met a
+  talking coyote voiced by Johnny Cash.\n\nPicture: https://enragedantelo
+ pe.github.io/Zeitgeist365/cards/01-05.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#01-05
+END:VEVENT
+BEGIN:VEVENT
+UID:01-06@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240106
+DTEND;VALUE=DATE:20240107
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Star Trek: The Next Generation: Happy Birthday\, Sherlock
+DESCRIPTION:“Elementary\, my dear Data.”\nStar Trek: The Next Generat
+ ion\, Elementary\, Dear Data (1988)\nBy long-standing fan consensus\, Sh
+ erlock Holmes was born January 6\, 1854. Data brought the pipe.\n\nPictu
+ re: https://enragedantelope.github.io/Zeitgeist365/cards/01-06.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#01-06
+END:VEVENT
+BEGIN:VEVENT
+UID:01-07@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240107
+DTEND;VALUE=DATE:20240108
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Wild at Heart: Snakeskin Jacket Day
+DESCRIPTION:“This is a snakeskin jacket! And for me it's a symbol of my
+  individuality\, and my belief in personal freedom.”\nWild at Heart\, 
+ David Lynch (1990)\nNicolas Cage was born January 7\, 1964. Wear the jac
+ ket.\n\nPicture: https://enragedantelope.github.io/Zeitgeist365/cards/01
+ -07.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#01-07
+END:VEVENT
+BEGIN:VEVENT
+UID:01-08@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240108
+DTEND;VALUE=DATE:20240109
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Blade Runner: Roy Batty's Incept Date
+DESCRIPTION:“I've seen things you people wouldn't believe.”\nBlade Ru
+ nner\, Ridley Scott (1982)\nReplicant N6MAA10816\, a.k.a. Roy Batty\, wa
+ s activated January 8\, 2016. Four-year lifespan\, one perfect monologue
+ .\n\nPicture: https://enragedantelope.github.io/Zeitgeist365/cards/01-08
+ .jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#01-08
+END:VEVENT
+BEGIN:VEVENT
+UID:01-09@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240109
+DTEND;VALUE=DATE:20240110
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Simpsons: Whaled on Jimbo Day
+DESCRIPTION:“January 9th\, whaled on Jimbo with this book.”\nThe Simp
+ sons\, Moms I'd Like to Forget (2011)\nKeep a diary. It's how history re
+ members who you whaled on.\n\nPicture: https://enragedantelope.github.io
+ /Zeitgeist365/cards/01-09.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#01-09
+END:VEVENT
+BEGIN:VEVENT
+UID:01-10@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240110
+DTEND;VALUE=DATE:20240111
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Metropolis: Robot Maria Day
+DESCRIPTION:Metropolis\, Fritz Lang (1927)\nMetropolis premiered in Berli
+ n on January 10\, 1927. Her descendants include C-3PO\, so show some res
+ pect.\n\nPicture: https://enragedantelope.github.io/Zeitgeist365/cards/0
+ 1-10.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#01-10
+END:VEVENT
+BEGIN:VEVENT
+UID:01-11@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240111
+DTEND;VALUE=DATE:20240112
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Star Trek: The Next Generation: Dixon Hill Day
+DESCRIPTION:Star Trek: The Next Generation\, The Big Goodbye (1988)\nPica
+ rd put on the fedora for the first time on January 11\, 1988\, proving t
+ he holodeck is a deathtrap with great costumes.\n\nPicture: https://enra
+ gedantelope.github.io/Zeitgeist365/cards/01-11.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#01-11
+END:VEVENT
+BEGIN:VEVENT
+UID:01-12@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240112
+DTEND;VALUE=DATE:20240113
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:2001: A Space Odyssey: HAL 9000's Birthday
+DESCRIPTION:“I'm sorry\, Dave. I'm afraid I can't do that.”\n2001: A 
+ Space Odyssey\, Stanley Kubrick (1968)\nHAL became operational at the H.
+ A.L. plant in Urbana\, Illinois on January 12\, 1992. (The novel says 19
+ 97.) Sing him "Daisy."\n\nPicture: https://enragedantelope.github.io/Zei
+ tgeist365/cards/01-12.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#01-12
+END:VEVENT
+BEGIN:VEVENT
+UID:01-13@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240113
+DTEND;VALUE=DATE:20240114
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Seinfeld: Little Kicks Day
+DESCRIPTION:“Sweet fancy Moses!”\nSeinfeld\, The Little Kicks (1996)\
+ nJulia Louis-Dreyfus was born January 13\, 1961. Celebrate with a full-b
+ ody dry heave set to music.\n\nPicture: https://enragedantelope.github.i
+ o/Zeitgeist365/cards/01-13.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#01-13
+END:VEVENT
+BEGIN:VEVENT
+UID:01-14@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240114
+DTEND;VALUE=DATE:20240115
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Simpsons: Monorail Day
+DESCRIPTION:“Monorail! Monorail! Monorail!”\nThe Simpsons\, Marge vs.
+  the Monorail (1993)\nFirst aired January 14\, 1993. Like a genuine\, bo
+ na fide\, electrified\, six-car anniversary.\n\nPicture: https://enraged
+ antelope.github.io/Zeitgeist365/cards/01-14.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#01-14
+END:VEVENT
+BEGIN:VEVENT
+UID:01-15@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240115
+DTEND;VALUE=DATE:20240116
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Office: Best Possible Information Day
+DESCRIPTION:“Wikipedia is the best thing ever. Anyone in the world can 
+ write anything they want about any subject\, so you know you are getting
+  the best possible information.”\nThe Office\, The Negotiation (2007)\
+ nWikipedia launched January 15\, 2001. Michael Scott remains its greates
+ t advocate.\n\nPicture: https://enragedantelope.github.io/Zeitgeist365/c
+ ards/01-15.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#01-15
+END:VEVENT
+BEGIN:VEVENT
+UID:01-16@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240116
+DTEND;VALUE=DATE:20240117
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Twin Peaks: See You in the Trees
+DESCRIPTION:“Fix your hearts or die.”\nTwin Peaks\, The Return\, Part
+  4 (2017)\nDavid Lynch died on this day in 2025. Keep your eye on the do
+ nut\, not on the hole.\n\nPicture: https://enragedantelope.github.io/Zei
+ tgeist365/cards/01-16.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#01-16
+END:VEVENT
+BEGIN:VEVENT
+UID:01-17@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240117
+DTEND;VALUE=DATE:20240118
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Star Wars: Lack of Faith Day
+DESCRIPTION:“I find your lack of faith disturbing.”\nStar Wars\, A Ne
+ w Hope (1977)\nJames Earl Jones\, the voice of Darth Vader\, was born Ja
+ nuary 17\, 1931.\n\nPicture: https://enragedantelope.github.io/Zeitgeist
+ 365/cards/01-17.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#01-17
+END:VEVENT
+BEGIN:VEVENT
+UID:01-18@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240118
+DTEND;VALUE=DATE:20240119
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Guardians of the Galaxy: Nothing Goes Over My Head
+DESCRIPTION:“Nothing goes over my head! My reflexes are too fast. I wou
+ ld catch it.”\nGuardians of the Galaxy\, James Gunn (2014)\nDave Bauti
+ sta was born January 18\, 1969. He is standing so incredibly still that 
+ you can't see him.\n\nPicture: https://enragedantelope.github.io/Zeitgei
+ st365/cards/01-18.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#01-18
+END:VEVENT
+BEGIN:VEVENT
+UID:01-19@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240119
+DTEND;VALUE=DATE:20240120
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Simpsons: Nevermore Day
+DESCRIPTION:“Quoth the raven\, "Eat my shorts!"”\nThe Simpsons\, Tree
+ house of Horror (1990)\nEdgar Allan Poe was born January 19\, 1809. He d
+ id not write that line\, but he'd have wanted to.\n\nPicture: https://en
+ ragedantelope.github.io/Zeitgeist365/cards/01-19.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#01-19
+END:VEVENT
+BEGIN:VEVENT
+UID:01-20@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240120
+DTEND;VALUE=DATE:20240121
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Twin Peaks: Gordon Cole's Birthday (LOUD)
+DESCRIPTION:“THIS\, I CAN HEAR!”\nTwin Peaks\, David Lynch as FBI chi
+ ef Gordon Cole\nDavid Lynch was born January 20\, 1946\, in Missoula\, M
+ ontana. Eagle Scout. SPEAK UP.\n\nPicture: https://enragedantelope.githu
+ b.io/Zeitgeist365/cards/01-20.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#01-20
+END:VEVENT
+BEGIN:VEVENT
+UID:01-21@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240121
+DTEND;VALUE=DATE:20240122
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Simpsons: Lizard Queen Day
+DESCRIPTION:“I am the Lizard Queen!”\nThe Simpsons\, Selma's Choice (
+ 1993)\nFirst aired January 21\, 1993. Do not drink the water at Duff Gar
+ dens.\n\nPicture: https://enragedantelope.github.io/Zeitgeist365/cards/0
+ 1-21.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#01-21
+END:VEVENT
+BEGIN:VEVENT
+UID:01-22@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240122
+DTEND;VALUE=DATE:20240123
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Simpsons: Do It For Her
+DESCRIPTION:“There are pictures. I keep them where I need the most chee
+ ring up.”\nThe Simpsons\, And Maggie Makes Three (1995)\nFirst aired J
+ anuary 22\, 1995. If you aren't crying\, check that you're a replicant.\
+ n\nPicture: https://enragedantelope.github.io/Zeitgeist365/cards/01-22.j
+ pg
+URL:https://enragedantelope.github.io/Zeitgeist365/#01-22
+END:VEVENT
+BEGIN:VEVENT
+UID:01-23@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240123
+DTEND;VALUE=DATE:20240124
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Twin Peaks: National Pie Day
+DESCRIPTION:“This must be where pies go when they die.”\nTwin Peaks\,
+  The Double R Diner\nIt's National Pie Day. The Double R's cherry pie is
+  not optional.\n\nPicture: https://enragedantelope.github.io/Zeitgeist36
+ 5/cards/01-23.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#01-23
+END:VEVENT
+BEGIN:VEVENT
+UID:01-24@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240124
+DTEND;VALUE=DATE:20240125
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Simpsons: Mapple Day
+DESCRIPTION:The Simpsons\, Mypods and Boomsticks (2008)\nApple introduced
+  the Macintosh on January 24\, 1984. Springfield's version has more P's 
+ and the same prices.\n\nPicture: https://enragedantelope.github.io/Zeitg
+ eist365/cards/01-24.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#01-24
+END:VEVENT
+BEGIN:VEVENT
+UID:01-25@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240125
+DTEND;VALUE=DATE:20240126
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Simpsons: Burns Night
+DESCRIPTION:“Well\, I say cheating is the gift man gives himself.”\nT
+ he Simpsons\, C. Montgomery Burns\nScotland is toasting Robert Burns ton
+ ight. Springfield has its own Burns\, and he'd rather you got back to wo
+ rk.\n\nPicture: https://enragedantelope.github.io/Zeitgeist365/cards/01-
+ 25.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#01-25
+END:VEVENT
+BEGIN:VEVENT
+UID:01-26@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240126
+DTEND;VALUE=DATE:20240127
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Simpsons: Knifey-Spoony Day
+DESCRIPTION:“I see you've played knifey-spoony before.”\nThe Simpsons
+ \, Bart vs. Australia (1995)\nIt's Australia Day. That's not a knife. Th
+ at's a spoon.\n\nPicture: https://enragedantelope.github.io/Zeitgeist365
+ /cards/01-26.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#01-26
+END:VEVENT
+BEGIN:VEVENT
+UID:01-27@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240127
+DTEND;VALUE=DATE:20240128
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Matrix: Down the Rabbit Hole
+DESCRIPTION:“You take the red pill\, you stay in Wonderland\, and I sho
+ w you how deep the rabbit hole goes.”\nThe Matrix\, The Wachowskis (19
+ 99)\nLewis Carroll was born January 27\, 1832. Follow the white rabbit.\
+ n\nPicture: https://enragedantelope.github.io/Zeitgeist365/cards/01-27.j
+ pg
+URL:https://enragedantelope.github.io/Zeitgeist365/#01-27
+END:VEVENT
+BEGIN:VEVENT
+UID:01-28@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240128
+DTEND;VALUE=DATE:20240129
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Simpsons: International LEGO Day
+DESCRIPTION:The Simpsons\, Brick Like Me (2014)\nThe LEGO brick was paten
+ ted at 1:58 p.m. on January 28\, 1958. Springfield has never been so eas
+ y to step on.\n\nPicture: https://enragedantelope.github.io/Zeitgeist365
+ /cards/01-28.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#01-28
+END:VEVENT
+BEGIN:VEVENT
+UID:01-29@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240129
+DTEND;VALUE=DATE:20240130
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Dr. Strangelove: No Fighting in the War Room
+DESCRIPTION:“Gentlemen\, you can't fight in here! This is the War Room!
+ ”\nDr. Strangelove\, Stanley Kubrick (1964)\nOpened January 29\, 1964.
+  Mein Führer\, I can walk!\n\nPicture: https://enragedantelope.github.i
+ o/Zeitgeist365/cards/01-29.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#01-29
+END:VEVENT
+BEGIN:VEVENT
+UID:01-30@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240130
+DTEND;VALUE=DATE:20240131
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Simpsons: Rooftop Concert Day
+DESCRIPTION:The Simpsons\, Homer's Barbershop Quartet (1993)\nThe Beatles
+  played their last public gig on a London roof on January 30\, 1969. The
+  Be Sharps did it later\, and George Harrison noticed.\n\nPicture: https
+ ://enragedantelope.github.io/Zeitgeist365/cards/01-30.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#01-30
+END:VEVENT
+BEGIN:VEVENT
+UID:01-31@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240131
+DTEND;VALUE=DATE:20240201
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Twin Peaks: !yaD drawkcaB lanoitaN
+DESCRIPTION:“With this ring\, I thee wed.”\nTwin Peaks\, Fire Walk wi
+ th Me (1992)\nIt's National Backward Day. Michael J. Anderson learned hi
+ s lines phonetically in reverse\, so you can at least put your shirt on 
+ wrong.\n\nPicture: https://enragedantelope.github.io/Zeitgeist365/cards/
+ 01-31.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#01-31
+END:VEVENT
+BEGIN:VEVENT
+UID:02-01@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240201
+DTEND;VALUE=DATE:20240202
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Twin Peaks: Cherry Stem Day
+DESCRIPTION:Twin Peaks\, Audrey Horne\nSherilyn Fenn was born February 1\
+ , 1965. Tie a knot in it.\n\nPicture: https://enragedantelope.github.io/
+ Zeitgeist365/cards/02-01.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#02-01
+END:VEVENT
+BEGIN:VEVENT
+UID:02-02@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240202
+DTEND;VALUE=DATE:20240203
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Groundhog Day: Groundhog Day
+DESCRIPTION:“Well\, it's Groundhog Day... again.”\nGroundhog Day\, Ha
+ rold Ramis (1993)\nOkay\, campers\, rise and shine! This is the same car
+ d you'll see tomorrow. Probably.\n\nPicture: https://enragedantelope.git
+ hub.io/Zeitgeist365/cards/02-02.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#02-02
+END:VEVENT
+BEGIN:VEVENT
+UID:02-03@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240203
+DTEND;VALUE=DATE:20240204
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The IT Crowd: I'll Just Put This Over Here
+DESCRIPTION:“I'll just put this over here with the rest of the fire.”
+ \nThe IT Crowd\, Calamity Jen (2006)\nThe IT Crowd opened with a double 
+ bill on February 3\, 2006. Have you tried turning it off and on again?\n
+ \nPicture: https://enragedantelope.github.io/Zeitgeist365/cards/02-03.jp
+ g
+URL:https://enragedantelope.github.io/Zeitgeist365/#02-03
+END:VEVENT
+BEGIN:VEVENT
+UID:02-04@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240204
+DTEND;VALUE=DATE:20240205
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Shaun of the Dead: You've Got Red on You
+DESCRIPTION:“You've got red on you.”\nShaun of the Dead\, Edgar Wrigh
+ t (2004)\nGeorge A. Romero\, father of the modern zombie\, was born Febr
+ uary 4\, 1940. Meet at the Winchester.\n\nPicture: https://enragedantelo
+ pe.github.io/Zeitgeist365/cards/02-04.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#02-04
+END:VEVENT
+BEGIN:VEVENT
+UID:02-05@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240205
+DTEND;VALUE=DATE:20240206
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Alien: The Space Jockey
+DESCRIPTION:“In space\, no one can hear you scream.”\nAlien\, Ridley 
+ Scott (1979)\nH.R. Giger\, who designed the alien and a lot of people's 
+ nightmares\, was born February 5\, 1940.\n\nPicture: https://enragedante
+ lope.github.io/Zeitgeist365/cards/02-05.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#02-05
+END:VEVENT
+BEGIN:VEVENT
+UID:02-06@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240206
+DTEND;VALUE=DATE:20240207
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Futurama: Whalers on the Moon
+DESCRIPTION:“We're whalers on the moon\, we carry a harpoon!”\nFutura
+ ma\, The Series Has Landed (1999)\nAlan Shepard played golf on the Moon 
+ on February 6\, 1971. The whaling came later.\n\nPicture: https://enrage
+ dantelope.github.io/Zeitgeist365/cards/02-06.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#02-06
+END:VEVENT
+BEGIN:VEVENT
+UID:02-07@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240207
+DTEND;VALUE=DATE:20240208
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Twin Peaks: Albert Rosenfield Day
+DESCRIPTION:Twin Peaks\, Miguel Ferrer as Albert\nMiguel Ferrer was born 
+ February 7\, 1955. His path is a strange and difficult one\, and it is p
+ aved with insults.\n\nPicture: https://enragedantelope.github.io/Zeitgei
+ st365/cards/02-07.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#02-07
+END:VEVENT
+BEGIN:VEVENT
+UID:02-08@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240208
+DTEND;VALUE=DATE:20240209
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Star Wars: Binary Sunset
+DESCRIPTION:Star Wars\, A New Hope (1977)\nJohn Williams was born Februar
+ y 8\, 1932. You're already humming it.\n\nPicture: https://enragedantelo
+ pe.github.io/Zeitgeist365/cards/02-08.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#02-08
+END:VEVENT
+BEGIN:VEVENT
+UID:02-09@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240209
+DTEND;VALUE=DATE:20240210
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Simpsons: Worst. Episode. Ever.
+DESCRIPTION:“Worst. Episode. Ever.”\nThe Simpsons\, The Itchy & Scrat
+ chy & Poochie Show (1997)\nFirst aired February 9\, 1997. Poochie died o
+ n the way back to his home planet.\n\nPicture: https://enragedantelope.g
+ ithub.io/Zeitgeist365/cards/02-09.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#02-09
+END:VEVENT
+BEGIN:VEVENT
+UID:02-10@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240210
+DTEND;VALUE=DATE:20240211
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Twin Peaks: Diane Day
+DESCRIPTION:Twin Peaks\, The Return (2017)\nLaura Dern was born February 
+ 10\, 1967. After 27 years of one-way tapes\, we finally met Diane.\n\nPi
+ cture: https://enragedantelope.github.io/Zeitgeist365/cards/02-10.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#02-10
+END:VEVENT
+BEGIN:VEVENT
+UID:02-11@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240211
+DTEND;VALUE=DATE:20240212
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Police Squad!: Don't Call Me Shirley
+DESCRIPTION:“Cigarette? / Yes\, I know.”\nPolice Squad!\, ABC (1982)\
+ nLeslie Nielsen was born February 11\, 1926. Six episodes\, then cancell
+ ed. Lt. Frank Drebin took the act to the movies.\n\nPicture: https://enr
+ agedantelope.github.io/Zeitgeist365/cards/02-11.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#02-11
+END:VEVENT
+BEGIN:VEVENT
+UID:02-12@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240212
+DTEND;VALUE=DATE:20240213
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Futurama: Darwin Day
+DESCRIPTION:Futurama\, A Clockwork Origin (2010)\nCharles Darwin was born
+  February 12\, 1809. Professor Farnsworth is still looking for that miss
+ ing link.\n\nPicture: https://enragedantelope.github.io/Zeitgeist365/car
+ ds/02-12.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#02-12
+END:VEVENT
+BEGIN:VEVENT
+UID:02-13@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240213
+DTEND;VALUE=DATE:20240214
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Parks and Recreation: Galentine's Day
+DESCRIPTION:“Ladies celebrating ladies.”\nParks and Recreation\, Gale
+ ntine's Day (2010)\n"What's Galentine's Day? Oh\, it's only the best day
+  of the year." Leslie Knope invented it. The rest of us just brunch.\n\n
+ Picture: https://enragedantelope.github.io/Zeitgeist365/cards/02-13.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#02-13
+END:VEVENT
+BEGIN:VEVENT
+UID:02-14@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240214
+DTEND;VALUE=DATE:20240215
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Simpsons: I Choo-Choo-Choose You
+DESCRIPTION:“You choo-choo-choose me?”\nThe Simpsons\, I Love Lisa (1
+ 993)\nAnd there's a picture of a train on it. Happy Valentine's Day.\n\n
+ Picture: https://enragedantelope.github.io/Zeitgeist365/cards/02-14.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#02-14
+END:VEVENT
+BEGIN:VEVENT
+UID:02-15@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240215
+DTEND;VALUE=DATE:20240216
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Simpsons: Matt Groening Day
+DESCRIPTION:The Simpsons\, The Simpsons 138th Episode Spectacular (1995)\
+ nMatt Groening was born February 15\, 1954. This is how the show chose t
+ o portray him.\n\nPicture: https://enragedantelope.github.io/Zeitgeist36
+ 5/cards/02-15.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#02-15
+END:VEVENT
+BEGIN:VEVENT
+UID:02-16@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240216
+DTEND;VALUE=DATE:20240217
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Star Trek: Bones vs. Khan
+DESCRIPTION:“Well\, either choke me or cut my throat. Make up your mind
+ .”\nStar Trek\, Space Seed (1967)\nKhan Noonien Singh first thawed out
+  on February 16\, 1967. He woke up in sickbay with a knife\, and Dr. McC
+ oy was not impressed.\n\nPicture: https://enragedantelope.github.io/Zeit
+ geist365/cards/02-16.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#02-16
+END:VEVENT
+BEGIN:VEVENT
+UID:02-17@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240217
+DTEND;VALUE=DATE:20240218
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Simpsons: She's Got a New Hat!
+DESCRIPTION:“But she's got a new hat!”\nThe Simpsons\, Lisa vs. Malib
+ u Stacy (1994)\nFirst aired February 17\, 1994. Also Smithers's desktop 
+ wallpaper.\n\nPicture: https://enragedantelope.github.io/Zeitgeist365/ca
+ rds/02-17.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#02-17
+END:VEVENT
+BEGIN:VEVENT
+UID:02-18@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240218
+DTEND;VALUE=DATE:20240219
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Rick and Morty: Justice for Pluto
+DESCRIPTION:“Pluto's a planet.”\nRick and Morty\, Something Ricked Th
+ is Way Comes (2014)\nClyde Tombaugh discovered Pluto on February 18\, 19
+ 30. Jerry Smith will die on this hill.\n\nPicture: https://enragedantelo
+ pe.github.io/Zeitgeist365/cards/02-18.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#02-18
+END:VEVENT
+BEGIN:VEVENT
+UID:02-19@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240219
+DTEND;VALUE=DATE:20240220
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Star Trek: The Next Generation: Yesterday's Enterprise
+DESCRIPTION:“Let's make sure history never forgets the name... Enterpri
+ se.”\nStar Trek: The Next Generation\, Yesterday's Enterprise (1990)\n
+ First aired February 19\, 1990. Tasha Yar finally got the send-off she d
+ eserved.\n\nPicture: https://enragedantelope.github.io/Zeitgeist365/card
+ s/02-19.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#02-19
+END:VEVENT
+BEGIN:VEVENT
+UID:02-20@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240220
+DTEND;VALUE=DATE:20240221
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Simpsons: Shave Those Sideburns!
+DESCRIPTION:“Mattingly! I thought I told you to trim those sideburns! G
+ o home! You're off the team! For good!”\nThe Simpsons\, Homer at the B
+ at (1992)\nFirst aired February 20\, 1992. Nine pros\, one tragic illnes
+ s\, and Darryl Strawberry.\n\nPicture: https://enragedantelope.github.io
+ /Zeitgeist365/cards/02-20.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#02-20
+END:VEVENT
+BEGIN:VEVENT
+UID:02-21@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240221
+DTEND;VALUE=DATE:20240222
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Harry Potter: Professor Snape Will See You Now
+DESCRIPTION:“I can teach you how to bottle fame\, brew glory\, and even
+  put a stopper in death.”\nHarry Potter\, and the Philosopher's Stone 
+ (2001)\nAlan Rickman was born February 21\, 1946. Put the phone away. Tu
+ rn to page 394. Always.\n\nPicture: https://enragedantelope.github.io/Ze
+ itgeist365/cards/02-21.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#02-21
+END:VEVENT
+BEGIN:VEVENT
+UID:02-22@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240222
+DTEND;VALUE=DATE:20240223
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Twin Peaks: Special Agent Dale Cooper Day
+DESCRIPTION:“Every day\, once a day\, give yourself a present.”\nTwin
+  Peaks\, Kyle MacLachlan as Agent Cooper\nKyle MacLachlan was born Febru
+ ary 22\, 1959. Don't plan it\, don't wait for it\, just let it happen.\n
+ \nPicture: https://enragedantelope.github.io/Zeitgeist365/cards/02-22.jp
+ g
+URL:https://enragedantelope.github.io/Zeitgeist365/#02-22
+END:VEVENT
+BEGIN:VEVENT
+UID:02-23@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240223
+DTEND;VALUE=DATE:20240224
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Simpsons: February 23rd
+DESCRIPTION:“When's your birthday? / February 23rd. / Ha! February has 
+ no 23rd.”\nThe Simpsons\, Simpsorama (2014)\nSpringfield and New New Y
+ ork share a calendar\, a creator\, and one very radioactive sandwich.\n\
+ nPicture: https://enragedantelope.github.io/Zeitgeist365/cards/02-23.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#02-23
+END:VEVENT
+BEGIN:VEVENT
+UID:02-24@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240224
+DTEND;VALUE=DATE:20240225
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Twin Peaks: Diane\, 11:30 a.m.\, February Twenty-Fourth
+DESCRIPTION:“Diane\, 11:30 a.m.\, February twenty-fourth. Entering the 
+ town of Twin Peaks.”\nTwin Peaks\, Pilot (1990)\nThe most important da
+ te on this whole calendar. Laura Palmer was found this morning in 1989. 
+ She's dead... wrapped in plastic.\n\nPicture: https://enragedantelope.gi
+ thub.io/Zeitgeist365/cards/02-24.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#02-24
+END:VEVENT
+BEGIN:VEVENT
+UID:02-25@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240225
+DTEND;VALUE=DATE:20240226
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Lord of the Rings: Po-Tay-Toes
+DESCRIPTION:“Po-tay-toes! Boil 'em\, mash 'em\, stick 'em in a stew.”
+ \nThe Lord of the Rings\, The Two Towers (2002)\nSean Astin was born Feb
+ ruary 25\, 1971. Share the load.\n\nPicture: https://enragedantelope.git
+ hub.io/Zeitgeist365/cards/02-25.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#02-25
+END:VEVENT
+BEGIN:VEVENT
+UID:02-26@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240226
+DTEND;VALUE=DATE:20240227
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Twin Peaks: The Dream
+DESCRIPTION:“That gum you like is going to come back in style.”\nTwin
+  Peaks\, The Red Room\nTwo nights after arriving\, Cooper dreamed of a r
+ oom with red curtains. Break the code\, solve the crime.\n\nPicture: htt
+ ps://enragedantelope.github.io/Zeitgeist365/cards/02-26.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#02-26
+END:VEVENT
+BEGIN:VEVENT
+UID:02-27@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240227
+DTEND;VALUE=DATE:20240228
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Pokémon: Pokémon Day
+DESCRIPTION:“Pikachu\, I choose you!”\nPokémon\, Pokémon\, I Choose
+  You! (1997)\nPokémon Red and Green launched in Japan on February 27\, 
+ 1996. You still haven't caught them all.\n\nPicture: https://enragedante
+ lope.github.io/Zeitgeist365/cards/02-27.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#02-27
+END:VEVENT
+BEGIN:VEVENT
+UID:02-28@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240228
+DTEND;VALUE=DATE:20240229
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:M*A*S*H: Goodbye\, Farewell and Amen
+DESCRIPTION:“GOODBYE”\nM*A*S*H\, Goodbye\, Farewell and Amen (1983)\n
+ Aired February 28\, 1983. It's still the most-watched scripted broadcast
+  in U.S. history.\n\nPicture: https://enragedantelope.github.io/Zeitgeis
+ t365/cards/02-28.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#02-28
+END:VEVENT
+BEGIN:VEVENT
+UID:02-29@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240229
+DTEND;VALUE=DATE:20240301
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:30 Rock: Leap Day William
+DESCRIPTION:“Real life is for March!”\n30 Rock\, Leap Day (2012)\nHe 
+ emerges from the Mariana Trench every four years to trade children's tea
+ rs for candy. Poke your eyes\, pull your hair\, you forgot what clothes 
+ to wear!\n\nPicture: https://enragedantelope.github.io/Zeitgeist365/card
+ s/02-29.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#02-29
+END:VEVENT
+BEGIN:VEVENT
+UID:03-01@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240301
+DTEND;VALUE=DATE:20240302
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Simpsons: When Pigs Fly
+DESCRIPTION:“I'll donate a million dollars to the local orphanage... wh
+ en pigs fly.”\nThe Simpsons\, Lisa the Vegetarian (1995)\nIt's Nationa
+ l Pig Day. Win friends with salad if you must.\n\nPicture: https://enrag
+ edantelope.github.io/Zeitgeist365/cards/03-01.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#03-01
+END:VEVENT
+BEGIN:VEVENT
+UID:03-02@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240302
+DTEND;VALUE=DATE:20240303
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Lost: 4 8 15 16 23 42
+DESCRIPTION:“4... 8... 15... 16... 23... 42”\nLost\, S1E18 · Numbers
+  · 2005\nHurley's lottery numbers turned up on the hatch today. Please 
+ do not play them. People did\, for years.\n\nPicture: https://enragedant
+ elope.github.io/Zeitgeist365/cards/03-02.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#03-02
+END:VEVENT
+BEGIN:VEVENT
+UID:03-03@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240303
+DTEND;VALUE=DATE:20240304
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Futurama: On March 3\, at 2:00 p.m.
+DESCRIPTION:“On March 3\, at 2:00 p.m.\,”\nFuturama\, The Cyber House
+  Rules (2001)\nYour appointment has been confirmed.\n\nPicture: https://
+ enragedantelope.github.io/Zeitgeist365/cards/03-03.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#03-03
+END:VEVENT
+BEGIN:VEVENT
+UID:03-04@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240304
+DTEND;VALUE=DATE:20240305
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Star Wars: Imperial March Fourth
+DESCRIPTION:Star Wars\, Return of the Jedi (1983)\nThe only date that's a
+ lso a command. March forth. In formation.\n\nPicture: https://enragedant
+ elope.github.io/Zeitgeist365/cards/03-04.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#03-04
+END:VEVENT
+BEGIN:VEVENT
+UID:03-05@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240305
+DTEND;VALUE=DATE:20240306
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Simpsons: I Was Saying Boo-urns
+DESCRIPTION:“I was saying "Boo-urns."”\nThe Simpsons\, A Star Is Burn
+ s (1995)\nFirst aired March 5\, 1995. Matt Groening took his name off th
+ is one. Hans Moleman did not.\n\nPicture: https://enragedantelope.github
+ .io/Zeitgeist365/cards/03-05.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#03-05
+END:VEVENT
+BEGIN:VEVENT
+UID:03-06@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240306
+DTEND;VALUE=DATE:20240307
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Simpsons: Big Book of British Smiles
+DESCRIPTION:“The Big Book of British Smiles.”\nThe Simpsons\, Last Ex
+ it to Springfield (1993)\nIt's National Dentist's Day. Dental plan! Lisa
+  needs braces. Dental plan! Lisa needs braces.\n\nPicture: https://enrag
+ edantelope.github.io/Zeitgeist365/cards/03-06.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#03-06
+END:VEVENT
+BEGIN:VEVENT
+UID:03-07@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240307
+DTEND;VALUE=DATE:20240308
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Breaking Bad: The One Who Knocks
+DESCRIPTION:“I am the one who knocks!”\nBreaking Bad\, Cornered (2011
+ )\nBryan Cranston was born March 7\, 1956. Say his name.\n\nPicture: htt
+ ps://enragedantelope.github.io/Zeitgeist365/cards/03-07.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#03-07
+END:VEVENT
+BEGIN:VEVENT
+UID:03-08@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240308
+DTEND;VALUE=DATE:20240309
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Star Wars: Into the Garbage Chute\, Flyboy
+DESCRIPTION:“Somebody has to save our skins. Into the garbage chute\, f
+ lyboy!”\nStar Wars\, A New Hope (1977)\nIt's International Women's Day
+ . The princess ended up running her own rescue.\n\nPicture: https://enra
+ gedantelope.github.io/Zeitgeist365/cards/03-08.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#03-08
+END:VEVENT
+BEGIN:VEVENT
+UID:03-09@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240309
+DTEND;VALUE=DATE:20240310
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Barbie: Barbie's Birthday
+DESCRIPTION:Barbie\, Greta Gerwig (2023)\nBarbie debuted at the New York 
+ Toy Fair on March 9\, 1959. Nobody tell Malibu Stacy.\n\nPicture: https:
+ //enragedantelope.github.io/Zeitgeist365/cards/03-09.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#03-09
+END:VEVENT
+BEGIN:VEVENT
+UID:03-10@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240310
+DTEND;VALUE=DATE:20240311
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Super Mario Bros. Super Show!: MAR10 Day
+DESCRIPTION:The Super Mario Bros. Super Show!\, Captain Lou Albano as Mar
+ io (1989)\nSquint and "Mar 10" says Mario. Hitch up your pants\, grab yo
+ ur brother\, and do the Mario.\n\nPicture: https://enragedantelope.githu
+ b.io/Zeitgeist365/cards/03-10.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#03-10
+END:VEVENT
+BEGIN:VEVENT
+UID:03-11@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240311
+DTEND;VALUE=DATE:20240312
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Hitchhiker's Guide to the Galaxy: Don't Panic
+DESCRIPTION:“Forty-two.”\nThe Hitchhiker's Guide to the Galaxy\, Gart
+ h Jennings (2005)\nDouglas Adams was born March 11\, 1952\, in Cambridge
+ . Look up the initials and the double helix for a good time.\n\nPicture:
+  https://enragedantelope.github.io/Zeitgeist365/cards/03-11.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#03-11
+END:VEVENT
+BEGIN:VEVENT
+UID:03-12@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240312
+DTEND;VALUE=DATE:20240313
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Simpsons: The Events of March 12th
+DESCRIPTION:“Mrs. Simpson\, please walk us through the events of March 
+ 12th.”\nThe Simpsons\, Convenience Airways (2024)\nGet your alibi stra
+ ight before midnight.\n\nPicture: https://enragedantelope.github.io/Zeit
+ geist365/cards/03-12.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#03-12
+END:VEVENT
+BEGIN:VEVENT
+UID:03-13@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240313
+DTEND;VALUE=DATE:20240314
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Futurama: Urectum Day
+DESCRIPTION:“They renamed Uranus in 2620 to end that stupid joke once a
+ nd for all. / Oh. What's it called now? / Urectum.”\nFuturama\, A Big 
+ Piece of Garbage (1999)\nWilliam Herschel discovered Uranus on March 13\
+ , 1781. We've been giggling for over two centuries.\n\nPicture: https://
+ enragedantelope.github.io/Zeitgeist365/cards/03-13.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#03-13
+END:VEVENT
+BEGIN:VEVENT
+UID:03-14@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240314
+DTEND;VALUE=DATE:20240315
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Simpsons: Pi Is Exactly Three!
+DESCRIPTION:“Pi is exactly three!”\nThe Simpsons\, Bye Bye Nerdie (20
+ 01)\nHappy Pi Day. Professor Frink is very sorry it had to come to that.
+ \n\nPicture: https://enragedantelope.github.io/Zeitgeist365/cards/03-14.
+ jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#03-14
+END:VEVENT
+BEGIN:VEVENT
+UID:03-15@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240315
+DTEND;VALUE=DATE:20240316
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Simpsons: March 15: I Wish I Brought a TV
+DESCRIPTION:“March 15. I wish I brought a TV. Oh\, God\, how I miss TV.
+ ”\nThe Simpsons\, Marge Gets a Job (1992)\nBeware the Ides of March\, 
+ mostly because there's nothing on.\n\nPicture: https://enragedantelope.g
+ ithub.io/Zeitgeist365/cards/03-15.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#03-15
+END:VEVENT
+BEGIN:VEVENT
+UID:03-16@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240316
+DTEND;VALUE=DATE:20240317
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Simpsons: To Alcohol!
+DESCRIPTION:“To alcohol! The cause of\, and solution to\, all of life's
+  problems.”\nThe Simpsons\, Homer vs. the Eighteenth Amendment (1997)\
+ nFirst aired March 16\, 1997. A sensible warm-up for tomorrow.\n\nPictur
+ e: https://enragedantelope.github.io/Zeitgeist365/cards/03-16.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#03-16
+END:VEVENT
+BEGIN:VEVENT
+UID:03-17@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240317
+DTEND;VALUE=DATE:20240318
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Simpsons: Burn Them All
+DESCRIPTION:“That's where I saw the leprechaun. He told me to burn thin
+ gs.”\nThe Simpsons\, This Little Wiggy (1998)\nHappy St. Patrick's Day
+  from Ralph Wiggum's leprechaun. Please do not listen to him.\n\nPicture
+ : https://enragedantelope.github.io/Zeitgeist365/cards/03-17.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#03-17
+END:VEVENT
+BEGIN:VEVENT
+UID:03-18@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240318
+DTEND;VALUE=DATE:20240319
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Fifth Element: Multipass!
+DESCRIPTION:“Leeloo Dallas\, multipass.”\nThe Fifth Element\, Luc Bes
+ son (1997)\nKorben Dallas wakes up to a very bad day on March 18\, 2263.
+  It's also director Luc Besson's birthday.\n\nPicture: https://enragedan
+ telope.github.io/Zeitgeist365/cards/03-18.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#03-18
+END:VEVENT
+BEGIN:VEVENT
+UID:03-19@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240319
+DTEND;VALUE=DATE:20240320
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Simpsons: Lisa's Wedding
+DESCRIPTION:The Simpsons\, Lisa's Wedding (1995)\nFirst aired March 19\, 
+ 1995\, and set in the far-off future of 2010. We never did get those sky
+  cows.\n\nPicture: https://enragedantelope.github.io/Zeitgeist365/cards/
+ 03-19.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#03-19
+END:VEVENT
+BEGIN:VEVENT
+UID:03-20@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240320
+DTEND;VALUE=DATE:20240321
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Star Wars: The Mandalorian: World Frog Day
+DESCRIPTION:Star Wars: The Mandalorian\, The Passenger (2020)\nIt's World
+  Frog Day. Please stop eating the nice lady's eggs\, Grogu.\n\nPicture: 
+ https://enragedantelope.github.io/Zeitgeist365/cards/03-20.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#03-20
+END:VEVENT
+BEGIN:VEVENT
+UID:03-21@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240321
+DTEND;VALUE=DATE:20240322
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Simpsons: Howling at a Concrete Moon
+DESCRIPTION:“It's supposed to be my big triumph\, and I'm standing in m
+ ud\, fightin' with geese.”\nThe Simpsons\, Moe'N'a Lisa (2006)\nIt's W
+ orld Poetry Day\, and Moe Szyslak contains multitudes.\n\nPicture: https
+ ://enragedantelope.github.io/Zeitgeist365/cards/03-21.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#03-21
+END:VEVENT
+BEGIN:VEVENT
+UID:03-22@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240322
+DTEND;VALUE=DATE:20240323
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Star Trek: Captain Kirk's Birthday
+DESCRIPTION:“Risk is our business.”\nStar Trek\, The Conscience of th
+ e King (1966)\nJames T. Kirk will be born in Riverside\, Iowa on March 2
+ 2\, 2233. William Shatner got there first\, on March 22\, 1931.\n\nPictu
+ re: https://enragedantelope.github.io/Zeitgeist365/cards/03-22.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#03-22
+END:VEVENT
+BEGIN:VEVENT
+UID:03-23@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240323
+DTEND;VALUE=DATE:20240324
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Simpsons: See My Vest
+DESCRIPTION:“See my vest\, see my vest\, made from real gorilla chest!
+ ”\nThe Simpsons\, Two Dozen and One Greyhounds (1995)\nIt's National P
+ uppy Day. Keep them away from Mr. Burns's tailor.\n\nPicture: https://en
+ ragedantelope.github.io/Zeitgeist365/cards/03-23.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#03-23
+END:VEVENT
+BEGIN:VEVENT
+UID:03-24@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240324
+DTEND;VALUE=DATE:20240325
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Office: World's Best Boss
+DESCRIPTION:The Office\, Pilot (2005)\nThe American Office opened for bus
+ iness on March 24\, 2005. By the end of day one there was a stapler in t
+ he Jell-O.\n\nPicture: https://enragedantelope.github.io/Zeitgeist365/ca
+ rds/03-24.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#03-24
+END:VEVENT
+BEGIN:VEVENT
+UID:03-25@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240325
+DTEND;VALUE=DATE:20240326
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Lord of the Rings: The Ring Is Destroyed
+DESCRIPTION:“It's gone. It's done.”\nThe Lord of the Rings\, The Retu
+ rn of the King (2003)\nThe Ring went into Mount Doom on March 25. The To
+ lkien Society marks it every year as Tolkien Reading Day.\n\nPicture: ht
+ tps://enragedantelope.github.io/Zeitgeist365/cards/03-25.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#03-25
+END:VEVENT
+BEGIN:VEVENT
+UID:03-26@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240326
+DTEND;VALUE=DATE:20240327
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Star Trek: Live Long and Prosper
+DESCRIPTION:“Live long and prosper.”\nStar Trek\, The City on the Edg
+ e of Forever (1967)\nLeonard Nimoy was born March 26\, 1931. "Amok Time"
+  gave the world the Vulcan salute.\n\nPicture: https://enragedantelope.g
+ ithub.io/Zeitgeist365/cards/03-26.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#03-26
+END:VEVENT
+BEGIN:VEVENT
+UID:03-27@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240327
+DTEND;VALUE=DATE:20240328
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Simpsons: Chimpan-A to Chimpan-Z
+DESCRIPTION:“I hate every ape I see\, from chimpan-A to chimpanzee!”\
+ nThe Simpsons\, A Fish Called Selma (1996)\nIt's World Theatre Day. Toni
+ ght only: Stop the Planet of the Apes\, I Want to Get Off!\n\nPicture: h
+ ttps://enragedantelope.github.io/Zeitgeist365/cards/03-27.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#03-27
+END:VEVENT
+BEGIN:VEVENT
+UID:03-28@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240328
+DTEND;VALUE=DATE:20240329
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Futurama: Welcome to the World of Tomorrow!
+DESCRIPTION:“Welcome to the world of tomorrow!”\nFuturama\, Space Pil
+ ot 3000 (1999)\nFuturama premiered March 28\, 1999. Why does he always s
+ ay it that way?\n\nPicture: https://enragedantelope.github.io/Zeitgeist3
+ 65/cards/03-28.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#03-28
+END:VEVENT
+BEGIN:VEVENT
+UID:03-29@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240329
+DTEND;VALUE=DATE:20240330
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Simpsons: A Wizard Did It
+DESCRIPTION:“Whenever you notice something like that\, a wizard did it.
+ ”\nThe Simpsons\, Treehouse of Horror X (1999)\nLucy Lawless was born 
+ March 29\, 1968. She has an answer for your continuity question.\n\nPict
+ ure: https://enragedantelope.github.io/Zeitgeist365/cards/03-29.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#03-29
+END:VEVENT
+BEGIN:VEVENT
+UID:03-30@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240330
+DTEND;VALUE=DATE:20240331
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Simpsons: The New Fourth of July
+DESCRIPTION:“March 30: the new Fourth of July.”\nThe Simpsons\, Do Pi
+ zza Bots Dream of Electric Guitars (2021)\nLight the fuse. Explain nothi
+ ng.\n\nPicture: https://enragedantelope.github.io/Zeitgeist365/cards/03-
+ 30.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#03-30
+END:VEVENT
+BEGIN:VEVENT
+UID:03-31@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240331
+DTEND;VALUE=DATE:20240401
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Star Wars: Hello There
+DESCRIPTION:“Hello there.”\nStar Wars\, Revenge of the Sith (2005)\nE
+ wan McGregor was born March 31\, 1971. General Kenobi! (You are a bold o
+ ne.)\n\nPicture: https://enragedantelope.github.io/Zeitgeist365/cards/03
+ -31.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#03-31
+END:VEVENT
+BEGIN:VEVENT
+UID:04-01@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240401
+DTEND;VALUE=DATE:20240402
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Simpsons: April Fools
+DESCRIPTION:“April Fool!”\nThe Simpsons\, So It's Come to This: A Sim
+ psons Clip Show (1993)\nBart put a beer can in a paint shaker. Homer put
+  himself in a coma. First aired April 1\, 1993.\n\nPicture: https://enra
+ gedantelope.github.io/Zeitgeist365/cards/04-01.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#04-01
+END:VEVENT
+BEGIN:VEVENT
+UID:04-02@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240402
+DTEND;VALUE=DATE:20240403
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Star Wars: Not the Droids You're Looking For
+DESCRIPTION:“These aren't the droids you're looking for.”\nStar Wars\
+ , A New Hope (1977)\nAlec Guinness was born April 2\, 1914\, two calenda
+ r days from Ewan McGregor. That's Obi-Wan and Obi-Two.\n\nPicture: https
+ ://enragedantelope.github.io/Zeitgeist365/cards/04-02.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#04-02
+END:VEVENT
+BEGIN:VEVENT
+UID:04-03@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240403
+DTEND;VALUE=DATE:20240404
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Planet of the Apes: You Blew It Up!
+DESCRIPTION:“You maniacs! You blew it up!”\nPlanet of the Apes\, Fran
+ klin J. Schaffner (1968)\nPlanet of the Apes went into wide release on A
+ pril 3\, 1968. Sorry about the spoiler. And the statue.\n\nPicture: http
+ s://enragedantelope.github.io/Zeitgeist365/cards/04-03.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#04-03
+END:VEVENT
+BEGIN:VEVENT
+UID:04-04@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240404
+DTEND;VALUE=DATE:20240405
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Nineteen Eighty-Four: A Bright Cold Day in April
+DESCRIPTION:“War is peace. Freedom is slavery. Ignorance is strength.
+ ”\nNineteen Eighty-Four\, Michael Radford (1984)\nWinston Smith starts
+  his illegal diary on April 4\, 1984. The clocks were striking thirteen.
+ \n\nPicture: https://enragedantelope.github.io/Zeitgeist365/cards/04-04.
+ jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#04-04
+END:VEVENT
+BEGIN:VEVENT
+UID:04-05@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240405
+DTEND;VALUE=DATE:20240406
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Star Trek: Lower Decks: First Contact Day
+DESCRIPTION:Star Trek: Lower Decks\, Grounded (2022)\nOn April 5\, 2063\,
+  Zefram Cochrane breaks the warp barrier in Bozeman\, Montana\, and the 
+ Vulcans stop by. Three centuries later\, it's a theme park.\n\nPicture: 
+ https://enragedantelope.github.io/Zeitgeist365/cards/04-05.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#04-05
+END:VEVENT
+BEGIN:VEVENT
+UID:04-06@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240406
+DTEND;VALUE=DATE:20240407
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Star Wars: Hello\, What Have We Here?
+DESCRIPTION:“Hello\, what have we here?”\nStar Wars\, The Empire Stri
+ kes Back (1980)\nBilly Dee Williams was born April 6\, 1937. The cape co
+ llection is believed to be even older.\n\nPicture: https://enragedantelo
+ pe.github.io/Zeitgeist365/cards/04-06.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#04-06
+END:VEVENT
+BEGIN:VEVENT
+UID:04-07@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240407
+DTEND;VALUE=DATE:20240408
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Simpsons: Hi\, Everybody!
+DESCRIPTION:“Hi\, everybody!”\nThe Simpsons\, Dr. Nick Riviera\nIt's 
+ World Health Day. Hi\, Dr. Nick!\n\nPicture: https://enragedantelope.git
+ hub.io/Zeitgeist365/cards/04-07.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#04-07
+END:VEVENT
+BEGIN:VEVENT
+UID:04-08@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240408
+DTEND;VALUE=DATE:20240409
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Twin Peaks: Wrapped in Plastic
+DESCRIPTION:“She's dead... wrapped in plastic.”\nTwin Peaks\, Pilot (
+ 1990)\nTwin Peaks premiered April 8\, 1990\, and television has been cha
+ sing it ever since.\n\nPicture: https://enragedantelope.github.io/Zeitge
+ ist365/cards/04-08.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#04-08
+END:VEVENT
+BEGIN:VEVENT
+UID:04-09@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240409
+DTEND;VALUE=DATE:20240410
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Futurama: Professor Farnsworth's Birthday
+DESCRIPTION:“Hubert J. Farnsworth was born April 9\, 2851\, in New New 
+ York's nerdiest slum\, Hell's Laboratory.”\nFuturama\, A Clone of My O
+ wn (2000)\nGood news\, everyone! It's the Professor's birthday\, and thi
+ s episode aired on April 9 too. (The film says 2851. He is shaving ten y
+ ears off.)\n\nPicture: https://enragedantelope.github.io/Zeitgeist365/ca
+ rds/04-09.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#04-09
+END:VEVENT
+BEGIN:VEVENT
+UID:04-10@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240410
+DTEND;VALUE=DATE:20240411
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Star Wars: National Siblings Day
+DESCRIPTION:Star Wars\, The Empire Strikes Back (1980)\nHug your brother 
+ or sister today. Just a hug.\n\nPicture: https://enragedantelope.github.
+ io/Zeitgeist365/cards/04-10.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#04-10
+END:VEVENT
+BEGIN:VEVENT
+UID:04-11@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240411
+DTEND;VALUE=DATE:20240412
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Simpsons: Le Grille?!
+DESCRIPTION:“Le Grille? What the hell is that?”\nThe Simpsons\, Mom a
+ nd Pop Art (1999)\nFirst aired April 11\, 1999. Homer's barbecue kit bec
+ ame outsider art. Some assembly regretted.\n\nPicture: https://enragedan
+ telope.github.io/Zeitgeist365/cards/04-11.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#04-11
+END:VEVENT
+BEGIN:VEVENT
+UID:04-12@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240412
+DTEND;VALUE=DATE:20240413
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Simpsons: Yuri's Night
+DESCRIPTION:“Careful! They're ruffled!”\nThe Simpsons\, Deep Space Ho
+ mer (1994)\nYuri Gagarin became the first human in space on April 12\, 1
+ 961. Homer became the first to eat chips there.\n\nPicture: https://enra
+ gedantelope.github.io/Zeitgeist365/cards/04-12.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#04-12
+END:VEVENT
+BEGIN:VEVENT
+UID:04-13@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240413
+DTEND;VALUE=DATE:20240414
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Futurama: April 13\, Point Two
+DESCRIPTION:“April 13\, point two.”\nFuturama\, Love's Labours Lost i
+ n Space (1999)\nCaptain's log\, stardate... uh... Zapp Brannigan needs h
+ elp with the calendar. And everything else. First aired April 13\, 1999.
+ \n\nPicture: https://enragedantelope.github.io/Zeitgeist365/cards/04-13.
+ jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#04-13
+END:VEVENT
+BEGIN:VEVENT
+UID:04-14@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240414
+DTEND;VALUE=DATE:20240415
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Simpsons: Steamed Hams
+DESCRIPTION:“And you call them steamed hams despite the fact they are o
+ bviously grilled.”\nThe Simpsons\, 22 Short Films About Springfield (1
+ 996)\nFirst aired April 14\, 1996. At this time of year\, at this time o
+ f day\, in this part of the country\, localized entirely within your kit
+ chen.\n\nPicture: https://enragedantelope.github.io/Zeitgeist365/cards/0
+ 4-14.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#04-14
+END:VEVENT
+BEGIN:VEVENT
+UID:04-15@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240415
+DTEND;VALUE=DATE:20240416
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Futurama: See You April 15\, Folks!
+DESCRIPTION:“See you April 15\, folks!”\nFuturama\, A Taste of Freedo
+ m (2002)\nIt's Tax Day. Ned Flanders has been finished for three and a h
+ alf months.\n\nPicture: https://enragedantelope.github.io/Zeitgeist365/c
+ ards/04-15.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#04-15
+END:VEVENT
+BEGIN:VEVENT
+UID:04-16@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240416
+DTEND;VALUE=DATE:20240417
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Simpsons: Purple Monkey Dishwasher
+DESCRIPTION:“Skinner said the teachers will crack any minute purple mon
+ key dishwasher.”\nThe Simpsons\, The PTA Disbands (1995)\nFirst aired 
+ April 16\, 1995. Tell the next person. See what comes back.\n\nPicture: 
+ https://enragedantelope.github.io/Zeitgeist365/cards/04-16.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#04-16
+END:VEVENT
+BEGIN:VEVENT
+UID:04-17@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240417
+DTEND;VALUE=DATE:20240418
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Game of Thrones: Winter Is Coming
+DESCRIPTION:“Winter is coming.”\nGame of Thrones\, Winter Is Coming (
+ 2011)\nGame of Thrones premiered April 17\, 2011\, on Sean Bean's 52nd b
+ irthday. He lasted nine episodes\, which is good for him.\n\nPicture: ht
+ tps://enragedantelope.github.io/Zeitgeist365/cards/04-17.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#04-17
+END:VEVENT
+BEGIN:VEVENT
+UID:04-18@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240418
+DTEND;VALUE=DATE:20240419
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Doctor Who: Wibbly Wobbly\, Timey Wimey
+DESCRIPTION:“A big ball of wibbly wobbly\, timey wimey... stuff.”\nDo
+ ctor Who\, David Tennant as the Tenth Doctor\nDavid Tennant was born Apr
+ il 18\, 1971. Allons-y!\n\nPicture: https://enragedantelope.github.io/Ze
+ itgeist365/cards/04-18.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#04-18
+END:VEVENT
+BEGIN:VEVENT
+UID:04-19@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240419
+DTEND;VALUE=DATE:20240420
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Simpsons: America\, Meet the Simpsons
+DESCRIPTION:“On April 19\, 1987\, America first met the Simpsons.”\nT
+ he Simpsons\, The Simpsons 138th Episode Spectacular (1995)\nThe very fi
+ rst Simpsons short\, "Good Night\," ran on The Tracey Ullman Show on thi
+ s date. They looked... different.\n\nPicture: https://enragedantelope.gi
+ thub.io/Zeitgeist365/cards/04-19.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#04-19
+END:VEVENT
+BEGIN:VEVENT
+UID:04-20@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240420
+DTEND;VALUE=DATE:20240421
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Star Trek: Oh Myyy
+DESCRIPTION:Star Trek\, Shore Leave (1966)\nGeorge Takei was born April 2
+ 0\, 1937. Helmsman\, swordsman\, botanist\, and eventually everybody's f
+ avorite uncle on the internet.\n\nPicture: https://enragedantelope.githu
+ b.io/Zeitgeist365/cards/04-20.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#04-20
+END:VEVENT
+BEGIN:VEVENT
+UID:04-21@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240421
+DTEND;VALUE=DATE:20240422
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Futurama: Where No Fan Has Gone Before
+DESCRIPTION:“We were on our way to Welshie's cousin's house to stay in 
+ the guest room when our ship was pulled down to this planet.”\nFuturam
+ a\, Where No Fan Has Gone Before (2002)\nFirst aired April 21\, 2002\, w
+ ith nearly the entire original Star Trek cast. And Welshie.\n\nPicture: 
+ https://enragedantelope.github.io/Zeitgeist365/cards/04-21.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#04-21
+END:VEVENT
+BEGIN:VEVENT
+UID:04-22@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240422
+DTEND;VALUE=DATE:20240423
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:WALL-E: Earth Day
+DESCRIPTION:“Directive?”\nWALL-E\, Andrew Stanton (2008)\nIt's Earth 
+ Day. Be the trash-compacting robot you wish to see in the world.\n\nPict
+ ure: https://enragedantelope.github.io/Zeitgeist365/cards/04-22.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#04-22
+END:VEVENT
+BEGIN:VEVENT
+UID:04-23@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240423
+DTEND;VALUE=DATE:20240424
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Simpsons: Talk Like Shakespeare Day
+DESCRIPTION:The Simpsons\, Tales from the Public Domain (2002)\nShakespea
+ re's birthday is traditionally marked on April 23. Here's Bart as the Me
+ lancholy Dane.\n\nPicture: https://enragedantelope.github.io/Zeitgeist36
+ 5/cards/04-23.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#04-23
+END:VEVENT
+BEGIN:VEVENT
+UID:04-24@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240424
+DTEND;VALUE=DATE:20240425
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Seinfeld: Yada Yada Yada
+DESCRIPTION:“Yada yada yada.”\nSeinfeld\, The Yada Yada (1997)\nFirst
+  aired April 24\, 1997. We skipped over the best part.\n\nPicture: https
+ ://enragedantelope.github.io/Zeitgeist365/cards/04-24.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#04-24
+END:VEVENT
+BEGIN:VEVENT
+UID:04-25@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240425
+DTEND;VALUE=DATE:20240426
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Simpsons: You Are Lisa Simpson
+DESCRIPTION:The Simpsons\, Lisa's Substitute (1991)\nFirst aired April 25
+ \, 1991. And yes\, April 25 is also the perfect date: not too hot\, not 
+ too cold. All you need is a light jacket.\n\nPicture: https://enragedant
+ elope.github.io/Zeitgeist365/cards/04-25.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#04-25
+END:VEVENT
+BEGIN:VEVENT
+UID:04-26@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240426
+DTEND;VALUE=DATE:20240427
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Aliens: Alien Day
+DESCRIPTION:“Get away from her\, you bitch!”\nAliens\, James Cameron 
+ (1986)\n4/26\, for LV-426. Nuke the site from orbit. It's the only way t
+ o be sure.\n\nPicture: https://enragedantelope.github.io/Zeitgeist365/ca
+ rds/04-26.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#04-26
+END:VEVENT
+BEGIN:VEVENT
+UID:04-27@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240427
+DTEND;VALUE=DATE:20240428
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Simpsons: Mr. Sparkle
+DESCRIPTION:“I'm disrespectful to dirt! Can you see that I am serious?
+ ”\nThe Simpsons\, In Marge We Trust (1997)\nFirst aired April 27\, 199
+ 7. Join me or die. Can you do any less?\n\nPicture: https://enragedantel
+ ope.github.io/Zeitgeist365/cards/04-27.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#04-27
+END:VEVENT
+BEGIN:VEVENT
+UID:04-28@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240428
+DTEND;VALUE=DATE:20240429
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Simpsons: The Goggles Do Nothing
+DESCRIPTION:“My eyes! The goggles do nothing!”\nThe Simpsons\, Radioa
+ ctive Man (1995)\nIt's National Superhero Day. Up and at them!\n\nPictur
+ e: https://enragedantelope.github.io/Zeitgeist365/cards/04-28.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#04-28
+END:VEVENT
+BEGIN:VEVENT
+UID:04-29@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240429
+DTEND;VALUE=DATE:20240430
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Pulp Fiction: Jack Rabbit Slim's Twist Contest
+DESCRIPTION:“I wanna dance\, I wanna win. I want that trophy\, so dance
+  good.”\nPulp Fiction\, Quentin Tarantino (1994)\nUma Thurman was born
+  April 29\, 1970. It's also International Dance Day\, which feels planne
+ d.\n\nPicture: https://enragedantelope.github.io/Zeitgeist365/cards/04-2
+ 9.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#04-29
+END:VEVENT
+BEGIN:VEVENT
+UID:04-30@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240430
+DTEND;VALUE=DATE:20240501
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The IT Crowd: This\, Jen\, Is the Internet
+DESCRIPTION:“This\, Jen\, is the Internet.”\nThe IT Crowd\, The Speec
+ h (2008)\nCERN put the World Wide Web in the public domain on April 30\,
+  1993. Please return it to Big Ben when you're done.\n\nPicture: https:/
+ /enragedantelope.github.io/Zeitgeist365/cards/04-30.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#04-30
+END:VEVENT
+BEGIN:VEVENT
+UID:05-01@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240501
+DTEND;VALUE=DATE:20240502
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Wicker Man: May Day on Summerisle
+DESCRIPTION:“Come. It is time to keep your appointment with the Wicker 
+ Man.”\nThe Wicker Man\, Robin Hardy (1973)\nHappy May Day! Try the app
+ les. Ignore the large basket.\n\nPicture: https://enragedantelope.github
+ .io/Zeitgeist365/cards/05-01.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#05-01
+END:VEVENT
+BEGIN:VEVENT
+UID:05-02@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240502
+DTEND;VALUE=DATE:20240503
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Iron Man: I Am Iron Man
+DESCRIPTION:“The truth is... I am Iron Man.”\nIron Man\, Jon Favreau 
+ (2008)\nIron Man opened in the U.S. on May 2\, 2008. Everything after th
+ is is a post-credits scene.\n\nPicture: https://enragedantelope.github.i
+ o/Zeitgeist365/cards/05-02.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#05-02
+END:VEVENT
+BEGIN:VEVENT
+UID:05-03@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240503
+DTEND;VALUE=DATE:20240504
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Spider-Man: Something of a Scientist Myself
+DESCRIPTION:“You know\, I'm something of a scientist myself.”\nSpider
+ -Man\, Sam Raimi (2002)\nSpider-Man swung into U.S. theaters on May 3\, 
+ 2002\, and handed the internet a template for life.\n\nPicture: https://
+ enragedantelope.github.io/Zeitgeist365/cards/05-03.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#05-03
+END:VEVENT
+BEGIN:VEVENT
+UID:05-04@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240504
+DTEND;VALUE=DATE:20240505
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Star Wars: May the Fourth Be With You
+DESCRIPTION:“The Force will be with you. Always.”\nStar Wars\, A New 
+ Hope (1977)\nThe high holy day. You don't need this explained. You're we
+ aring the shirt.\n\nPicture: https://enragedantelope.github.io/Zeitgeist
+ 365/cards/05-04.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#05-04
+END:VEVENT
+BEGIN:VEVENT
+UID:05-05@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240505
+DTEND;VALUE=DATE:20240506
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Star Wars: Revenge of the Fifth
+DESCRIPTION:“NOOOOOOOOO!”\nStar Wars\, Revenge of the Sith (2005)\nTh
+ e Sith get a day too. Execute Order Cinco de Mayo.\n\nPicture: https://e
+ nragedantelope.github.io/Zeitgeist365/cards/05-05.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#05-05
+END:VEVENT
+BEGIN:VEVENT
+UID:05-06@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240506
+DTEND;VALUE=DATE:20240507
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Star Wars: Revenge of the Sixth
+DESCRIPTION:“At last we will have revenge.”\nStar Wars\, The Phantom 
+ Menace (1999)\nFans can't agree whether Sith Day is the 5th or the 6th. 
+ Always two there are.\n\nPicture: https://enragedantelope.github.io/Zeit
+ geist365/cards/05-06.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#05-06
+END:VEVENT
+BEGIN:VEVENT
+UID:05-07@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240507
+DTEND;VALUE=DATE:20240508
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Futurama: Popplers!
+DESCRIPTION:Futurama\, The Problem with Popplers (2000)\nFirst aired May 
+ 7\, 2000. Pop a Poppler in your mouth. Then find out what they are.\n\nP
+ icture: https://enragedantelope.github.io/Zeitgeist365/cards/05-07.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#05-07
+END:VEVENT
+BEGIN:VEVENT
+UID:05-08@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240508
+DTEND;VALUE=DATE:20240509
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Star Trek: The Next Generation: Resistance Is Futile
+DESCRIPTION:“You will be assimilated.”\nStar Trek: The Next Generatio
+ n\, The Best of Both Worlds\, Part II (1990)\nThe Borg made their first 
+ appearance on May 8\, 1989\, in "Q Who." By the next summer they had Cap
+ tain Picard.\n\nPicture: https://enragedantelope.github.io/Zeitgeist365/
+ cards/05-08.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#05-08
+END:VEVENT
+BEGIN:VEVENT
+UID:05-09@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240509
+DTEND;VALUE=DATE:20240510
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Dragon Ball Z: Goku Day
+DESCRIPTION:“Kamehameha!”\nDragon Ball Z\, Son Goku\nIn Japanese\, 5/
+ 9 can be read "go-ku\," so May 9 is officially Goku Day. Your power leve
+ l is fine. It's fine.\n\nPicture: https://enragedantelope.github.io/Zeit
+ geist365/cards/05-09.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#05-09
+END:VEVENT
+BEGIN:VEVENT
+UID:05-10@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240510
+DTEND;VALUE=DATE:20240511
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Simpsons: Whacking Day
+DESCRIPTION:“Every May 10th\, local residents gather to drive snakes in
+ to the center of town and whack them to snake heaven.”\nThe Simpsons\,
+  Whacking Day (1993)\nSpringfield's proudest and dumbest tradition. Be k
+ ind to the snakes. Play them some Barry White.\n\nPicture: https://enrag
+ edantelope.github.io/Zeitgeist365/cards/05-10.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#05-10
+END:VEVENT
+BEGIN:VEVENT
+UID:05-11@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240511
+DTEND;VALUE=DATE:20240512
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Twilight Zone: National Twilight Zone Day
+DESCRIPTION:“Submitted for your approval.”\nThe Twilight Zone\, Eye o
+ f the Beholder (1960)\nYou're traveling through another dimension\, not 
+ only of sight and sound but of unofficial holidays.\n\nPicture: https://
+ enragedantelope.github.io/Zeitgeist365/cards/05-11.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#05-11
+END:VEVENT
+BEGIN:VEVENT
+UID:05-12@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240512
+DTEND;VALUE=DATE:20240513
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Terminator: Twelfth. May. Thursday.
+DESCRIPTION:“What day is it? The date! / Twelfth. May. Thursday.”\nTh
+ e Terminator\, James Cameron (1984)\nKyle Reese and a T-800 land in Los 
+ Angeles on May 12\, 1984. It was really a Saturday. Skynet regrets the e
+ rror.\n\nPicture: https://enragedantelope.github.io/Zeitgeist365/cards/0
+ 5-12.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#05-12
+END:VEVENT
+BEGIN:VEVENT
+UID:05-13@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240513
+DTEND;VALUE=DATE:20240514
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Futurama: Death by Snu Snu
+DESCRIPTION:“Death by snu snu!”\nFuturama\, Amazon Women in the Mood 
+ (2001)\nBea Arthur\, voice of the Femputer\, was born May 13\, 1922. She
+  also ran the cantina in the Star Wars Holiday Special.\n\nPicture: http
+ s://enragedantelope.github.io/Zeitgeist365/cards/05-13.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#05-13
+END:VEVENT
+BEGIN:VEVENT
+UID:05-14@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240514
+DTEND;VALUE=DATE:20240515
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Star Wars: George Lucas Day
+DESCRIPTION:Star Wars\, The Empire Strikes Back (1980)\nGeorge Lucas was 
+ born May 14\, 1944\, in Modesto\, California. He would like to make a fe
+ w small changes to this card.\n\nPicture: https://enragedantelope.github
+ .io/Zeitgeist365/cards/05-14.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#05-14
+END:VEVENT
+BEGIN:VEVENT
+UID:05-15@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240515
+DTEND;VALUE=DATE:20240516
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Wizard of Oz: There's No Place Like Home
+DESCRIPTION:“There's no place like home.”\nThe Wizard of Oz\, Victor 
+ Fleming (1939)\nL. Frank Baum\, who wrote the book\, was born May 15\, 1
+ 856. Tap your heels three times to skip the next meeting.\n\nPicture: ht
+ tps://enragedantelope.github.io/Zeitgeist365/cards/05-15.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#05-15
+END:VEVENT
+BEGIN:VEVENT
+UID:05-16@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240516
+DTEND;VALUE=DATE:20240517
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Simpsons: Dad\, It's May 16th
+DESCRIPTION:“Dad\, it's May 16th.”\nThe Simpsons\, So It's Come to Th
+ is: A Simpsons Clip Show (1993)\nApril Fool's was six weeks ago\, Homer.
+ \n\nPicture: https://enragedantelope.github.io/Zeitgeist365/cards/05-16.
+ jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#05-16
+END:VEVENT
+BEGIN:VEVENT
+UID:05-17@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240517
+DTEND;VALUE=DATE:20240518
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Inland Empire: Mrs. Zabriskie Is at the Door
+DESCRIPTION:Inland Empire\, David Lynch (2006)\nGrace Zabriskie\, Twin Pe
+ aks' own Sarah Palmer\, was born May 17\, 1941. Here she drops by as the
+  world's most unsettling new neighbor.\n\nPicture: https://enragedantelo
+ pe.github.io/Zeitgeist365/cards/05-17.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#05-17
+END:VEVENT
+BEGIN:VEVENT
+UID:05-18@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240518
+DTEND;VALUE=DATE:20240519
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Simpsons: 3:15 p.m.\, May 18th!
+DESCRIPTION:“3:15 p.m.\, May 18th!”\nThe Simpsons\, Thank God It's Do
+ omsday (2005)\nHomer calculated the Rapture for this afternoon. Plan din
+ ner accordingly.\n\nPicture: https://enragedantelope.github.io/Zeitgeist
+ 365/cards/05-18.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#05-18
+END:VEVENT
+BEGIN:VEVENT
+UID:05-19@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240519
+DTEND;VALUE=DATE:20240520
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Simpsons: It'll Happen to You!
+DESCRIPTION:“I used to be with it\, but then they changed what it was.
+ ”\nThe Simpsons\, Homerpalooza (1996)\nFirst aired May 19\, 1996. Now 
+ what you're with isn't it\, and what's it seems weird and scary.\n\nPict
+ ure: https://enragedantelope.github.io/Zeitgeist365/cards/05-19.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#05-19
+END:VEVENT
+BEGIN:VEVENT
+UID:05-20@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240520
+DTEND;VALUE=DATE:20240521
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Simpsons: World Bee Day
+DESCRIPTION:“¡Ay\, ay\, ay\, no me gusta!”\nThe Simpsons\, Bumblebee
+  Man\nThe UN wants you to appreciate pollinators. This one does sketch c
+ omedy on Channel Ocho.\n\nPicture: https://enragedantelope.github.io/Zei
+ tgeist365/cards/05-20.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#05-20
+END:VEVENT
+BEGIN:VEVENT
+UID:05-21@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240521
+DTEND;VALUE=DATE:20240522
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Star Wars: No\, I Am Your Father
+DESCRIPTION:“No. I am your father.”\nStar Wars\, The Empire Strikes B
+ ack (1980)\nThe Empire Strikes Back opened May 21\, 1980. Somehow nobody
+  spoiled it.\n\nPicture: https://enragedantelope.github.io/Zeitgeist365/
+ cards/05-21.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#05-21
+END:VEVENT
+BEGIN:VEVENT
+UID:05-22@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240522
+DTEND;VALUE=DATE:20240523
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Futurama: Pac-Man Day
+DESCRIPTION:Futurama\, Anthology of Interest II (2002)\nPac-Man first hit
+  a Tokyo arcade on May 22\, 1980. Here he outranks everybody.\n\nPicture
+ : https://enragedantelope.github.io/Zeitgeist365/cards/05-22.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#05-22
+END:VEVENT
+BEGIN:VEVENT
+UID:05-23@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240523
+DTEND;VALUE=DATE:20240524
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Teenage Mutant Ninja Turtles: World Turtle Day
+DESCRIPTION:Teenage Mutant Ninja Turtles\, Mutant Mayhem (2023)\nIt's Wor
+ ld Turtle Day. Order a pizza. Lower it into the sewer.\n\nPicture: https
+ ://enragedantelope.github.io/Zeitgeist365/cards/05-23.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#05-23
+END:VEVENT
+BEGIN:VEVENT
+UID:05-24@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240524
+DTEND;VALUE=DATE:20240525
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Spider-Man 2: The Power of the Sun
+DESCRIPTION:“The power of the sun\, in the palm of my hand.”\nSpider-
+ Man 2\, Sam Raimi (2004)\nAlfred Molina was born May 24\, 1953. Before t
+ he arms\, he sold out Indiana Jones for a golden idol.\n\nPicture: https
+ ://enragedantelope.github.io/Zeitgeist365/cards/05-24.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#05-24
+END:VEVENT
+BEGIN:VEVENT
+UID:05-25@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240525
+DTEND;VALUE=DATE:20240526
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Star Wars: Do or Do Not
+DESCRIPTION:“Do. Or do not. There is no try.”\nStar Wars\, The Empire
+  Strikes Back (1980)\nStar Wars opened on May 25\, 1977\, which was Fran
+ k Oz's 33rd birthday. He was three years away from being Yoda.\n\nPictur
+ e: https://enragedantelope.github.io/Zeitgeist365/cards/05-25.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#05-25
+END:VEVENT
+BEGIN:VEVENT
+UID:05-26@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240526
+DTEND;VALUE=DATE:20240527
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:What We Do in the Shadows: World Dracula Day
+DESCRIPTION:“Bat!”\nWhat We Do in the Shadows\, FX (2019-2024)\nBram 
+ Stoker's Dracula was published May 26\, 1897. Staten Island was the sequ
+ el.\n\nPicture: https://enragedantelope.github.io/Zeitgeist365/cards/05-
+ 26.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#05-26
+END:VEVENT
+BEGIN:VEVENT
+UID:05-27@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240527
+DTEND;VALUE=DATE:20240528
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Lord of the Rings: So You Have Chosen... Death
+DESCRIPTION:“Against the power of Mordor there can be no victory.”\nT
+ he Lord of the Rings\, The Fellowship of the Ring (2001)\nChristopher Le
+ e was born May 27\, 1922: Saruman\, Dracula\, Count Dooku\, and a heavy 
+ metal singer in his eighties.\n\nPicture: https://enragedantelope.github
+ .io/Zeitgeist365/cards/05-27.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#05-27
+END:VEVENT
+BEGIN:VEVENT
+UID:05-28@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240528
+DTEND;VALUE=DATE:20240529
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Goldfinger: I Expect You to Die
+DESCRIPTION:“Do you expect me to talk? / No\, Mr. Bond. I expect you to
+  die!”\nGoldfinger\, Guy Hamilton (1964)\nIan Fleming was born May 28\
+ , 1908.\n\nPicture: https://enragedantelope.github.io/Zeitgeist365/cards
+ /05-28.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#05-28
+END:VEVENT
+BEGIN:VEVENT
+UID:05-29@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240529
+DTEND;VALUE=DATE:20240530
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Pee-wee's Big Adventure: I Know You Are\, But What Am I?
+DESCRIPTION:“I know you are\, but what am I?”\nPee-wee's Big Adventur
+ e\, Tim Burton (1985)\nDanny Elfman was born May 29\, 1953. This was his
+  first big film score. The Simpsons theme came four years later.\n\nPict
+ ure: https://enragedantelope.github.io/Zeitgeist365/cards/05-29.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#05-29
+END:VEVENT
+BEGIN:VEVENT
+UID:05-30@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240530
+DTEND;VALUE=DATE:20240531
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Who Framed Roger Rabbit: That's All\, Folks
+DESCRIPTION:“P-p-p-please!”\nWho Framed Roger Rabbit\, Robert Zemecki
+ s (1988)\nMel Blanc\, the voice of Bugs\, Daffy\, Porky and nearly every
+ one else\, was born May 30\, 1908.\n\nPicture: https://enragedantelope.g
+ ithub.io/Zeitgeist365/cards/05-30.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#05-30
+END:VEVENT
+BEGIN:VEVENT
+UID:05-31@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240531
+DTEND;VALUE=DATE:20240601
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Back to the Future Part III: Name's Clint Eastwood
+DESCRIPTION:“Eastwood. Clint Eastwood.”\nBack to the Future Part III\
+ , Robert Zemeckis (1990)\nThe real Clint Eastwood was born May 31\, 1930
+ . The other one was born in Hill Valley and is afraid of being called ye
+ llow.\n\nPicture: https://enragedantelope.github.io/Zeitgeist365/cards/0
+ 5-31.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#05-31
+END:VEVENT
+BEGIN:VEVENT
+UID:06-01@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240601
+DTEND;VALUE=DATE:20240602
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Star Trek: The Next Generation: The Inner Light
+DESCRIPTION:Star Trek: The Next Generation\, The Inner Light (1992)\nFirs
+ t aired June 1\, 1992. Twenty-five minutes\, an entire lifetime\, one fl
+ ute. Something in your eye?\n\nPicture: https://enragedantelope.github.i
+ o/Zeitgeist365/cards/06-01.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#06-01
+END:VEVENT
+BEGIN:VEVENT
+UID:06-02@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240602
+DTEND;VALUE=DATE:20240603
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Game of Thrones: The Red Wedding
+DESCRIPTION:“The Lannisters send their regards.”\nGame of Thrones\, T
+ he Rains of Castamere (2013)\nFirst aired June 2\, 2013. Happy anniversa
+ ry! Check what song the band is playing.\n\nPicture: https://enragedante
+ lope.github.io/Zeitgeist365/cards/06-02.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#06-02
+END:VEVENT
+BEGIN:VEVENT
+UID:06-03@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240603
+DTEND;VALUE=DATE:20240604
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Twin Peaks: Fire Walk with Me: Let's Rock
+DESCRIPTION:“Let's rock!”\nTwin Peaks: Fire Walk with Me\, David Lync
+ h (1992)\nFire Walk with Me opened in France on June 3\, 1992. An FBI ag
+ ent vanished\, and this was all he left behind: two words in lipstick on
+  a windshield.\n\nPicture: https://enragedantelope.github.io/Zeitgeist36
+ 5/cards/06-03.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#06-03
+END:VEVENT
+BEGIN:VEVENT
+UID:06-04@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240604
+DTEND;VALUE=DATE:20240605
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Poltergeist: They're Here
+DESCRIPTION:“They're here.”\nPoltergeist\, Tobe Hooper (1982)\nPolter
+ geist opened June 4\, 1982\, the very same day as The Wrath of Khan. Pic
+ k your scream: "They're heeere!" or "KHAAAAAN!"\n\nPicture: https://enra
+ gedantelope.github.io/Zeitgeist365/cards/06-04.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#06-04
+END:VEVENT
+BEGIN:VEVENT
+UID:06-05@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240605
+DTEND;VALUE=DATE:20240606
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:My Neighbor Totoro: Hug a Totoro
+DESCRIPTION:My Neighbor Totoro\, Hayao Miyazaki (1988)\nIt's World Enviro
+ nment Day. Be polite to the big camphor tree. Share your umbrella.\n\nPi
+ cture: https://enragedantelope.github.io/Zeitgeist365/cards/06-05.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#06-05
+END:VEVENT
+BEGIN:VEVENT
+UID:06-06@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240606
+DTEND;VALUE=DATE:20240607
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:A Nightmare on Elm Street: One\, Two\, Freddy's Coming for You
+DESCRIPTION:“Every town has an Elm Street.”\nA Nightmare on Elm Stree
+ t\, Wes Craven (1984)\nRobert Englund was born June 6\, 1947. Maybe skip
+  the nap.\n\nPicture: https://enragedantelope.github.io/Zeitgeist365/car
+ ds/06-06.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#06-06
+END:VEVENT
+BEGIN:VEVENT
+UID:06-07@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240607
+DTEND;VALUE=DATE:20240608
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Arrested Development: There's Always Money in the Banana Stand
+DESCRIPTION:“There's always money in the banana stand.”\nArrested Dev
+ elopment\, Top Banana (2003)\nMichael Cera\, a.k.a. George Michael\, a.k
+ .a. Mr. Manager\, was born June 7\, 1988.\n\nPicture: https://enragedant
+ elope.github.io/Zeitgeist365/cards/06-07.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#06-07
+END:VEVENT
+BEGIN:VEVENT
+UID:06-08@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240608
+DTEND;VALUE=DATE:20240609
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Ghostbusters: Who You Gonna Call?
+DESCRIPTION:“We came\, we saw\, we kicked its ass!”\nGhostbusters\, I
+ van Reitman (1984)\nGhostbusters opened June 8\, 1984\, the very same da
+ y as Gremlins. Best double feature in history.\n\nPicture: https://enrag
+ edantelope.github.io/Zeitgeist365/cards/06-08.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#06-08
+END:VEVENT
+BEGIN:VEVENT
+UID:06-09@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240609
+DTEND;VALUE=DATE:20240610
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Star Wars: So This Is How Liberty Dies
+DESCRIPTION:“So this is how liberty dies. With thunderous applause.”\
+ nStar Wars\, Revenge of the Sith (2005)\nNatalie Portman was born June 9
+ \, 1981. She reportedly skipped the Phantom Menace premiere to study for
+  finals.\n\nPicture: https://enragedantelope.github.io/Zeitgeist365/card
+ s/06-09.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#06-09
+END:VEVENT
+BEGIN:VEVENT
+UID:06-10@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240610
+DTEND;VALUE=DATE:20240611
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Twin Peaks: How's Annie?
+DESCRIPTION:“How's Annie? How's Annie? How's Annie?”\nTwin Peaks\, Be
+ yond Life and Death (1991)\nThe Season 2 finale aired June 10\, 1991\, a
+ nd then we waited 26 years. Buy extra toothpaste.\n\nPicture: https://en
+ ragedantelope.github.io/Zeitgeist365/cards/06-10.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#06-10
+END:VEVENT
+BEGIN:VEVENT
+UID:06-11@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240611
+DTEND;VALUE=DATE:20240612
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Jurassic Park: Welcome to Jurassic Park
+DESCRIPTION:“Hold on to your butts.”\nJurassic Park\, Steven Spielber
+ g (1993)\nJurassic Park opened June 11\, 1993. We spared no expense on t
+ his card.\n\nPicture: https://enragedantelope.github.io/Zeitgeist365/car
+ ds/06-11.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#06-11
+END:VEVENT
+BEGIN:VEVENT
+UID:06-12@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240612
+DTEND;VALUE=DATE:20240613
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Raiders of the Lost Ark: Raiders Day
+DESCRIPTION:“Throw me the idol\, I'll throw you the whip!”\nRaiders o
+ f the Lost Ark\, Steven Spielberg (1981)\nRaiders of the Lost Ark opened
+  June 12\, 1981. It belongs in a museum\, and so does this.\n\nPicture: 
+ https://enragedantelope.github.io/Zeitgeist365/cards/06-12.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#06-12
+END:VEVENT
+BEGIN:VEVENT
+UID:06-13@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240613
+DTEND;VALUE=DATE:20240614
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:A Clockwork Orange: Viddy Well
+DESCRIPTION:“Viddy well\, little brother. Viddy well.”\nA Clockwork O
+ range\, Stanley Kubrick (1971)\nMalcolm McDowell was born June 13\, 1943
+ . He also killed Captain Kirk\, so he's had a full career.\n\nPicture: h
+ ttps://enragedantelope.github.io/Zeitgeist365/cards/06-13.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#06-13
+END:VEVENT
+BEGIN:VEVENT
+UID:06-14@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240614
+DTEND;VALUE=DATE:20240615
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Simpsons: World Blood Donor Day
+DESCRIPTION:The Simpsons\, Blood Feud (1991)\nBart's rare double-O negati
+ ve saved Mr. Burns\, and all the family got was a giant stone head. Dona
+ te anyway.\n\nPicture: https://enragedantelope.github.io/Zeitgeist365/ca
+ rds/06-14.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#06-14
+END:VEVENT
+BEGIN:VEVENT
+UID:06-15@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240615
+DTEND;VALUE=DATE:20240616
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Quantum Leap: Leap Back
+DESCRIPTION:“Oh\, boy.”\nQuantum Leap\, The Leap Back (1991)\nSam and
+  Al swapped places and landed on June 15\, 1945. Quantum Leap picked Jun
+ e 15 for three separate leaps.\n\nPicture: https://enragedantelope.githu
+ b.io/Zeitgeist365/cards/06-15.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#06-15
+END:VEVENT
+BEGIN:VEVENT
+UID:06-16@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240616
+DTEND;VALUE=DATE:20240617
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Simpsons: Bloomsday
+DESCRIPTION:“Every June 16\, lovers of James Joyce...”\nThe Simpsons\
+ , In the Name of the Grandfather (2009)\n...trace the steps of Leopold B
+ loom through Dublin. Yes I said yes I will Yes.\n\nPicture: https://enra
+ gedantelope.github.io/Zeitgeist365/cards/06-16.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#06-16
+END:VEVENT
+BEGIN:VEVENT
+UID:06-17@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240617
+DTEND;VALUE=DATE:20240618
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Futurama: Nixon's Back
+DESCRIPTION:“That's my style. I like to kick 'em when they're down.”\
+ nFuturama\, A Head in the Polls (1999)\nBurglars were caught at the Wate
+ rgate on June 17\, 1972. A thousand years on\, he's still not a crook. A
+ roooo!\n\nPicture: https://enragedantelope.github.io/Zeitgeist365/cards/
+ 06-17.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#06-17
+END:VEVENT
+BEGIN:VEVENT
+UID:06-18@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240618
+DTEND;VALUE=DATE:20240619
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Simpsons: Poison... Poison... Tasty Fish!
+DESCRIPTION:“Poison... poison... tasty fish!”\nThe Simpsons\, One Fis
+ h\, Two Fish\, Blowfish\, Blue Fish (1991)\nIt's International Sushi Day
+ . Make sure the master chef is actually in the building.\n\nPicture: htt
+ ps://enragedantelope.github.io/Zeitgeist365/cards/06-18.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#06-18
+END:VEVENT
+BEGIN:VEVENT
+UID:06-19@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240619
+DTEND;VALUE=DATE:20240620
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Who Framed Roger Rabbit: Just Drawn That Way
+DESCRIPTION:“I'm not bad. I'm just drawn that way.”\nWho Framed Roger
+  Rabbit\, Robert Zemeckis (1988)\nKathleen Turner\, the uncredited voice
+  of Jessica Rabbit\, was born June 19\, 1954. Garfield debuted on June 1
+ 9\, 1978\, and is also just drawn that way.\n\nPicture: https://enrageda
+ ntelope.github.io/Zeitgeist365/cards/06-19.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#06-19
+END:VEVENT
+BEGIN:VEVENT
+UID:06-20@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240620
+DTEND;VALUE=DATE:20240621
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Jaws: You're Gonna Need a Bigger Boat
+DESCRIPTION:“You're gonna need a bigger boat.”\nJaws\, Steven Spielbe
+ rg (1975)\nJaws opened June 20\, 1975\, and ruined the beach for everybo
+ dy.\n\nPicture: https://enragedantelope.github.io/Zeitgeist365/cards/06-
+ 20.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#06-20
+END:VEVENT
+BEGIN:VEVENT
+UID:06-21@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240621
+DTEND;VALUE=DATE:20240622
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Parks and Recreation: Burt Macklin\, FBI
+DESCRIPTION:“Burt Macklin\, FBI.”\nParks and Recreation\, Chris Pratt
+  as Andy Dwyer\nChris Pratt was born June 21\, 1979. You thought he was 
+ dead. So did the president's enemies.\n\nPicture: https://enragedantelop
+ e.github.io/Zeitgeist365/cards/06-21.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#06-21
+END:VEVENT
+BEGIN:VEVENT
+UID:06-22@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240622
+DTEND;VALUE=DATE:20240623
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Evil Dead II: Groovy
+DESCRIPTION:“Groovy.”\nEvil Dead II\, Sam Raimi (1987)\nBruce Campbel
+ l was born June 22\, 1958. Hail to the king\, baby.\n\nPicture: https://
+ enragedantelope.github.io/Zeitgeist365/cards/06-22.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#06-22
+END:VEVENT
+BEGIN:VEVENT
+UID:06-23@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240623
+DTEND;VALUE=DATE:20240624
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Ex Machina: Turing Test Day
+DESCRIPTION:“I'm gonna tear up the f***ing dance floor\, dude. Check it
+  out.”\nEx Machina\, Alex Garland (2014)\nAlan Turing was born June 23
+ \, 1912. If a machine can dance like this\, does it think?\n\nPicture: h
+ ttps://enragedantelope.github.io/Zeitgeist365/cards/06-23.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#06-23
+END:VEVENT
+BEGIN:VEVENT
+UID:06-24@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240624
+DTEND;VALUE=DATE:20240625
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Day the Earth Stood Still: Klaatu Barada Nikto
+DESCRIPTION:“Klaatu barada nikto.”\nThe Day the Earth Stood Still\, R
+ obert Wise (1951)\nPilot Kenneth Arnold reported nine fast objects near 
+ Mount Rainier on June 24\, 1947\, and headlines gave us "flying saucer."
+ \n\nPicture: https://enragedantelope.github.io/Zeitgeist365/cards/06-24.
+ jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#06-24
+END:VEVENT
+BEGIN:VEVENT
+UID:06-25@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240625
+DTEND;VALUE=DATE:20240626
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Twin Peaks: Gotta Light?
+DESCRIPTION:“This is the water and this is the well.”\nTwin Peaks\, T
+ he Return\, Part 8 (2017)\nFirst aired June 25\, 2017. The strangest hou
+ r ever put on television. Gotta light?\n\nPicture: https://enragedantelo
+ pe.github.io/Zeitgeist365/cards/06-25.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#06-25
+END:VEVENT
+BEGIN:VEVENT
+UID:06-26@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240626
+DTEND;VALUE=DATE:20240627
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Lilo & Stitch: The Series: Stitch Day
+DESCRIPTION:Lilo & Stitch: The Series\, Disney (2003-2006)\nIt's 6/26 for
+  Experiment 626. Ohana means family. Family means nobody gets left behin
+ d\, or forgotten.\n\nPicture: https://enragedantelope.github.io/Zeitgeis
+ t365/cards/06-26.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#06-26
+END:VEVENT
+BEGIN:VEVENT
+UID:06-27@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240627
+DTEND;VALUE=DATE:20240628
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Star Wars: Chewie\, We're Home
+DESCRIPTION:“Chewie... we're home.”\nStar Wars\, The Force Awakens (2
+ 015)\nJ.J. Abrams was born June 27\, 1966. Imagine a large lens flare ac
+ ross this caption.\n\nPicture: https://enragedantelope.github.io/Zeitgei
+ st365/cards/06-27.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#06-27
+END:VEVENT
+BEGIN:VEVENT
+UID:06-28@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240628
+DTEND;VALUE=DATE:20240629
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Elephant Man: I Am Not an Animal!
+DESCRIPTION:“I am not an animal! I am a human being!”\nThe Elephant M
+ an\, David Lynch (1980)\nMel Brooks was born June 28\, 1926. He produced
+  this\, hired a young David Lynch to direct\, and kept his own name off 
+ it so nobody would expect jokes.\n\nPicture: https://enragedantelope.git
+ hub.io/Zeitgeist365/cards/06-28.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#06-28
+END:VEVENT
+BEGIN:VEVENT
+UID:06-29@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240629
+DTEND;VALUE=DATE:20240630
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Corpse Bride: Play the Harryhausen
+DESCRIPTION:Corpse Bride\, Tim Burton & Mike Johnson (2005)\nRay Harryhau
+ sen\, the wizard of stop-motion skeletons\, was born June 29\, 1920. Loo
+ k closely at the piano in this film: the nameplate says Harryhausen.\n\n
+ Picture: https://enragedantelope.github.io/Zeitgeist365/cards/06-29.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#06-29
+END:VEVENT
+BEGIN:VEVENT
+UID:06-30@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240630
+DTEND;VALUE=DATE:20240701
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Simpsons: Burn Down the Observatory
+DESCRIPTION:“Let's go burn down the observatory so this'll never happen
+  again!”\nThe Simpsons\, Bart's Comet (1995)\nIt's Asteroid Day\, mark
+ ing the 1908 Tunguska blast. Springfield has a prevention strategy.\n\nP
+ icture: https://enragedantelope.github.io/Zeitgeist365/cards/06-30.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#06-30
+END:VEVENT
+BEGIN:VEVENT
+UID:07-01@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240701
+DTEND;VALUE=DATE:20240702
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Scott Pilgrim vs. the World: Canada Day
+DESCRIPTION:“We are Sex Bob-omb!”\nScott Pilgrim vs. the World\, Edga
+ r Wright (2010)\nHappy Canada Day from Toronto\, which for once gets to 
+ play Toronto. Defeat seven evil exes\, then have some garlic bread.\n\nP
+ icture: https://enragedantelope.github.io/Zeitgeist365/cards/07-01.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#07-01
+END:VEVENT
+BEGIN:VEVENT
+UID:07-02@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240702
+DTEND;VALUE=DATE:20240703
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Simpsons: Actually\, July 2
+DESCRIPTION:“Actually\, July 2 is when Congress declared independence\,
+  the date that should be celebrated.”\nThe Simpsons\, The Yellow Badge
+  of Cowardge (2014)\nJohn Adams was sure July 2 would be the big day\, s
+ ince that's when Congress voted for independence. He was off by two days
+  and a lot of fireworks.\n\nPicture: https://enragedantelope.github.io/Z
+ eitgeist365/cards/07-02.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#07-02
+END:VEVENT
+BEGIN:VEVENT
+UID:07-03@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240703
+DTEND;VALUE=DATE:20240704
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Stranger Things: Scoops Ahoy
+DESCRIPTION:“Ahoy\, ladies!”\nStranger Things\, Season 3 (2019)\nSeas
+ on 3 unfolds over the days before July 4\, 1985. Back to the Future open
+ ed July 3 that year\, and Steve and Robin stumbled into a showing.\n\nPi
+ cture: https://enragedantelope.github.io/Zeitgeist365/cards/07-03.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#07-03
+END:VEVENT
+BEGIN:VEVENT
+UID:07-04@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240704
+DTEND;VALUE=DATE:20240705
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Simpsons: Worst Fourth of July Ever
+DESCRIPTION:“Oh\, this is the worst Fourth of July ever.”\nThe Simpso
+ ns\, Summer of 4 Ft. 2 (1996)\nHappy Independence Day. Homer's fireworks
+  plan went into the dishwasher\, and so did the kitchen.\n\nPicture: htt
+ ps://enragedantelope.github.io/Zeitgeist365/cards/07-04.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#07-04
+END:VEVENT
+BEGIN:VEVENT
+UID:07-05@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240705
+DTEND;VALUE=DATE:20240706
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Star Wars: Begun\, the Clone Day Has
+DESCRIPTION:“Magnificent\, aren't they?”\nStar Wars\, Attack of the C
+ lones (2002)\nDolly the sheep\, the first mammal cloned from an adult ce
+ ll\, was born July 5\, 1996. The Kaminoans ordered 200\,000 more.\n\nPic
+ ture: https://enragedantelope.github.io/Zeitgeist365/cards/07-05.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#07-05
+END:VEVENT
+BEGIN:VEVENT
+UID:07-06@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240706
+DTEND;VALUE=DATE:20240707
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Forrest Gump: Run\, Forrest\, Run!
+DESCRIPTION:“Run\, Forrest\, run!”\nForrest Gump\, Robert Zemeckis (1
+ 994)\nForrest Gump opened July 6\, 1994. That's all we have to say about
+  that.\n\nPicture: https://enragedantelope.github.io/Zeitgeist365/cards/
+ 07-06.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#07-06
+END:VEVENT
+BEGIN:VEVENT
+UID:07-07@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240707
+DTEND;VALUE=DATE:20240708
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Simpsons: Dear Marge\, Thanks for the Fab Painting
+DESCRIPTION:“Thanks for the fab painting of yours truly. I hung it on m
+ e wall.”\nThe Simpsons\, Brush with Greatness (1991)\nRingo Starr was 
+ born July 7\, 1940. He's still answering his fan mail. Gear!\n\nPicture:
+  https://enragedantelope.github.io/Zeitgeist365/cards/07-07.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#07-07
+END:VEVENT
+BEGIN:VEVENT
+UID:07-08@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240708
+DTEND;VALUE=DATE:20240709
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Friday the 13th: Six Degrees of Camp Crystal Lake
+DESCRIPTION:Friday the 13th\, Sean S. Cunningham (1980)\nKevin Bacon was 
+ born July 8\, 1958. He had a rough time at summer camp. You are six degr
+ ees from this screenshot.\n\nPicture: https://enragedantelope.github.io/
+ Zeitgeist365/cards/07-08.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#07-08
+END:VEVENT
+BEGIN:VEVENT
+UID:07-09@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240709
+DTEND;VALUE=DATE:20240710
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Futurama: July 9\, 1947
+DESCRIPTION:“It's July 9\, 1947.”\nFuturama\, Roswell That Ends Well 
+ (2001)\nThe Planet Express crew were the Roswell crash\, and Fry did the
+  nasty in the pasty.\n\nPicture: https://enragedantelope.github.io/Zeitg
+ eist365/cards/07-09.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#07-09
+END:VEVENT
+BEGIN:VEVENT
+UID:07-10@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240710
+DTEND;VALUE=DATE:20240711
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Prestige: Bowie as Tesla
+DESCRIPTION:The Prestige\, Christopher Nolan (2006)\nNikola Tesla was bor
+ n July 10\, 1856. Only David Bowie had the voltage to play him.\n\nPictu
+ re: https://enragedantelope.github.io/Zeitgeist365/cards/07-10.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#07-10
+END:VEVENT
+BEGIN:VEVENT
+UID:07-11@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240711
+DTEND;VALUE=DATE:20240712
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Simpsons: Squishee Day
+DESCRIPTION:The Simpsons\, Boy-Scoutz 'n the Hood (1993)\nIt's 7/11. Go g
+ et your free frozen drink\, and do not ask for one made entirely of syru
+ p.\n\nPicture: https://enragedantelope.github.io/Zeitgeist365/cards/07-1
+ 1.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#07-11
+END:VEVENT
+BEGIN:VEVENT
+UID:07-12@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240712
+DTEND;VALUE=DATE:20240713
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Simpsons: Disco Demolition Day
+DESCRIPTION:“Disco Stu doesn't advertise.”\nThe Simpsons\, Disco Stu\
+ nOn July 12\, 1979\, a Chicago stadium blew up a crate of disco records 
+ and started a riot. Disco Stu never recovered.\n\nPicture: https://enrag
+ edantelope.github.io/Zeitgeist365/cards/07-12.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#07-12
+END:VEVENT
+BEGIN:VEVENT
+UID:07-13@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240713
+DTEND;VALUE=DATE:20240714
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Star Wars: Never Tell Me the Odds
+DESCRIPTION:“Never tell me the odds!”\nStar Wars\, The Empire Strikes
+  Back (1980)\nHarrison Ford was born July 13\, 1942. So was Patrick Stew
+ art\, in 1940. Han and Picard share a cake.\n\nPicture: https://enrageda
+ ntelope.github.io/Zeitgeist365/cards/07-13.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#07-13
+END:VEVENT
+BEGIN:VEVENT
+UID:07-14@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240714
+DTEND;VALUE=DATE:20240715
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Monty Python and the Holy Grail: Bastille Day
+DESCRIPTION:“I fart in your general direction! Your mother was a hamste
+ r and your father smelt of elderberries!”\nMonty Python and the Holy G
+ rail\, Terry Gilliam & Terry Jones (1975)\nJoyeux 14 juillet. Now go awa
+ y or we shall taunt you a second time.\n\nPicture: https://enragedantelo
+ pe.github.io/Zeitgeist365/cards/07-14.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#07-14
+END:VEVENT
+BEGIN:VEVENT
+UID:07-15@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240715
+DTEND;VALUE=DATE:20240716
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Simpsons: Same as Lassie's
+DESCRIPTION:“Barney's is July 15\, same as Lassie's.”\nThe Simpsons\,
+  Viva Ned Flanders (1999)\nHappy birthday\, Barney Gumble. Homer keeps t
+ rack of the important ones.\n\nPicture: https://enragedantelope.github.i
+ o/Zeitgeist365/cards/07-15.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#07-15
+END:VEVENT
+BEGIN:VEVENT
+UID:07-16@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240716
+DTEND;VALUE=DATE:20240717
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Raiders of the Lost Ark: Why'd It Have to Be Snakes?
+DESCRIPTION:“Snakes. Why'd it have to be snakes?”\nRaiders of the Los
+ t Ark\, Steven Spielberg (1981)\nIt's World Snake Day. Asps. Very danger
+ ous. You go first.\n\nPicture: https://enragedantelope.github.io/Zeitgei
+ st365/cards/07-16.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#07-16
+END:VEVENT
+BEGIN:VEVENT
+UID:07-17@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240717
+DTEND;VALUE=DATE:20240718
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Simpsons: We're Out of Bort License Plates
+DESCRIPTION:“We need more "Bort" license plates in the gift shop. I rep
+ eat\, we are sold out of Bort license plates.”\nThe Simpsons\, Itchy &
+  Scratchy Land (1994)\nDisneyland opened July 17\, 1955. Springfield got
+  the violentest place on earth.\n\nPicture: https://enragedantelope.gith
+ ub.io/Zeitgeist365/cards/07-17.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#07-17
+END:VEVENT
+BEGIN:VEVENT
+UID:07-18@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240718
+DTEND;VALUE=DATE:20240719
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Dark Knight: Why So Serious?
+DESCRIPTION:“Why so serious?”\nThe Dark Knight\, Christopher Nolan (2
+ 008)\nThe Dark Knight opened July 18\, 2008. Some of us just want to wat
+ ch the calendar burn.\n\nPicture: https://enragedantelope.github.io/Zeit
+ geist365/cards/07-18.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#07-18
+END:VEVENT
+BEGIN:VEVENT
+UID:07-19@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240719
+DTEND;VALUE=DATE:20240720
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Sherlock: High-Functioning Detective
+DESCRIPTION:“The game is on!”\nSherlock\, His Last Vow (2014)\nBenedi
+ ct Cumberbatch was born July 19\, 1976. Or Bendydick Cumbersnatch. Who c
+ an say.\n\nPicture: https://enragedantelope.github.io/Zeitgeist365/cards
+ /07-19.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#07-19
+END:VEVENT
+BEGIN:VEVENT
+UID:07-20@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240720
+DTEND;VALUE=DATE:20240721
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Moon: One Small Step for Sam
+DESCRIPTION:Moon\, Duncan Jones (2009)\nHumans landed on the Moon on July
+  20\, 1969. Sam Bell is still up there and would love some company. So w
+ ould Sam Bell.\n\nPicture: https://enragedantelope.github.io/Zeitgeist36
+ 5/cards/07-20.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#07-20
+END:VEVENT
+BEGIN:VEVENT
+UID:07-21@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240721
+DTEND;VALUE=DATE:20240722
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Mork & Mindy: Nanu Nanu
+DESCRIPTION:“Nanu nanu.”\nMork & Mindy\, ABC (1978-1982)\nRobin Willi
+ ams was born July 21\, 1951. Shazbot\, we miss him.\n\nPicture: https://
+ enragedantelope.github.io/Zeitgeist365/cards/07-21.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#07-21
+END:VEVENT
+BEGIN:VEVENT
+UID:07-22@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240722
+DTEND;VALUE=DATE:20240723
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Simpsons: The Hammock District
+DESCRIPTION:“There's the Hammock Hut. That's on Third. There's Hammocks
+ -R-Us. That's on Third too.”\nThe Simpsons\, You Only Move Twice (1996
+ )\nIt's Hammock Day and also Albert Brooks's birthday (July 22\, 1947). 
+ He's the voice of Hank Scorpio\, who knows where to get a hammock.\n\nPi
+ cture: https://enragedantelope.github.io/Zeitgeist365/cards/07-22.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#07-22
+END:VEVENT
+BEGIN:VEVENT
+UID:07-23@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240723
+DTEND;VALUE=DATE:20240724
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Star Wars: Assume Everyone Will Betray You
+DESCRIPTION:“Assume everyone will betray you\, and you will never be di
+ sappointed.”\nStar Wars\, Solo (2018)\nWoody Harrelson was born July 2
+ 3\, 1961. Han's mentor gave good advice and then proved it.\n\nPicture: 
+ https://enragedantelope.github.io/Zeitgeist365/cards/07-23.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#07-23
+END:VEVENT
+BEGIN:VEVENT
+UID:07-24@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240724
+DTEND;VALUE=DATE:20240725
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Wonder Woman: Wonder Woman's Birthday Twirl
+DESCRIPTION:Wonder Woman\, The Man Who Made Volcanoes (1977)\nLynda Carte
+ r was born July 24\, 1951. She came up with the spin herself\, and a gen
+ eration of kids got dizzy.\n\nPicture: https://enragedantelope.github.io
+ /Zeitgeist365/cards/07-24.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#07-24
+END:VEVENT
+BEGIN:VEVENT
+UID:07-25@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240725
+DTEND;VALUE=DATE:20240726
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Friends: How You Doin'?
+DESCRIPTION:“How you doin'?”\nFriends\, The One Where Rosita Dies (20
+ 01)\nMatt LeBlanc was born July 25\, 1967. Sit in the comfy chair. Do no
+ t ask to share his food.\n\nPicture: https://enragedantelope.github.io/Z
+ eitgeist365/cards/07-25.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#07-25
+END:VEVENT
+BEGIN:VEVENT
+UID:07-26@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240726
+DTEND;VALUE=DATE:20240727
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Shining: All Work and No Play
+DESCRIPTION:“Heeeere's Johnny!”\nThe Shining\, Stanley Kubrick (1980)
+ \nStanley Kubrick was born July 26\, 1928. All work and no play makes Ja
+ ck a dull boy. All work and no play makes Jack a dull boy.\n\nPicture: h
+ ttps://enragedantelope.github.io/Zeitgeist365/cards/07-26.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#07-26
+END:VEVENT
+BEGIN:VEVENT
+UID:07-27@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240727
+DTEND;VALUE=DATE:20240728
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Looney Tunes Cartoons: Bugs Bunny's Birthday
+DESCRIPTION:“Eh\, what's up\, Doc?”\nLooney Tunes Cartoons\, Warner B
+ ros. (2020)\n"A Wild Hare\," the first proper Bugs Bunny cartoon\, opene
+ d July 27\, 1940. He has not aged a day.\n\nPicture: https://enragedante
+ lope.github.io/Zeitgeist365/cards/07-27.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#07-27
+END:VEVENT
+BEGIN:VEVENT
+UID:07-28@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240728
+DTEND;VALUE=DATE:20240729
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Futurama: One If by Land\, Two If by Oops
+DESCRIPTION:Futurama\, All the Presidents' Heads (2011)\nFirst aired July
+  28\, 2011. Fry goes back to 1775\, breaks the American Revolution\, and
+  everybody ends up British.\n\nPicture: https://enragedantelope.github.i
+ o/Zeitgeist365/cards/07-28.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#07-28
+END:VEVENT
+BEGIN:VEVENT
+UID:07-29@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240729
+DTEND;VALUE=DATE:20240730
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Star Trek: The Next Generation: Shut Up\, Wesley!
+DESCRIPTION:“Shut up\, Wesley!”\nStar Trek: The Next Generation\, The
+  Icarus Factor (1989)\nWil Wheaton was born July 29\, 1972. We say it wi
+ th love.\n\nPicture: https://enragedantelope.github.io/Zeitgeist365/card
+ s/07-29.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#07-29
+END:VEVENT
+BEGIN:VEVENT
+UID:07-30@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240730
+DTEND;VALUE=DATE:20240731
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Predator: The Epic Handshake
+DESCRIPTION:“Dillon! You son of a...”\nPredator\, John McTiernan (198
+ 7)\nArnold Schwarzenegger was born July 30\, 1947. This handshake can be
+  seen from space. Now get to the choppa.\n\nPicture: https://enragedante
+ lope.github.io/Zeitgeist365/cards/07-30.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#07-30
+END:VEVENT
+BEGIN:VEVENT
+UID:07-31@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240731
+DTEND;VALUE=DATE:20240801
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Harry Potter: Happy Birthday\, Harry
+DESCRIPTION:“Yer a wizard\, Harry.”\nHarry Potter\, The Philosopher's
+  Stone (2001)\nHarry Potter was born July 31\, 1980. Hagrid baked the ca
+ ke himself\, words and all.\n\nPicture: https://enragedantelope.github.i
+ o/Zeitgeist365/cards/07-31.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#07-31
+END:VEVENT
+BEGIN:VEVENT
+UID:08-01@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240801
+DTEND;VALUE=DATE:20240802
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Daria: I Want My MTV
+DESCRIPTION:Daria\, MTV (1997-2002)\nMTV went on air August 1\, 1981\, wi
+ th "Video Killed the Radio Star." It peaked when Daria Morgendorffer arr
+ ived and was not impressed.\n\nPicture: https://enragedantelope.github.i
+ o/Zeitgeist365/cards/08-01.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#08-01
+END:VEVENT
+BEGIN:VEVENT
+UID:08-02@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240802
+DTEND;VALUE=DATE:20240803
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Scream: What's Your Favorite Scary Movie?
+DESCRIPTION:“What's your favorite scary movie?”\nScream\, Wes Craven 
+ (1996)\nWes Craven was born August 2\, 1939. Do not answer the phone. Do
+  not say you'll be right back.\n\nPicture: https://enragedantelope.githu
+ b.io/Zeitgeist365/cards/08-02.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#08-02
+END:VEVENT
+BEGIN:VEVENT
+UID:08-03@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240803
+DTEND;VALUE=DATE:20240804
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Lost: What's in the Case\, Kate?
+DESCRIPTION:Lost\, Whatever the Case May Be (2005)\nEvangeline Lilly was 
+ born August 3\, 1979. She outran the law\, the Others and a smoke monste
+ r\, and then Jack said they had to go back.\n\nPicture: https://enrageda
+ ntelope.github.io/Zeitgeist365/cards/08-03.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#08-03
+END:VEVENT
+BEGIN:VEVENT
+UID:08-04@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240804
+DTEND;VALUE=DATE:20240805
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Barbie: Welcome to Barbie Land
+DESCRIPTION:“Hi\, Barbie!”\nBarbie\, Greta Gerwig (2023)\nGreta Gerwi
+ g\, who directed Barbie\, was born August 4\, 1983. Take the pink highwa
+ y\, then the boat\, then the rocket\, then the tandem bike.\n\nPicture: 
+ https://enragedantelope.github.io/Zeitgeist365/cards/08-04.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#08-04
+END:VEVENT
+BEGIN:VEVENT
+UID:08-05@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240805
+DTEND;VALUE=DATE:20240806
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Breaking Bad: National Underwear Day
+DESCRIPTION:“My name is Walter Hartwell White.”\nBreaking Bad\, Pilot
+  (2008)\nThe tighty-whities\, the green shirt\, the RV. Dress for the jo
+ b you want.\n\nPicture: https://enragedantelope.github.io/Zeitgeist365/c
+ ards/08-05.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#08-05
+END:VEVENT
+BEGIN:VEVENT
+UID:08-06@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240806
+DTEND;VALUE=DATE:20240807
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Futurama: August 6\, 1991
+DESCRIPTION:“August 6\, 1991.”\nFuturama\, Attack of the Killer App (
+ 2010)\nThe day Tim Berners-Lee announced the World Wide Web to the world
+ . We've regretted it on and off since.\n\nPicture: https://enragedantelo
+ pe.github.io/Zeitgeist365/cards/08-06.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#08-06
+END:VEVENT
+BEGIN:VEVENT
+UID:08-07@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240807
+DTEND;VALUE=DATE:20240808
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The X-Files: Mulder\, It's Me
+DESCRIPTION:The X-Files\, E.B.E. (1994)\nDavid Duchovny was born August 7
+ \, 1960. Before Fox Mulder\, he was DEA Agent Denise Bryson\, the best-d
+ ressed agent in Twin Peaks.\n\nPicture: https://enragedantelope.github.i
+ o/Zeitgeist365/cards/08-07.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#08-07
+END:VEVENT
+BEGIN:VEVENT
+UID:08-08@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240808
+DTEND;VALUE=DATE:20240809
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Quantum Leap: Dr. Sam Beckett's Birthday
+DESCRIPTION:“Dr. Sam Beckett never returned home.”\nQuantum Leap\, Mi
+ rror Image (1993)\nSam was born August 8\, 1953\, and his final leap lan
+ ded on that exact day. We're still not okay.\n\nPicture: https://enraged
+ antelope.github.io/Zeitgeist365/cards/08-08.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#08-08
+END:VEVENT
+BEGIN:VEVENT
+UID:08-09@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240809
+DTEND;VALUE=DATE:20240810
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The X-Files: Scully Does the Reading
+DESCRIPTION:The X-Files\, Jose Chung's From Outer Space (1996)\nGillian A
+ nderson was born August 9\, 1968. Medical doctor\, skeptic\, and the onl
+ y one who ever filled in the paperwork.\n\nPicture: https://enragedantel
+ ope.github.io/Zeitgeist365/cards/08-09.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#08-09
+END:VEVENT
+BEGIN:VEVENT
+UID:08-10@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240810
+DTEND;VALUE=DATE:20240811
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Simpsons: I Wash Myself with a Rag on a Stick
+DESCRIPTION:“I wash myself with a rag on a stick.”\nThe Simpsons\, Ki
+ ng-Size Homer (1995)\nIt's National Lazy Day. Get a muumuu. Get a drinki
+ ng bird. Press Y.\n\nPicture: https://enragedantelope.github.io/Zeitgeis
+ t365/cards/08-10.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#08-10
+END:VEVENT
+BEGIN:VEVENT
+UID:08-11@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240811
+DTEND;VALUE=DATE:20240812
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Star Wars: I Don't Like Sand
+DESCRIPTION:“I don't like sand. It's coarse and rough and irritating\, 
+ and it gets everywhere.”\nStar Wars\, Attack of the Clones (2002)\nIt'
+ s Play in the Sand Day. Anakin will be indoors.\n\nPicture: https://enra
+ gedantelope.github.io/Zeitgeist365/cards/08-11.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#08-11
+END:VEVENT
+BEGIN:VEVENT
+UID:08-12@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240812
+DTEND;VALUE=DATE:20240813
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Simpsons: Stampy Day
+DESCRIPTION:The Simpsons\, Bart Gets an Elephant (1994)\nIt's World Eleph
+ ant Day. Some of them act badly because they've had a hard life. Others\
+ , like people\, are just jerks.\n\nPicture: https://enragedantelope.gith
+ ub.io/Zeitgeist365/cards/08-12.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#08-12
+END:VEVENT
+BEGIN:VEVENT
+UID:08-13@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240813
+DTEND;VALUE=DATE:20240814
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Simpsons: The Leftorium
+DESCRIPTION:The Simpsons\, When Flanders Failed (1991)\nIt's Internationa
+ l Left-Handers Day\, diddly. Everything for southpaws\, one convenient m
+ all location.\n\nPicture: https://enragedantelope.github.io/Zeitgeist365
+ /cards/08-13.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#08-13
+END:VEVENT
+BEGIN:VEVENT
+UID:08-14@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240814
+DTEND;VALUE=DATE:20240815
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Little Shop of Horrors: Be a Dentist!
+DESCRIPTION:Little Shop of Horrors\, Frank Oz (1986)\nSteve Martin was bo
+ rn August 14\, 1945. Floss first. He'll know.\n\nPicture: https://enrage
+ dantelope.github.io/Zeitgeist365/cards/08-14.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#08-14
+END:VEVENT
+BEGIN:VEVENT
+UID:08-15@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240815
+DTEND;VALUE=DATE:20240816
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Simpsons: Woodstock\, Featuring Homer
+DESCRIPTION:The Simpsons\, D'oh-in' in the Wind (1998)\nWoodstock opened 
+ August 15\, 1969. Little Homer was there\, and Grampa was not happy abou
+ t it.\n\nPicture: https://enragedantelope.github.io/Zeitgeist365/cards/0
+ 8-15.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#08-15
+END:VEVENT
+BEGIN:VEVENT
+UID:08-16@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240816
+DTEND;VALUE=DATE:20240817
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Office: Prison Mike
+DESCRIPTION:“The worst thing about prison was the Dementors.”\nThe Of
+ fice\, The Convict (2006)\nSteve Carell was born August 16\, 1962. He'd 
+ like you to know that prison is no picnic.\n\nPicture: https://enragedan
+ telope.github.io/Zeitgeist365/cards/08-16.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#08-16
+END:VEVENT
+BEGIN:VEVENT
+UID:08-17@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240817
+DTEND;VALUE=DATE:20240818
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Monty Python's Life of Brian: A Very Naughty Boy
+DESCRIPTION:“He's not the Messiah! He's a very naughty boy!”\nMonty P
+ ython's Life of Brian\, Terry Jones (1979)\nLife of Brian opened in the 
+ U.S. on August 17\, 1979. Blessed are the cheesemakers.\n\nPicture: http
+ s://enragedantelope.github.io/Zeitgeist365/cards/08-17.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#08-17
+END:VEVENT
+BEGIN:VEVENT
+UID:08-18@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240818
+DTEND;VALUE=DATE:20240819
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Fight Club: The First Rule
+DESCRIPTION:“The first rule of Fight Club is: you do not talk about Fig
+ ht Club.”\nFight Club\, David Fincher (1999)\nEdward Norton was born A
+ ugust 18\, 1969. That's all we can say.\n\nPicture: https://enragedantel
+ ope.github.io/Zeitgeist365/cards/08-18.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#08-18
+END:VEVENT
+BEGIN:VEVENT
+UID:08-19@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240819
+DTEND;VALUE=DATE:20240820
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Star Trek: The Next Generation: The Riker Maneuver
+DESCRIPTION:Star Trek: The Next Generation\, Jonathan Frakes as William R
+ iker\nGene Roddenberry was born August 19\, 1921\, and Jonathan Frakes o
+ n the same day in 1952. Swing a leg over a chair in tribute.\n\nPicture:
+  https://enragedantelope.github.io/Zeitgeist365/cards/08-19.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#08-19
+END:VEVENT
+BEGIN:VEVENT
+UID:08-20@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240820
+DTEND;VALUE=DATE:20240821
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Twin Peaks: Come On\, Get Happy
+DESCRIPTION:“Mairzy doats and dozy doats and liddle lamzy divey...”\n
+ Twin Peaks\, Ray Wise as Leland Palmer\nRay Wise was born August 20\, 19
+ 47. Somebody please stop Leland from dancing.\n\nPicture: https://enrage
+ dantelope.github.io/Zeitgeist365/cards/08-20.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#08-20
+END:VEVENT
+BEGIN:VEVENT
+UID:08-21@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240821
+DTEND;VALUE=DATE:20240822
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Simpsons: Old Man Yells at Cloud
+DESCRIPTION:The Simpsons\, The Old Man and the Key (2002)\nIt's National 
+ Senior Citizens Day. The cloud started it.\n\nPicture: https://enragedan
+ telope.github.io/Zeitgeist365/cards/08-21.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#08-21
+END:VEVENT
+BEGIN:VEVENT
+UID:08-22@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240822
+DTEND;VALUE=DATE:20240823
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Star Wars: Ahsoka: I Am No Jedi
+DESCRIPTION:Star Wars: Ahsoka\, Master and Apprentice (2023)\nAhsoka prem
+ iered August 22\, 2023. She walked away from the Jedi Order and kept bot
+ h lightsabers.\n\nPicture: https://enragedantelope.github.io/Zeitgeist36
+ 5/cards/08-22.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#08-22
+END:VEVENT
+BEGIN:VEVENT
+UID:08-23@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240823
+DTEND;VALUE=DATE:20240824
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Futurama: The Night of August 23
+DESCRIPTION:“Where were you on the night of August 23?”\nFuturama\, W
+ hen Aliens Attack (1999)\nSingle Female Lawyer\, fighting for her client
+ \, wearing sexy miniskirts and being self-reliant.\n\nPicture: https://e
+ nragedantelope.github.io/Zeitgeist365/cards/08-23.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#08-23
+END:VEVENT
+BEGIN:VEVENT
+UID:08-24@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240824
+DTEND;VALUE=DATE:20240825
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Stranger Things: Eggo Appreciation Day
+DESCRIPTION:Stranger Things\, Chapter Four: The Body (2016)\nIt's Nationa
+ l Waffle Day. Nobody has ever needed a toaster waffle more than Eleven.\
+ n\nPicture: https://enragedantelope.github.io/Zeitgeist365/cards/08-24.j
+ pg
+URL:https://enragedantelope.github.io/Zeitgeist365/#08-24
+END:VEVENT
+BEGIN:VEVENT
+UID:08-25@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240825
+DTEND;VALUE=DATE:20240826
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Beetlejuice: It's Showtime!
+DESCRIPTION:“It's showtime!”\nBeetlejuice\, Tim Burton (1988)\nTim Bu
+ rton was born August 25\, 1958. Do not say it three times.\n\nPicture: h
+ ttps://enragedantelope.github.io/Zeitgeist365/cards/08-25.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#08-25
+END:VEVENT
+BEGIN:VEVENT
+UID:08-26@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240826
+DTEND;VALUE=DATE:20240827
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Futurama: Good Boy Seymour
+DESCRIPTION:Futurama\, Jurassic Bark (2002)\nIt's National Dog Day. We're
+  sorry. We know what this episode does to you. Go hug your dog.\n\nPictu
+ re: https://enragedantelope.github.io/Zeitgeist365/cards/08-26.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#08-26
+END:VEVENT
+BEGIN:VEVENT
+UID:08-27@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240827
+DTEND;VALUE=DATE:20240828
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Twin Peaks: I Am the FBI
+DESCRIPTION:“I am the FBI.”\nTwin Peaks\, The Return\, Part 16 (2017)
+ \nFirst aired August 27\, 2017. Sixteen weeks of Dougie\, then that musi
+ c\, then that line.\n\nPicture: https://enragedantelope.github.io/Zeitge
+ ist365/cards/08-27.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#08-27
+END:VEVENT
+BEGIN:VEVENT
+UID:08-28@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240828
+DTEND;VALUE=DATE:20240829
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Doctor Who: Bow Ties Are Cool
+DESCRIPTION:“Bow ties are cool.”\nDoctor Who\, Matt Smith as the Elev
+ enth Doctor\nIt's National Bow Tie Day. Fezzes have a case too.\n\nPictu
+ re: https://enragedantelope.github.io/Zeitgeist365/cards/08-28.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#08-28
+END:VEVENT
+BEGIN:VEVENT
+UID:08-29@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240829
+DTEND;VALUE=DATE:20240830
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Terminator 2: Judgment Day: Judgment Day
+DESCRIPTION:“Three billion human lives ended on August 29th\, 1997.”\
+ nTerminator 2: Judgment Day\, James Cameron (1991)\nSkynet became self-a
+ ware at 2:14 a.m. Eastern. If you're reading this\, it worked.\n\nPictur
+ e: https://enragedantelope.github.io/Zeitgeist365/cards/08-29.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#08-29
+END:VEVENT
+BEGIN:VEVENT
+UID:08-30@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240830
+DTEND;VALUE=DATE:20240831
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Frankenstein: It's Alive!
+DESCRIPTION:“It's alive! It's alive!”\nFrankenstein\, James Whale (19
+ 31)\nMary Shelley was born August 30\, 1797. She invented science fictio
+ n as a teenager\, on a dare. What did you do on your last rainy vacation
+ ?\n\nPicture: https://enragedantelope.github.io/Zeitgeist365/cards/08-30
+ .jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#08-30
+END:VEVENT
+BEGIN:VEVENT
+UID:08-31@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240831
+DTEND;VALUE=DATE:20240901
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Simpsons: My Birthday Is August 31
+DESCRIPTION:“And you know\, my birthday is August 31.”\nThe Simpsons\
+ , She of Little Faith (2001)\nRichard Gere\, Springfield's resident Budd
+ hist\, really was born on August 31\, 1949.\n\nPicture: https://enrageda
+ ntelope.github.io/Zeitgeist365/cards/08-31.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#08-31
+END:VEVENT
+BEGIN:VEVENT
+UID:09-01@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240901
+DTEND;VALUE=DATE:20240902
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Harry Potter: Back to Hogwarts
+DESCRIPTION:Harry Potter\, The Philosopher's Stone (2001)\nThe Hogwarts E
+ xpress leaves Platform 9¾ at 11 o'clock sharp every September 1. Run at
+  the wall. Commit.\n\nPicture: https://enragedantelope.github.io/Zeitgei
+ st365/cards/09-01.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#09-01
+END:VEVENT
+BEGIN:VEVENT
+UID:09-02@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240902
+DTEND;VALUE=DATE:20240903
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Bill & Ted's Excellent Adventure: Be Excellent to Each Other
+DESCRIPTION:“Be excellent to each other. / Party on\, dudes!”\nBill &
+  Ted's Excellent Adventure\, Stephen Herek (1989)\nKeanu Reeves was born
+  September 2\, 1964. Whoa.\n\nPicture: https://enragedantelope.github.io
+ /Zeitgeist365/cards/09-02.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#09-02
+END:VEVENT
+BEGIN:VEVENT
+UID:09-03@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240903
+DTEND;VALUE=DATE:20240904
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Twin Peaks: What Year Is This?
+DESCRIPTION:“What year is this?”\nTwin Peaks\, The Return\, Part 18 (
+ 2017)\nThe finale aired September 3\, 2017. We have no idea either.\n\nP
+ icture: https://enragedantelope.github.io/Zeitgeist365/cards/09-03.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#09-03
+END:VEVENT
+BEGIN:VEVENT
+UID:09-04@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240904
+DTEND;VALUE=DATE:20240905
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Futurama: Want to Go Around Again?
+DESCRIPTION:“What do you say? Want to go around again?”\nFuturama\, M
+ eanwhile (2013)\nOne of Futurama's several series finales\, aired Septem
+ ber 4\, 2013. They went around again.\n\nPicture: https://enragedantelop
+ e.github.io/Zeitgeist365/cards/09-04.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#09-04
+END:VEVENT
+BEGIN:VEVENT
+UID:09-05@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240905
+DTEND;VALUE=DATE:20240906
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Batman: I'm Batman
+DESCRIPTION:“I'm Batman.”\nBatman\, Tim Burton (1989)\nMichael Keaton
+  was born September 5\, 1951. He wants you to tell all your friends abou
+ t him.\n\nPicture: https://enragedantelope.github.io/Zeitgeist365/cards/
+ 09-05.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#09-05
+END:VEVENT
+BEGIN:VEVENT
+UID:09-06@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240906
+DTEND;VALUE=DATE:20240907
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Simpsons: Can't Someone Else Do It?
+DESCRIPTION:“Can't someone else do it?”\nThe Simpsons\, Trash of the 
+ Titans (1998)\nIt's Fight Procrastination Day. We'll get to it.\n\nPictu
+ re: https://enragedantelope.github.io/Zeitgeist365/cards/09-06.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#09-06
+END:VEVENT
+BEGIN:VEVENT
+UID:09-07@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240907
+DTEND;VALUE=DATE:20240908
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Futurama: Good News\, Everyone!
+DESCRIPTION:“Good news\, everyone! I've invented a device which allows 
+ you to operate equipment from great distances.”\nFuturama\, Professor 
+ Hubert J. Farnsworth\nPhilo Farnsworth sent the first all-electronic TV 
+ picture on September 7\, 1927. The Professor is his namesake. You're wel
+ come\, screens.\n\nPicture: https://enragedantelope.github.io/Zeitgeist3
+ 65/cards/09-07.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#09-07
+END:VEVENT
+BEGIN:VEVENT
+UID:09-08@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240908
+DTEND;VALUE=DATE:20240909
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Star Trek: Star Trek Day
+DESCRIPTION:“Space: the final frontier.”\nStar Trek\, The Man Trap (1
+ 966)\nThe first episode aired September 8\, 1966. Salt vampire first\, p
+ hilosophy later.\n\nPicture: https://enragedantelope.github.io/Zeitgeist
+ 365/cards/09-08.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#09-08
+END:VEVENT
+BEGIN:VEVENT
+UID:09-09@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240909
+DTEND;VALUE=DATE:20240910
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Starship Troopers: First Actual Computer Bug
+DESCRIPTION:“The only good bug is a dead bug!”\nStarship Troopers\, P
+ aul Verhoeven (1997)\nOn September 9\, 1947\, engineers taped a dead mot
+ h into the Harvard Mark II logbook. Would you like to know more?\n\nPict
+ ure: https://enragedantelope.github.io/Zeitgeist365/cards/09-09.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#09-09
+END:VEVENT
+BEGIN:VEVENT
+UID:09-10@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240910
+DTEND;VALUE=DATE:20240911
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The X-Files: I Want to Believe
+DESCRIPTION:“Nobody down here but the FBI's most unwanted.”\nThe X-Fi
+ les\, Pilot (1993)\nThe X-Files premiered September 10\, 1993. Trust no 
+ one. Keep watching.\n\nPicture: https://enragedantelope.github.io/Zeitge
+ ist365/cards/09-10.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#09-10
+END:VEVENT
+BEGIN:VEVENT
+UID:09-11@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240911
+DTEND;VALUE=DATE:20240912
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Simpsons: My Cat's Name Is Mittens
+DESCRIPTION:“My cat's name is Mittens.”\nThe Simpsons\, Lisa's Rival 
+ (1994)\nFirst aired September 11\, 1994. Thank you\, Ralph.\n\nPicture: 
+ https://enragedantelope.github.io/Zeitgeist365/cards/09-11.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#09-11
+END:VEVENT
+BEGIN:VEVENT
+UID:09-12@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240912
+DTEND;VALUE=DATE:20240913
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Tron: Greetings\, Programs!
+DESCRIPTION:“Greetings\, programs!”\nTron\, Steven Lisberger (1982)\n
+ It's National Video Games Day. Inside every cabinet there's a little guy
+  in glowing armor doing his best.\n\nPicture: https://enragedantelope.gi
+ thub.io/Zeitgeist365/cards/09-12.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#09-12
+END:VEVENT
+BEGIN:VEVENT
+UID:09-13@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240913
+DTEND;VALUE=DATE:20240914
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Space: 1999: Breakaway
+DESCRIPTION:Space: 1999\, Breakaway (1975)\nOn September 13\, 1999\, nucl
+ ear waste blew the Moon clean out of Earth's orbit. You probably remembe
+ r where you were.\n\nPicture: https://enragedantelope.github.io/Zeitgeis
+ t365/cards/09-13.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#09-13
+END:VEVENT
+BEGIN:VEVENT
+UID:09-14@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240914
+DTEND;VALUE=DATE:20240915
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Golden Girls: Picture It: Miami\, 1985
+DESCRIPTION:“Picture it. Sicily\, 1922.”\nThe Golden Girls\, Pilot (1
+ 985)\nThe Golden Girls premiered September 14\, 1985. Thank you for bein
+ g a friend.\n\nPicture: https://enragedantelope.github.io/Zeitgeist365/c
+ ards/09-14.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#09-14
+END:VEVENT
+BEGIN:VEVENT
+UID:09-15@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240915
+DTEND;VALUE=DATE:20240916
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Lost in Space: Danger\, Will Robinson!
+DESCRIPTION:“Danger\, Will Robinson.”\nLost in Space\, Netflix (2018)
+ \nThe original Lost in Space launched September 15\, 1965\, with a trip 
+ scheduled for 1997. This is the 2018 reboot. The robot got scarier. The 
+ traffic didn't improve.\n\nPicture: https://enragedantelope.github.io/Ze
+ itgeist365/cards/09-15.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#09-15
+END:VEVENT
+BEGIN:VEVENT
+UID:09-16@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240916
+DTEND;VALUE=DATE:20240917
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Columbo: Just One More Thing...
+DESCRIPTION:“Just one more thing...”\nColumbo\, Peter Falk as Lieuten
+ ant Columbo\nPeter Falk was born September 16\, 1927. My wife\, she love
+ s this calendar. Oh\, and sir?\n\nPicture: https://enragedantelope.githu
+ b.io/Zeitgeist365/cards/09-16.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#09-16
+END:VEVENT
+BEGIN:VEVENT
+UID:09-17@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240917
+DTEND;VALUE=DATE:20240918
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Simpsons: Who Shot Mr. Burns?
+DESCRIPTION:“The one who shot me was... M-Maggie Simpson!”\nThe Simps
+ ons\, Who Shot Mr. Burns? Part Two (1995)\nThe answer came September 17\
+ , 1995\, after a whole summer of waiting. It was the baby.\n\nPicture: h
+ ttps://enragedantelope.github.io/Zeitgeist365/cards/09-17.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#09-17
+END:VEVENT
+BEGIN:VEVENT
+UID:09-18@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240918
+DTEND;VALUE=DATE:20240919
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Bob's Burgers: Burger of the Day
+DESCRIPTION:Bob's Burgers\, Fox (2011-)\nIt's National Cheeseburger Day. 
+ Today's special is the "One Fish\, Two Fish\, Red Fish\, Hamburger."\n\n
+ Picture: https://enragedantelope.github.io/Zeitgeist365/cards/09-18.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#09-18
+END:VEVENT
+BEGIN:VEVENT
+UID:09-19@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240919
+DTEND;VALUE=DATE:20240920
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Simpsons: Yar!
+DESCRIPTION:“Captain McAllister\, isn't it a fact that you're not a rea
+ l captain? / Aye.”\nThe Simpsons\, Captain Horatio McCallister\nIt's I
+ nternational Talk Like a Pirate Day. Yar\, I'm not attractive.\n\nPictur
+ e: https://enragedantelope.github.io/Zeitgeist365/cards/09-19.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#09-19
+END:VEVENT
+BEGIN:VEVENT
+UID:09-20@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240920
+DTEND;VALUE=DATE:20240921
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Firefly: Take Me Out to the Black
+DESCRIPTION:“Big damn heroes\, sir. / Ain't we just.”\nFirefly\, The 
+ Train Job (2002)\nFirefly premiered September 20\, 2002\, out of order\,
+  on a Friday. We aim to misbehave. We're still mad.\n\nPicture: https://
+ enragedantelope.github.io/Zeitgeist365/cards/09-20.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#09-20
+END:VEVENT
+BEGIN:VEVENT
+UID:09-21@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240921
+DTEND;VALUE=DATE:20240922
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Star Wars: Andor: No Jedi Required
+DESCRIPTION:Star Wars: Andor\, Kassa (2022)\nAndor premiered September 21
+ \, 2022. It has no Jedi and no Skywalkers\, and it still has the best sp
+ eeches in the galaxy.\n\nPicture: https://enragedantelope.github.io/Zeit
+ geist365/cards/09-21.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#09-21
+END:VEVENT
+BEGIN:VEVENT
+UID:09-22@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240922
+DTEND;VALUE=DATE:20240923
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Lord of the Rings: Hobbit Day
+DESCRIPTION:“I don't know half of you half as well as I should like\, a
+ nd I like less than half of you half as well as you deserve.”\nThe Lor
+ d of the Rings\, The Fellowship of the Ring (2001)\nSeptember 22 is Bilb
+ o and Frodo's shared birthday. Hobbits give presents on theirs\, so pay 
+ up.\n\nPicture: https://enragedantelope.github.io/Zeitgeist365/cards/09-
+ 22.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#09-22
+END:VEVENT
+BEGIN:VEVENT
+UID:09-23@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240923
+DTEND;VALUE=DATE:20240924
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Seinfeld: But I Don't Want to Be a Pirate!
+DESCRIPTION:“But I don't want to be a pirate!”\nSeinfeld\, The Puffy 
+ Shirt (1993)\nFirst aired September 23\, 1993. The shirt is now in the S
+ mithsonian.\n\nPicture: https://enragedantelope.github.io/Zeitgeist365/c
+ ards/09-23.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#09-23
+END:VEVENT
+BEGIN:VEVENT
+UID:09-24@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240924
+DTEND;VALUE=DATE:20240925
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Labyrinth: You Remind Me of the Babe
+DESCRIPTION:“You remind me of the babe. / What babe? / The babe with th
+ e power.”\nLabyrinth\, Jim Henson (1986)\nJim Henson was born Septembe
+ r 24\, 1936. What power? The power of voodoo.\n\nPicture: https://enrage
+ dantelope.github.io/Zeitgeist365/cards/09-24.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#09-24
+END:VEVENT
+BEGIN:VEVENT
+UID:09-25@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240925
+DTEND;VALUE=DATE:20240926
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Star Wars: Luke Skywalker\, Jedi Knight
+DESCRIPTION:“I am a Jedi\, like my father before me.”\nStar Wars\, Re
+ turn of the Jedi (1983)\nMark Hamill was born September 25\, 1951. He wa
+ s also the definitive Joker\, which is just showing off.\n\nPicture: htt
+ ps://enragedantelope.github.io/Zeitgeist365/cards/09-25.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#09-25
+END:VEVENT
+BEGIN:VEVENT
+UID:09-26@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240926
+DTEND;VALUE=DATE:20240927
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Terminator 2: Judgment Day: Sarah Connor Day
+DESCRIPTION:“No fate but what we make.”\nTerminator 2: Judgment Day\,
+  James Cameron (1991)\nLinda Hamilton was born September 26\, 1956. On t
+ his date in 1983\, Soviet officer Stanislav Petrov decided a missile ala
+ rm was false\, and Judgment Day was postponed.\n\nPicture: https://enrag
+ edantelope.github.io/Zeitgeist365/cards/09-26.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#09-26
+END:VEVENT
+BEGIN:VEVENT
+UID:09-27@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240927
+DTEND;VALUE=DATE:20240928
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Total Recall: Get Your Ass to Mars
+DESCRIPTION:“Get your ass to Mars!”\nTotal Recall\, Paul Verhoeven (1
+ 990)\nIt's World Tourism Day. Rekall can do it wholesale.\n\nPicture: ht
+ tps://enragedantelope.github.io/Zeitgeist365/cards/09-27.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#09-27
+END:VEVENT
+BEGIN:VEVENT
+UID:09-28@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240928
+DTEND;VALUE=DATE:20240929
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Star Trek: The Next Generation: Encounter at Farpoint
+DESCRIPTION:“Let's see what's out there. Engage.”\nStar Trek: The Nex
+ t Generation\, Encounter at Farpoint (1987)\nThe Next Generation premier
+ ed September 28\, 1987. Skirts were optional\, for everybody.\n\nPicture
+ : https://enragedantelope.github.io/Zeitgeist365/cards/09-28.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#09-28
+END:VEVENT
+BEGIN:VEVENT
+UID:09-29@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240929
+DTEND;VALUE=DATE:20240930
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Twin Peaks: Damn Good Joe
+DESCRIPTION:“Damn good joe.”\nTwin Peaks\, The Return\, Part 5 (2017)
+ \nIt's National Coffee Day. Take it black as midnight on a moonless nigh
+ t. Check the percolator for fish.\n\nPicture: https://enragedantelope.gi
+ thub.io/Zeitgeist365/cards/09-29.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#09-29
+END:VEVENT
+BEGIN:VEVENT
+UID:09-30@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20240930
+DTEND;VALUE=DATE:20241001
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Flintstones: Yabba Dabba Doo!
+DESCRIPTION:“Yabba dabba doo!”\nThe Flintstones\, ABC (1960-1966)\nTh
+ e Flintstones premiered September 30\, 1960\, the first animated sitcom 
+ in prime time. Springfield says thanks.\n\nPicture: https://enragedantel
+ ope.github.io/Zeitgeist365/cards/09-30.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#09-30
+END:VEVENT
+BEGIN:VEVENT
+UID:10-01@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20241001
+DTEND;VALUE=DATE:20241002
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Willy Wonka & the Chocolate Factory: The Golden Ticket
+DESCRIPTION:Willy Wonka & the Chocolate Factory\, Mel Stuart (1971)\nRead
+  the ticket: Wonka wants you at the gates on the first day of October at
+  ten o'clock in the morning. Bring one family member. Touch nothing.\n\n
+ Picture: https://enragedantelope.github.io/Zeitgeist365/cards/10-01.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#10-01
+END:VEVENT
+BEGIN:VEVENT
+UID:10-02@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20241002
+DTEND;VALUE=DATE:20241003
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Knight Rider: Name Your Car Day
+DESCRIPTION:“I am the voice of the Knight Industries Two Thousand.”\n
+ Knight Rider\, K.I.T.T. the Cat (1983)\nIt's National Name Your Car Day.
+  Your Corolla deserves a voice by William Daniels.\n\nPicture: https://e
+ nragedantelope.github.io/Zeitgeist365/cards/10-02.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#10-02
+END:VEVENT
+BEGIN:VEVENT
+UID:10-03@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20241003
+DTEND;VALUE=DATE:20241004
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Quantum Leap: It's October 3rd
+DESCRIPTION:“Oh\, boy.”\nQuantum Leap\, Shock Theater (1991)\nOn Octo
+ ber 3\, 1954\, Sam leaped into a psychiatric hospital. Fifty years later
+  Aaron Samuels asked Cady Heron what day it was. It's October 3rd.\n\nPi
+ cture: https://enragedantelope.github.io/Zeitgeist365/cards/10-03.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#10-03
+END:VEVENT
+BEGIN:VEVENT
+UID:10-04@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20241004
+DTEND;VALUE=DATE:20241005
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Star Trek: Enterprise: Sputnik Day
+DESCRIPTION:Star Trek: Enterprise\, Carbon Creek (2002)\nSputnik launched
+  October 4\, 1957. According to T'Pol\, some Vulcans came by for a look\
+ , crashed in Pennsylvania\, and got jobs.\n\nPicture: https://enragedant
+ elope.github.io/Zeitgeist365/cards/10-04.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#10-04
+END:VEVENT
+BEGIN:VEVENT
+UID:10-05@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20241005
+DTEND;VALUE=DATE:20241006
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Monty Python's Flying Circus: And Now for Something Completely Di
+ fferent
+DESCRIPTION:“And now for something completely different.”\nMonty Pyth
+ on's Flying Circus\, BBC (1969-1974)\nFlying Circus first aired October 
+ 5\, 1969. Nobody expected it.\n\nPicture: https://enragedantelope.github
+ .io/Zeitgeist365/cards/10-05.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#10-05
+END:VEVENT
+BEGIN:VEVENT
+UID:10-06@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20241006
+DTEND;VALUE=DATE:20241007
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Batman: The Animated Series: Mad Hatter Day
+DESCRIPTION:Batman: The Animated Series\, Mad as a Hatter (1992)\nThe car
+ d in the Hatter's hat reads 10/6. Gotham's Jervis Tetch takes the bit mu
+ ch too far.\n\nPicture: https://enragedantelope.github.io/Zeitgeist365/c
+ ards/10-06.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#10-06
+END:VEVENT
+BEGIN:VEVENT
+UID:10-07@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20241007
+DTEND;VALUE=DATE:20241008
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Simpsons: Sideshow Bob vs. Rakes
+DESCRIPTION:The Simpsons\, Cape Feare (1993)\nFirst aired October 7\, 199
+ 3. The episode ran short\, so he stepped on nine rakes. Ugh-ugh-ugh-ugh.
+ \n\nPicture: https://enragedantelope.github.io/Zeitgeist365/cards/10-07.
+ jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#10-07
+END:VEVENT
+BEGIN:VEVENT
+UID:10-08@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20241008
+DTEND;VALUE=DATE:20241009
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Ghostbusters: There Is No Dana\, Only Zuul
+DESCRIPTION:“There is no Dana. There is only Zuul.”\nGhostbusters\, I
+ van Reitman (1984)\nSigourney Weaver was born October 8\, 1949. She is t
+ he Gatekeeper.\n\nPicture: https://enragedantelope.github.io/Zeitgeist36
+ 5/cards/10-08.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#10-08
+END:VEVENT
+BEGIN:VEVENT
+UID:10-09@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20241009
+DTEND;VALUE=DATE:20241010
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:SpongeBob SquarePants: Happy Leif Erikson Day!
+DESCRIPTION:“Hey everybody\, it's Leif Erikson Day! Hinga dinga durgen!
+ ”\nSpongeBob SquarePants\, Bubble Buddy (2000)\nIt's a real U.S. obser
+ vance\, proclaimed every October 9. You didn't learn that in school. You
+  learned it in Bikini Bottom.\n\nPicture: https://enragedantelope.github
+ .io/Zeitgeist365/cards/10-09.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#10-09
+END:VEVENT
+BEGIN:VEVENT
+UID:10-10@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20241010
+DTEND;VALUE=DATE:20241011
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Ed Wood: Greetings\, My Friend
+DESCRIPTION:Ed Wood\, Tim Burton (1994)\nEdward D. Wood Jr. was born Octo
+ ber 10\, 1924. We are all interested in the future\, for that is where y
+ ou and I are going to spend the rest of our lives.\n\nPicture: https://e
+ nragedantelope.github.io/Zeitgeist365/cards/10-10.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#10-10
+END:VEVENT
+BEGIN:VEVENT
+UID:10-11@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20241011
+DTEND;VALUE=DATE:20241012
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Twilight Zone: There's Something on the Wing!
+DESCRIPTION:“There's a man out there!”\nThe Twilight Zone\, Nightmare
+  at 20\,000 Feet (1963)\nFirst aired October 11\, 1963\, starring Willia
+ m Shatner and one very committed gremlin. Keep the shade down.\n\nPictur
+ e: https://enragedantelope.github.io/Zeitgeist365/cards/10-11.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#10-11
+END:VEVENT
+BEGIN:VEVENT
+UID:10-12@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20241012
+DTEND;VALUE=DATE:20241013
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Simpsons: Tomacco
+DESCRIPTION:“"Tomacco"? That's pretty clever\, Dad. I mean\, for a prod
+ uct that's evil and deadly.”\nThe Simpsons\, E-I-E-I-(Annoyed Grunt) (
+ 1999)\nIt's National Farmer's Day. Tastes like grandma. I want more.\n\n
+ Picture: https://enragedantelope.github.io/Zeitgeist365/cards/10-12.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#10-12
+END:VEVENT
+BEGIN:VEVENT
+UID:10-13@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20241013
+DTEND;VALUE=DATE:20241014
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Community: The Darkest Timeline
+DESCRIPTION:“You are creating six different timelines.”\nCommunity\, 
+ Remedial Chaos Theory (2011)\nFirst aired October 13\, 2011. If anything
+  went wrong today\, you know which timeline you're in. Put on the felt g
+ oatee.\n\nPicture: https://enragedantelope.github.io/Zeitgeist365/cards/
+ 10-13.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#10-13
+END:VEVENT
+BEGIN:VEVENT
+UID:10-14@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20241014
+DTEND;VALUE=DATE:20241015
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Simpsons: Mmm... Forbidden Donut
+DESCRIPTION:“Mmm... forbidden doughnut.”\nThe Simpsons\, Treehouse of
+  Horror IV (1993)\nIt's National Dessert Day. Worth a soul\, easily.\n\n
+ Picture: https://enragedantelope.github.io/Zeitgeist365/cards/10-14.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#10-14
+END:VEVENT
+BEGIN:VEVENT
+UID:10-15@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20241015
+DTEND;VALUE=DATE:20241016
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:I Love Lucy: Speed It Up!
+DESCRIPTION:“Speed it up a little!”\nI Love Lucy\, CBS (1951-1957)\nI
+  Love Lucy premiered October 15\, 1951. Lucille Ball's studio\, Desilu\,
+  later bankrolled Star Trek\, so thank her for Spock.\n\nPicture: https:
+ //enragedantelope.github.io/Zeitgeist365/cards/10-15.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#10-15
+END:VEVENT
+BEGIN:VEVENT
+UID:10-16@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20241016
+DTEND;VALUE=DATE:20241017
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Simpsons: Release the Hounds
+DESCRIPTION:“Release the hounds.”\nThe Simpsons\, Dog of Death (1992)
+ \nIt's Boss's Day. Get yours a card. Leave it at the gate and run.\n\nPi
+ cture: https://enragedantelope.github.io/Zeitgeist365/cards/10-16.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#10-16
+END:VEVENT
+BEGIN:VEVENT
+UID:10-17@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20241017
+DTEND;VALUE=DATE:20241018
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Futurama: October 17th at 1:54 p.m.
+DESCRIPTION:“It was October 17th at 1:54 p.m.”\nFuturama\, Crimes of 
+ the Hot (2002)\nBe precise. History demands it.\n\nPicture: https://enra
+ gedantelope.github.io/Zeitgeist365/cards/10-17.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#10-17
+END:VEVENT
+BEGIN:VEVENT
+UID:10-18@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20241018
+DTEND;VALUE=DATE:20241019
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Back to the Future: Your Cousin Marvin Berry
+DESCRIPTION:“Chuck! It's Marvin. Your cousin\, Marvin Berry! You know t
+ hat new sound you're looking for?”\nBack to the Future\, Robert Zemeck
+ is (1985)\nChuck Berry was born October 18\, 1926. Your kids are gonna l
+ ove it.\n\nPicture: https://enragedantelope.github.io/Zeitgeist365/cards
+ /10-18.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#10-18
+END:VEVENT
+BEGIN:VEVENT
+UID:10-19@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20241019
+DTEND;VALUE=DATE:20241020
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Quantum Leap: Animal Frat
+DESCRIPTION:“Oh\, boy.”\nQuantum Leap\, Animal Frat (1990)\nSam leape
+ d into a fraternity brother on October 19\, 1967. The laundry alone was 
+ a tragedy.\n\nPicture: https://enragedantelope.github.io/Zeitgeist365/ca
+ rds/10-19.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#10-19
+END:VEVENT
+BEGIN:VEVENT
+UID:10-20@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20241020
+DTEND;VALUE=DATE:20241021
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Dracula: Children of the Night
+DESCRIPTION:“Listen to them. Children of the night. What music they mak
+ e!”\nDracula\, Tod Browning (1931)\nBela Lugosi was born October 20\, 
+ 1882. He never drinks... wine.\n\nPicture: https://enragedantelope.githu
+ b.io/Zeitgeist365/cards/10-20.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#10-20
+END:VEVENT
+BEGIN:VEVENT
+UID:10-21@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20241021
+DTEND;VALUE=DATE:20241022
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Back to the Future Part II: Back to the Future Day
+DESCRIPTION:“The future! Unbelievable!”\nBack to the Future Part II\,
+  Robert Zemeckis (1989)\nDoc\, Marty and Jennifer arrive in Hill Valley 
+ at 4:29 p.m. on Wednesday\, October 21\, 2015. Still waiting on the hove
+ rboard.\n\nPicture: https://enragedantelope.github.io/Zeitgeist365/cards
+ /10-21.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#10-21
+END:VEVENT
+BEGIN:VEVENT
+UID:10-22@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20241022
+DTEND;VALUE=DATE:20241023
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Jurassic Park: Life\, Uh\, Finds a Way
+DESCRIPTION:“Life\, uh... finds a way.”\nJurassic Park\, Steven Spiel
+ berg (1993)\nJeff Goldblum was born October 22\, 1952. Recline according
+ ly.\n\nPicture: https://enragedantelope.github.io/Zeitgeist365/cards/10-
+ 22.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#10-22
+END:VEVENT
+BEGIN:VEVENT
+UID:10-23@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20241023
+DTEND;VALUE=DATE:20241024
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Breaking Bad: Yeah\, Science!
+DESCRIPTION:“Yeah\, Mr. White! Yeah\, science!”\nBreaking Bad\, A No-
+ Rough-Stuff-Type Deal (2008)\nIt's Mole Day\, 6:02 on 10/23\, for Avogad
+ ro's 6.02 × 10²³. Respect the chemistry.\n\nPicture: https://enrageda
+ ntelope.github.io/Zeitgeist365/cards/10-23.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#10-23
+END:VEVENT
+BEGIN:VEVENT
+UID:10-24@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20241024
+DTEND;VALUE=DATE:20241025
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Simpsons: Model UN Day
+DESCRIPTION:“Do you kids want to be like the real UN\, or do you just w
+ ant to squabble and waste time?”\nThe Simpsons\, Das Bus (1998)\nThe U
+ nited Nations was founded October 24\, 1945. Point of order!\n\nPicture:
+  https://enragedantelope.github.io/Zeitgeist365/cards/10-24.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#10-24
+END:VEVENT
+BEGIN:VEVENT
+UID:10-25@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20241025
+DTEND;VALUE=DATE:20241026
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Simpsons: The First Treehouse
+DESCRIPTION:The Simpsons\, Treehouse of Horror (1990)\nThe first Treehous
+ e of Horror aired October 25\, 1990. Blow the dust off the title. Keep b
+ lowing.\n\nPicture: https://enragedantelope.github.io/Zeitgeist365/cards
+ /10-25.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#10-25
+END:VEVENT
+BEGIN:VEVENT
+UID:10-26@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20241026
+DTEND;VALUE=DATE:20241027
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Back to the Future: Twin Pines Mall\, 1:15 a.m.
+DESCRIPTION:“When this baby hits 88 miles per hour\, you're gonna see s
+ ome serious s***.”\nBack to the Future\, Robert Zemeckis (1985)\nThe D
+ eLorean's first time-travel test: October 26\, 1985\, in a mall parking 
+ lot. Good dog\, Einstein.\n\nPicture: https://enragedantelope.github.io/
+ Zeitgeist365/cards/10-26.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#10-26
+END:VEVENT
+BEGIN:VEVENT
+UID:10-27@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20241027
+DTEND;VALUE=DATE:20241028
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Monty Python and the Holy Grail: 'Tis But a Scratch
+DESCRIPTION:“'Tis but a scratch. / A scratch? Your arm's off!”\nMonty
+  Python and the Holy Grail\, Terry Gilliam & Terry Jones (1975)\nJohn Cl
+ eese was born October 27\, 1939. We'll call it a draw.\n\nPicture: https
+ ://enragedantelope.github.io/Zeitgeist365/cards/10-27.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#10-27
+END:VEVENT
+BEGIN:VEVENT
+UID:10-28@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20241028
+DTEND;VALUE=DATE:20241029
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Simpsons: Buy Him Out\, Boys!
+DESCRIPTION:“Buy him out\, boys!”\nThe Simpsons\, Das Bus (1998)\nBil
+ l Gates was born October 28\, 1955. He didn't get rich by writing a lot 
+ of checks.\n\nPicture: https://enragedantelope.github.io/Zeitgeist365/ca
+ rds/10-28.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#10-28
+END:VEVENT
+BEGIN:VEVENT
+UID:10-29@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20241029
+DTEND;VALUE=DATE:20241030
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Stranger Things: Talking Through the Christmas Lights
+DESCRIPTION:“R-U-N”\nStranger Things\, Winona Ryder as Joyce Byers\nW
+ inona Ryder was born October 29\, 1971. Your wallpaper needs an alphabet
+ .\n\nPicture: https://enragedantelope.github.io/Zeitgeist365/cards/10-29
+ .jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#10-29
+END:VEVENT
+BEGIN:VEVENT
+UID:10-30@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20241030
+DTEND;VALUE=DATE:20241031
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Simpsons: No TV and No Beer
+DESCRIPTION:“No TV and no beer make Homer something something. / Go cra
+ zy? / Don't mind if I do!”\nThe Simpsons\, Treehouse of Horror V (1994
+ )\n"The Shinning" aired October 30\, 1994. Don't mind if I do!\n\nPictur
+ e: https://enragedantelope.github.io/Zeitgeist365/cards/10-30.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#10-30
+END:VEVENT
+BEGIN:VEVENT
+UID:10-31@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20241031
+DTEND;VALUE=DATE:20241101
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Twin Peaks: Above a Convenience Store
+DESCRIPTION:“Garmonbozia.”\nTwin Peaks\, Fire Walk with Me (1992)\nFr
+ ank Silva (BOB\, in denim) and Michael J. Anderson (the Man from Another
+  Place\, in red) were BOTH born on Halloween. They have been meeting abo
+ ut you.\n\nPicture: https://enragedantelope.github.io/Zeitgeist365/cards
+ /10-31.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#10-31
+END:VEVENT
+BEGIN:VEVENT
+UID:11-01@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20241101
+DTEND;VALUE=DATE:20241102
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Simpsons: Level Five Vegan
+DESCRIPTION:“I'm a level five vegan. I won't eat anything that casts a 
+ shadow.”\nThe Simpsons\, Lisa the Tree Hugger (2000)\nIt's World Vegan
+  Day. Pocket-mulch?\n\nPicture: https://enragedantelope.github.io/Zeitge
+ ist365/cards/11-01.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#11-01
+END:VEVENT
+BEGIN:VEVENT
+UID:11-02@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20241102
+DTEND;VALUE=DATE:20241103
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Seinfeld: No Soup for You!
+DESCRIPTION:“No soup for you!”\nSeinfeld\, The Soup Nazi (1995)\nFirs
+ t aired November 2\, 1995. Have your money ready\, step to the extreme l
+ eft\, do not compliment the bread.\n\nPicture: https://enragedantelope.g
+ ithub.io/Zeitgeist365/cards/11-02.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#11-02
+END:VEVENT
+BEGIN:VEVENT
+UID:11-03@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20241103
+DTEND;VALUE=DATE:20241104
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Godzilla: Godzilla Day
+DESCRIPTION:“Gojira...”\nGodzilla\, Ishirō Honda (1954)\nGodzilla su
+ rfaced in Japanese theaters on November 3\, 1954. Tokyo has been rebuild
+ ing ever since.\n\nPicture: https://enragedantelope.github.io/Zeitgeist3
+ 65/cards/11-03.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#11-03
+END:VEVENT
+BEGIN:VEVENT
+UID:11-04@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20241104
+DTEND;VALUE=DATE:20241105
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Futurama: Remember Me!
+DESCRIPTION:“Remember me!”\nFuturama\, A Pharaoh to Remember (2002)\n
+ Howard Carter's team found King Tut's tomb on November 4\, 1922. Bender 
+ wants a bigger one.\n\nPicture: https://enragedantelope.github.io/Zeitge
+ ist365/cards/11-04.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#11-04
+END:VEVENT
+BEGIN:VEVENT
+UID:11-05@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20241105
+DTEND;VALUE=DATE:20241106
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:V for Vendetta: Remember\, Remember
+DESCRIPTION:“Remember\, remember\, the fifth of November\, the gunpowde
+ r treason and plot.”\nV for Vendetta\, James McTeigue (2005)\nIt's Guy
+  Fawkes Night. Also the day in 1955 Doc Brown slipped off his toilet and
+  invented time travel.\n\nPicture: https://enragedantelope.github.io/Zei
+ tgeist365/cards/11-05.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#11-05
+END:VEVENT
+BEGIN:VEVENT
+UID:11-06@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20241106
+DTEND;VALUE=DATE:20241107
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Buffy the Vampire Slayer: Once More\, with Feeling
+DESCRIPTION:Buffy the Vampire Slayer\, Once More\, with Feeling (2001)\nT
+ he musical episode aired November 6\, 2001. It could be bunnies!\n\nPict
+ ure: https://enragedantelope.github.io/Zeitgeist365/cards/11-06.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#11-06
+END:VEVENT
+BEGIN:VEVENT
+UID:11-07@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20241107
+DTEND;VALUE=DATE:20241108
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Simpsons: In Rod We Trust
+DESCRIPTION:“Hey\, what is that? / It's an inanimate carbon rod!”\nTh
+ e Simpsons\, Deep Space Homer (1994)\nMarie Curie\, who discovered two r
+ adioactive elements\, was born November 7\, 1867. Here's Springfield's g
+ reatest scientific hero.\n\nPicture: https://enragedantelope.github.io/Z
+ eitgeist365/cards/11-07.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#11-07
+END:VEVENT
+BEGIN:VEVENT
+UID:11-08@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20241108
+DTEND;VALUE=DATE:20241109
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Simpsons: X-Ray Day
+DESCRIPTION:“Mr. Simpson\, I'm afraid you have a crayon lodged in your 
+ brain.”\nThe Simpsons\, HOMR (2001)\nWilhelm Röntgen discovered X-ray
+ s on November 8\, 1895. In 2001 they finally explained Homer.\n\nPicture
+ : https://enragedantelope.github.io/Zeitgeist365/cards/11-08.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#11-08
+END:VEVENT
+BEGIN:VEVENT
+UID:11-09@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20241109
+DTEND;VALUE=DATE:20241110
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Contact: They Should Have Sent a Poet
+DESCRIPTION:“They should have sent a poet.”\nContact\, Robert Zemecki
+ s (1997)\nCarl Sagan was born November 9\, 1934. We are all star stuff. 
+ Some of us are also snacks.\n\nPicture: https://enragedantelope.github.i
+ o/Zeitgeist365/cards/11-09.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#11-09
+END:VEVENT
+BEGIN:VEVENT
+UID:11-10@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20241110
+DTEND;VALUE=DATE:20241111
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Twin Peaks: It Is Happening Again
+DESCRIPTION:“It is happening again.”\nTwin Peaks\, Lonely Souls (1990
+ )\nLaura Palmer's killer was finally revealed on November 10\, 1990. We 
+ won't say who\, but don't use the good mirror.\n\nPicture: https://enrag
+ edantelope.github.io/Zeitgeist365/cards/11-10.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#11-10
+END:VEVENT
+BEGIN:VEVENT
+UID:11-11@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20241111
+DTEND;VALUE=DATE:20241112
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Stranger Things: Eleven Day
+DESCRIPTION:“Friends don't lie.”\nStranger Things\, Chapter Five: Dig
+  Dug (2017)\n11/11 belongs to Eleven. Leave out an Eggo. (It's also Nige
+ l Tufnel Day\, which is one louder\, isn't it?)\n\nPicture: https://enra
+ gedantelope.github.io/Zeitgeist365/cards/11-11.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#11-11
+END:VEVENT
+BEGIN:VEVENT
+UID:11-12@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20241112
+DTEND;VALUE=DATE:20241113
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Back to the Future: 1.21 Gigawatts!
+DESCRIPTION:“1.21 gigawatts!”\nBack to the Future\, Robert Zemeckis (
+ 1985)\nLightning strikes the Hill Valley clock tower at 10:04 p.m. on No
+ vember 12\, 1955. Save the clock tower!\n\nPicture: https://enragedantel
+ ope.github.io/Zeitgeist365/cards/11-12.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#11-12
+END:VEVENT
+BEGIN:VEVENT
+UID:11-13@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20241113
+DTEND;VALUE=DATE:20241114
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Simpsons: That's Unpossible!
+DESCRIPTION:“Me fail English? That's unpossible!”\nThe Simpsons\, Lis
+ a on Ice (1994)\nFirst aired November 13\, 1994. Ralph\, you have our fu
+ ll support.\n\nPicture: https://enragedantelope.github.io/Zeitgeist365/c
+ ards/11-13.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#11-13
+END:VEVENT
+BEGIN:VEVENT
+UID:11-14@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20241114
+DTEND;VALUE=DATE:20241115
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Futurama: Slurm Day
+DESCRIPTION:Futurama\, Fry and the Slurm Factory (1999)\nFirst aired Nove
+ mber 14\, 1999. It's highly addictive. Whimmy wham wham wozzle!\n\nPictu
+ re: https://enragedantelope.github.io/Zeitgeist365/cards/11-14.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#11-14
+END:VEVENT
+BEGIN:VEVENT
+UID:11-15@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20241115
+DTEND;VALUE=DATE:20241116
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Indiana Jones: Nuke the Fridge Day
+DESCRIPTION:Indiana Jones\, Kingdom of the Crystal Skull (2008)\nIt's Cle
+ an Out Your Refrigerator Day. Make room. You may need to climb in.\n\nPi
+ cture: https://enragedantelope.github.io/Zeitgeist365/cards/11-15.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#11-15
+END:VEVENT
+BEGIN:VEVENT
+UID:11-16@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20241116
+DTEND;VALUE=DATE:20241117
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Batman: Waugh\, Waugh\, Waugh!
+DESCRIPTION:“Waugh\, waugh\, waugh!”\nBatman\, Burgess Meredith as th
+ e Penguin\nBurgess Meredith was born November 16\, 1907. Smoking\, he sa
+ ys\, made him quack.\n\nPicture: https://enragedantelope.github.io/Zeitg
+ eist365/cards/11-16.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#11-16
+END:VEVENT
+BEGIN:VEVENT
+UID:11-17@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20241117
+DTEND;VALUE=DATE:20241118
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Star Wars: The Mandalorian: Happy Life Day!
+DESCRIPTION:Star Wars: The Mandalorian\, Chapter 1 (2019)\nThe Star Wars 
+ Holiday Special aired exactly once\, on November 17\, 1978\, and George 
+ Lucas tried to wish it away. Then the first episode of The Mandalorian n
+ ame-dropped Life Day. Wookiees win.\n\nPicture: https://enragedantelope.
+ github.io/Zeitgeist365/cards/11-17.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#11-17
+END:VEVENT
+BEGIN:VEVENT
+UID:11-18@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20241118
+DTEND;VALUE=DATE:20241119
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Simpsons: Steamboat Itchy
+DESCRIPTION:“Steamboat Itchy”\nThe Simpsons\, Itchy & Scratchy: The M
+ ovie (1992)\nSteamboat Willie premiered November 18\, 1928. This one hol
+ ds up better.\n\nPicture: https://enragedantelope.github.io/Zeitgeist365
+ /cards/11-18.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#11-18
+END:VEVENT
+BEGIN:VEVENT
+UID:11-19@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20241119
+DTEND;VALUE=DATE:20241120
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Simpsons: Call Mr. Plow
+DESCRIPTION:“Call Mr. Plow\, that's my name. That name again is Mr. Plo
+ w.”\nThe Simpsons\, Mr. Plow (1992)\nFirst aired November 19\, 1992. T
+ he jacket is real suede.\n\nPicture: https://enragedantelope.github.io/Z
+ eitgeist365/cards/11-19.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#11-19
+END:VEVENT
+BEGIN:VEVENT
+UID:11-20@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20241120
+DTEND;VALUE=DATE:20241121
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Twilight Zone: Time Enough at Last
+DESCRIPTION:“That's not fair. That's not fair at all.”\nThe Twilight 
+ Zone\, Time Enough at Last (1959)\nFirst aired November 20\, 1959. Buy a
+  second pair of glasses.\n\nPicture: https://enragedantelope.github.io/Z
+ eitgeist365/cards/11-20.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#11-20
+END:VEVENT
+BEGIN:VEVENT
+UID:11-21@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20241121
+DTEND;VALUE=DATE:20241122
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Simpsons: Television's Warm Glowing Warming Glow
+DESCRIPTION:“Come\, family. Sit in the snow with Daddy and let us all b
+ ask in television's warm\, glowing\, warming glow.”\nThe Simpsons\, Tr
+ eehouse of Horror V (1994)\nIt's the UN's World Television Day. Teacher.
+  Mother. Secret lover.\n\nPicture: https://enragedantelope.github.io/Zei
+ tgeist365/cards/11-21.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#11-21
+END:VEVENT
+BEGIN:VEVENT
+UID:11-22@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20241122
+DTEND;VALUE=DATE:20241123
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Toy Story 4: You Are a Toy!
+DESCRIPTION:Toy Story 4\, Josh Cooley (2019)\nThe first Toy Story opened 
+ November 22\, 1995: the first feature made entirely on computers. Four m
+ ovies in\, still not a flying toy.\n\nPicture: https://enragedantelope.g
+ ithub.io/Zeitgeist365/cards/11-22.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#11-22
+END:VEVENT
+BEGIN:VEVENT
+UID:11-23@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20241123
+DTEND;VALUE=DATE:20241124
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Doctor Who: An Unearthly Child
+DESCRIPTION:Doctor Who\, The first serial\, part three (1963)\nDoctor Who
+  first aired November 23\, 1963. It's also Fibonacci Day (1\, 1\, 2\, 3)
+ \, which the Doctor would enjoy.\n\nPicture: https://enragedantelope.git
+ hub.io/Zeitgeist365/cards/11-23.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#11-23
+END:VEVENT
+BEGIN:VEVENT
+UID:11-24@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20241124
+DTEND;VALUE=DATE:20241125
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Twin Peaks: D.B. Cooper Day
+DESCRIPTION:Twin Peaks\, Special Agent Dale Bartholomew Cooper\nOn Novemb
+ er 24\, 1971\, "D.B. Cooper" jumped out of a 727 over Washington with $2
+ 00\,000. Note the initials of Twin Peaks' favorite FBI man.\n\nPicture: 
+ https://enragedantelope.github.io/Zeitgeist365/cards/11-24.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#11-24
+END:VEVENT
+BEGIN:VEVENT
+UID:11-25@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20241125
+DTEND;VALUE=DATE:20241126
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Quantum Leap: The Leap Home
+DESCRIPTION:Quantum Leap\, The Leap Home (1990)\nOn November 25\, 1969\, 
+ Sam leaped into himself: sixteen years old\, home on the farm\, with Tha
+ nksgiving coming up and everyone he lost at the table.\n\nPicture: https
+ ://enragedantelope.github.io/Zeitgeist365/cards/11-25.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#11-25
+END:VEVENT
+BEGIN:VEVENT
+UID:11-26@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20241126
+DTEND;VALUE=DATE:20241127
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Casablanca: Here's Looking at You
+DESCRIPTION:“Here's looking at you\, kid.”\nCasablanca\, Michael Curt
+ iz (1942)\nCasablanca premiered in New York on November 26\, 1942. Nobod
+ y in it says "Play it again\, Sam."\n\nPicture: https://enragedantelope.
+ github.io/Zeitgeist365/cards/11-26.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#11-26
+END:VEVENT
+BEGIN:VEVENT
+UID:11-27@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20241127
+DTEND;VALUE=DATE:20241128
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Star Wars: The Mandalorian: Grogu!
+DESCRIPTION:“Grogu and I can feel each other's thoughts.”\nStar Wars:
+  The Mandalorian\, The Jedi (2020)\nOn November 27\, 2020\, Baby Yoda go
+ t a name. He tilted his head\, and so did everybody at home.\n\nPicture:
+  https://enragedantelope.github.io/Zeitgeist365/cards/11-27.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#11-27
+END:VEVENT
+BEGIN:VEVENT
+UID:11-28@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20241128
+DTEND;VALUE=DATE:20241129
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Martian: Red Planet Day
+DESCRIPTION:“In the face of overwhelming odds\, I'm left with only one 
+ option: I'm gonna have to science the s*** out of this.”\nThe Martian\
+ , Ridley Scott (2015)\nNASA launched Mariner 4\, the first craft to phot
+ ograph Mars up close\, on November 28\, 1964. Pack potatoes.\n\nPicture:
+  https://enragedantelope.github.io/Zeitgeist365/cards/11-28.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#11-28
+END:VEVENT
+BEGIN:VEVENT
+UID:11-29@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20241129
+DTEND;VALUE=DATE:20241130
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Star Trek: The Next Generation: 285\,000 Enterprises
+DESCRIPTION:“Captain\, we're receiving two hundred eighty-five thousand
+  hails.”\nStar Trek: The Next Generation\, Parallels (1993)\nFirst air
+ ed November 29\, 1993. Worf just wanted a quiet birthday. He got every p
+ ossible one.\n\nPicture: https://enragedantelope.github.io/Zeitgeist365/
+ cards/11-29.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#11-29
+END:VEVENT
+BEGIN:VEVENT
+UID:11-30@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20241130
+DTEND;VALUE=DATE:20241201
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Hackers: Hack the Planet!
+DESCRIPTION:“Hack the planet!”\nHackers\, Iain Softley (1995)\nIt's C
+ omputer Security Day. Your password is still "love\," "secret\," "sex" o
+ r "god."\n\nPicture: https://enragedantelope.github.io/Zeitgeist365/card
+ s/11-30.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#11-30
+END:VEVENT
+BEGIN:VEVENT
+UID:12-01@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20241201
+DTEND;VALUE=DATE:20241202
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Simpsons: Can I Borrow a Feeling?
+DESCRIPTION:The Simpsons\, A Milhouse Divided (1996)\nFirst aired Decembe
+ r 1\, 1996. I sleep in a racing car. Do you?\n\nPicture: https://enraged
+ antelope.github.io/Zeitgeist365/cards/12-01.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#12-01
+END:VEVENT
+BEGIN:VEVENT
+UID:12-02@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20241202
+DTEND;VALUE=DATE:20241203
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Futurama: Lucy Liubot
+DESCRIPTION:“I love you as much as a man can love a computerized image 
+ of a gorgeous celebrity\, which\, it turns out\, is a lot.”\nFuturama\
+ , I Dated a Robot (2001)\nLucy Liu was born December 2\, 1968. Don't dat
+ e robots!\n\nPicture: https://enragedantelope.github.io/Zeitgeist365/car
+ ds/12-02.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#12-02
+END:VEVENT
+BEGIN:VEVENT
+UID:12-03@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20241203
+DTEND;VALUE=DATE:20241204
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Simpsons: Can't Sleep\, Clown Will Eat Me
+DESCRIPTION:“Can't sleep. Clown will eat me. Can't sleep. Clown will ea
+ t me.”\nThe Simpsons\, Lisa's First Word (1992)\nFirst aired December 
+ 3\, 1992. If you should die before you wake...\n\nPicture: https://enrag
+ edantelope.github.io/Zeitgeist365/cards/12-03.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#12-03
+END:VEVENT
+BEGIN:VEVENT
+UID:12-04@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20241204
+DTEND;VALUE=DATE:20241205
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Big Lebowski: The Dude Abides
+DESCRIPTION:“That rug really tied the room together.”\nThe Big Lebows
+ ki\, Joel & Ethan Coen (1998)\nJeff Bridges was born December 4\, 1949. 
+ Yeah\, well\, you know\, that's just\, like\, your calendar\, man.\n\nPi
+ cture: https://enragedantelope.github.io/Zeitgeist365/cards/12-04.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#12-04
+END:VEVENT
+BEGIN:VEVENT
+UID:12-05@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20241205
+DTEND;VALUE=DATE:20241206
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Simpsons: The Land of Chocolate
+DESCRIPTION:“Mmm... the Land of Chocolate!”\nThe Simpsons\, Burns Ver
+ kaufen der Kraftwerk (1991)\nFirst aired December 5\, 1991. Half price\,
+  too.\n\nPicture: https://enragedantelope.github.io/Zeitgeist365/cards/1
+ 2-05.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#12-05
+END:VEVENT
+BEGIN:VEVENT
+UID:12-06@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20241206
+DTEND;VALUE=DATE:20241207
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Simpsons: King of the World!
+DESCRIPTION:“I'm king of the world!”\nThe Simpsons\, Bart the Daredev
+ il (1990)\nHomer jumped Springfield Gorge on December 6\, 1990. He's sti
+ ll hitting rocks on the way down.\n\nPicture: https://enragedantelope.gi
+ thub.io/Zeitgeist365/cards/12-06.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#12-06
+END:VEVENT
+BEGIN:VEVENT
+UID:12-07@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20241207
+DTEND;VALUE=DATE:20241208
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Simpsons: I Am Not a Crackpot
+DESCRIPTION:“Dear Mr. President: There are too many states nowadays. Pl
+ ease eliminate three. I am not a crackpot.”\nThe Simpsons\, Abe Simpso
+ n\, correspondent\nIt's Letter Writing Day. Start with something you fee
+ l strongly about.\n\nPicture: https://enragedantelope.github.io/Zeitgeis
+ t365/cards/12-07.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#12-07
+END:VEVENT
+BEGIN:VEVENT
+UID:12-08@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20241208
+DTEND;VALUE=DATE:20241209
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Futurama: Pretend to Be a Time Traveler Day
+DESCRIPTION:Futurama\, The Late Philip J. Fry (2010)\nWalk up to a strang
+ er\, ask what year it is\, and when they answer\, whisper "Then there's 
+ still time."\n\nPicture: https://enragedantelope.github.io/Zeitgeist365/
+ cards/12-08.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#12-08
+END:VEVENT
+BEGIN:VEVENT
+UID:12-09@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20241209
+DTEND;VALUE=DATE:20241210
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Being John Malkovich: Malkovich Malkovich
+DESCRIPTION:“Malkovich Malkovich Malkovich. Malkovich?”\nBeing John M
+ alkovich\, Spike Jonze (1999)\nJohn Malkovich was born December 9\, 1953
+ . Malkovich.\n\nPicture: https://enragedantelope.github.io/Zeitgeist365/
+ cards/12-09.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#12-09
+END:VEVENT
+BEGIN:VEVENT
+UID:12-10@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20241210
+DTEND;VALUE=DATE:20241211
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Simpsons: The Five Richest Kings of Europe
+DESCRIPTION:“I predict that within 100 years computers will be twice as
+  powerful\, 10\,000 times larger\, and so expensive that only the five r
+ ichest kings of Europe will own them.”\nThe Simpsons\, Much Apu About 
+ Nothing (1996)\nAda Lovelace\, the first computer programmer\, was born 
+ December 10\, 1815. Professor Frink carries on the work\, glavin.\n\nPic
+ ture: https://enragedantelope.github.io/Zeitgeist365/cards/12-10.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#12-10
+END:VEVENT
+BEGIN:VEVENT
+UID:12-11@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20241211
+DTEND;VALUE=DATE:20241212
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Twin Peaks: Look at Those Trees
+DESCRIPTION:Twin Peaks\, Snoqualmie\, Washington\, as Twin Peaks\nIt's In
+ ternational Mountain Day. It's also the day in 2022 we lost Angelo Badal
+ amenti. Press play on "Falling" and look at some trees.\n\nPicture: http
+ s://enragedantelope.github.io/Zeitgeist365/cards/12-11.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#12-11
+END:VEVENT
+BEGIN:VEVENT
+UID:12-12@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20241212
+DTEND;VALUE=DATE:20241213
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Rocketeer: The Rocketeer
+DESCRIPTION:The Rocketeer\, Joe Johnston (1991)\nJennifer Connelly was bo
+ rn December 12\, 1970. She beat the Labyrinth at fifteen\, so a boyfrien
+ d with a jetpack was no trouble.\n\nPicture: https://enragedantelope.git
+ hub.io/Zeitgeist365/cards/12-12.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#12-12
+END:VEVENT
+BEGIN:VEVENT
+UID:12-13@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20241213
+DTEND;VALUE=DATE:20241214
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Fargo: Kinda Funny Lookin'
+DESCRIPTION:“He was kinda funny lookin'. / In what way? / Just in a gen
+ eral kind of way.”\nFargo\, Joel & Ethan Coen (1996)\nSteve Buscemi wa
+ s born December 13\, 1957. He's not that funny lookin'. More than most p
+ eople\, even.\n\nPicture: https://enragedantelope.github.io/Zeitgeist365
+ /cards/12-13.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#12-13
+END:VEVENT
+BEGIN:VEVENT
+UID:12-14@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20241214
+DTEND;VALUE=DATE:20241215
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Thing: Outpost 31
+DESCRIPTION:“Why don't we just wait here for a little while. See what h
+ appens.”\nThe Thing\, John Carpenter (1982)\nRoald Amundsen reached th
+ e South Pole on December 14\, 1911. MacReady had a worse time down there
+ .\n\nPicture: https://enragedantelope.github.io/Zeitgeist365/cards/12-14
+ .jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#12-14
+END:VEVENT
+BEGIN:VEVENT
+UID:12-15@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20241215
+DTEND;VALUE=DATE:20241216
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Simpsons: Cat Herders Day
+DESCRIPTION:The Simpsons\, Eleanor Abernathy\, M.D.\, J.D.\nFor everyone 
+ whose job feels like herding cats. She has found that throwing them work
+ s too.\n\nPicture: https://enragedantelope.github.io/Zeitgeist365/cards/
+ 12-15.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#12-15
+END:VEVENT
+BEGIN:VEVENT
+UID:12-16@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20241216
+DTEND;VALUE=DATE:20241217
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Blade Runner 2049: Do Androids Dream?
+DESCRIPTION:“You've never seen a miracle.”\nBlade Runner 2049\, Denis
+  Villeneuve (2017)\nPhilip K. Dick was born December 16\, 1928. He'd hav
+ e a few questions about your electric sheep.\n\nPicture: https://enraged
+ antelope.github.io/Zeitgeist365/cards/12-16.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#12-16
+END:VEVENT
+BEGIN:VEVENT
+UID:12-17@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20241217
+DTEND;VALUE=DATE:20241218
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Simpsons: Simpsons Roasting on an Open Fire
+DESCRIPTION:The Simpsons\, Simpsons Roasting on an Open Fire (1989)\nThe 
+ Simpsons premiered December 17\, 1989. Santa's Little Helper came in las
+ t and won everything.\n\nPicture: https://enragedantelope.github.io/Zeit
+ geist365/cards/12-17.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#12-17
+END:VEVENT
+BEGIN:VEVENT
+UID:12-18@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20241218
+DTEND;VALUE=DATE:20241219
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:E.T. the Extra-Terrestrial: E.T. Phone Home
+DESCRIPTION:“E.T. phone home.”\nE.T. the Extra-Terrestrial\, Steven S
+ pielberg (1982)\nSteven Spielberg was born December 18\, 1946. Reese's P
+ ieces all around.\n\nPicture: https://enragedantelope.github.io/Zeitgeis
+ t365/cards/12-18.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#12-18
+END:VEVENT
+BEGIN:VEVENT
+UID:12-19@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20241219
+DTEND;VALUE=DATE:20241220
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Lord of the Rings: You Shall Not Pass!
+DESCRIPTION:“You shall not pass!”\nThe Lord of the Rings\, The Fellow
+ ship of the Ring (2001)\nThe Fellowship of the Ring opened December 19\,
+  2001. Fly\, you fools!\n\nPicture: https://enragedantelope.github.io/Ze
+ itgeist365/cards/12-19.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#12-19
+END:VEVENT
+BEGIN:VEVENT
+UID:12-20@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20241220
+DTEND;VALUE=DATE:20241221
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:It's a Wonderful Life: Richest Man in Town
+DESCRIPTION:“Every time a bell rings\, an angel gets his wings.”\nIt'
+ s a Wonderful Life\, Frank Capra (1946)\nIt's a Wonderful Life premiered
+  December 20\, 1946\, and lost money. No man is a failure who has friend
+ s.\n\nPicture: https://enragedantelope.github.io/Zeitgeist365/cards/12-2
+ 0.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#12-20
+END:VEVENT
+BEGIN:VEVENT
+UID:12-21@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20241221
+DTEND;VALUE=DATE:20241222
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Eraserhead: In Heaven\, Everything Is Fine
+DESCRIPTION:Eraserhead\, David Lynch (1977)\nJack Nance was born December
+  21\, 1943. He kept that haircut for years while Lynch finished the film
+ \, then went fishing in Twin Peaks.\n\nPicture: https://enragedantelope.
+ github.io/Zeitgeist365/cards/12-21.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#12-21
+END:VEVENT
+BEGIN:VEVENT
+UID:12-22@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20241222
+DTEND;VALUE=DATE:20241223
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Gremlins: Three Simple Rules
+DESCRIPTION:“Never feed him after midnight.”\nGremlins\, Joe Dante (1
+ 984)\nThree days to Christmas. If your last-minute gift came from a myst
+ erious little shop\, read the instructions.\n\nPicture: https://enrageda
+ ntelope.github.io/Zeitgeist365/cards/12-22.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#12-22
+END:VEVENT
+BEGIN:VEVENT
+UID:12-23@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20241223
+DTEND;VALUE=DATE:20241224
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Seinfeld: Festivus
+DESCRIPTION:“I got a lot of problems with you people\, and now you're g
+ onna hear about it!”\nSeinfeld\, The Strike (1997)\nA Festivus for the
+  rest of us. Aluminum pole\, Airing of Grievances\, Feats of Strength. S
+ erenity now.\n\nPicture: https://enragedantelope.github.io/Zeitgeist365/
+ cards/12-23.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#12-23
+END:VEVENT
+BEGIN:VEVENT
+UID:12-24@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20241224
+DTEND;VALUE=DATE:20241225
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Die Hard: Now I Have a Machine Gun
+DESCRIPTION:“Come out to the coast\, we'll get together\, have a few la
+ ughs...”\nDie Hard\, John McTiernan (1988)\nJohn McClane crashed the N
+ akatomi Christmas party on December 24. It's a Christmas movie. We will 
+ not be taking questions.\n\nPicture: https://enragedantelope.github.io/Z
+ eitgeist365/cards/12-24.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#12-24
+END:VEVENT
+BEGIN:VEVENT
+UID:12-25@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20241225
+DTEND;VALUE=DATE:20241226
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Nightmare Before Christmas: What's This?
+DESCRIPTION:“What's this? What's this? There's color everywhere!”\nTh
+ e Nightmare Before Christmas\, Henry Selick (1993)\nMerry Christmas! If 
+ your gift has teeth\, it came from Jack.\n\nPicture: https://enragedante
+ lope.github.io/Zeitgeist365/cards/12-25.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#12-25
+END:VEVENT
+BEGIN:VEVENT
+UID:12-26@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20241226
+DTEND;VALUE=DATE:20241227
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Simpsons: Boxing Day
+DESCRIPTION:The Simpsons\, The Homer They Fall (1996)\nHappy Boxing Day. 
+ We know it isn't about boxing. Homer doesn't.\n\nPicture: https://enrage
+ dantelope.github.io/Zeitgeist365/cards/12-26.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#12-26
+END:VEVENT
+BEGIN:VEVENT
+UID:12-27@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20241227
+DTEND;VALUE=DATE:20241228
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Star Wars: Always\, Princess
+DESCRIPTION:“I love you. / I know.”\nStar Wars\, The Empire Strikes B
+ ack (1980)\nCarrie Fisher died on this day in 2016. At her own request: 
+ she drowned in moonlight\, strangled by her own bra.\n\nPicture: https:/
+ /enragedantelope.github.io/Zeitgeist365/cards/12-27.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#12-27
+END:VEVENT
+BEGIN:VEVENT
+UID:12-28@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20241228
+DTEND;VALUE=DATE:20241229
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:The Simpsons: Excelsior!
+DESCRIPTION:The Simpsons\, I Am Furious (Yellow) (2002)\nStan Lee was bor
+ n December 28\, 1922. He really can turn into the Hulk. He did it once.\
+ n\nPicture: https://enragedantelope.github.io/Zeitgeist365/cards/12-28.j
+ pg
+URL:https://enragedantelope.github.io/Zeitgeist365/#12-28
+END:VEVENT
+BEGIN:VEVENT
+UID:12-29@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20241229
+DTEND;VALUE=DATE:20241230
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Star Trek: The Trouble with Tribbles
+DESCRIPTION:Star Trek\, The Trouble with Tribbles (1967)\nFirst aired Dec
+ ember 29\, 1967. Kirk plus 1\,771\,561 tribbles. That's assuming one tri
+ bble\, multiplying with an average litter of ten.\n\nPicture: https://en
+ ragedantelope.github.io/Zeitgeist365/cards/12-29.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#12-29
+END:VEVENT
+BEGIN:VEVENT
+UID:12-30@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20241230
+DTEND;VALUE=DATE:20241231
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Twin Peaks: Shovel Your Way Out
+DESCRIPTION:“Shovel your way out of the s*** and into the truth!”\nTw
+ in Peaks\, Russ Tamblyn as Dr. Lawrence Jacoby\nRuss Tamblyn was born De
+ cember 30\, 1934. Two coats\, guaranteed. $29.99 plus shipping.\n\nPictu
+ re: https://enragedantelope.github.io/Zeitgeist365/cards/12-30.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#12-30
+END:VEVENT
+BEGIN:VEVENT
+UID:12-31@zeitgeist365
+DTSTAMP:20240101T000000Z
+DTSTART;VALUE=DATE:20241231
+DTEND;VALUE=DATE:20250101
+RRULE:FREQ=YEARLY
+TRANSP:TRANSPARENT
+SUMMARY:Futurama: December 31\, 2999
+DESCRIPTION:“Yup. It's December 31\, 2999.”\nFuturama\, Space Pilot 3
+ 000 (1999)\nHappy New Year! Stay away from the cryogenic tubes. Three...
+  two... one...\n\nPicture: https://enragedantelope.github.io/Zeitgeist36
+ 5/cards/12-31.jpg
+URL:https://enragedantelope.github.io/Zeitgeist365/#12-31
+END:VEVENT
+END:VCALENDAR

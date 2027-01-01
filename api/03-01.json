@@ -1,0 +1,43 @@
+{
+ "date": "03-01",
+ "day": "March 1",
+ "channel": 61,
+ "options": [
+  {
+   "id": "03-01",
+   "title": "When Pigs Fly",
+   "quote": "I'll donate a million dollars to the local orphanage... when pigs fly.",
+   "show": "The Simpsons",
+   "where": "Lisa the Vegetarian (1995)",
+   "why": "It's National Pig Day. Win friends with salad if you must.",
+   "kind": "holiday",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/03-01.webp",
+   "width": 960,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/03-01.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/03-01.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/03-01.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#03-01",
+   "credit": "Frinkiac",
+   "creditUrl": "https://frinkiac.com/caption/S07E05/931514"
+  },
+  {
+   "id": "03-01-2",
+   "title": "This Is the Way (Back)",
+   "quote": "",
+   "show": "Star Wars: The Mandalorian",
+   "where": "S3E1 · The Apostate · 2023",
+   "why": "Season three landed today. Grogu now rides in a custom starfighter seat and grabs things he shouldn't.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/03-01-2.webp",
+   "width": 1280,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/03-01-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/03-01-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/03-01-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#03-01-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

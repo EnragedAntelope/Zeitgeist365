@@ -1,0 +1,43 @@
+{
+ "date": "05-10",
+ "day": "May 10",
+ "channel": 131,
+ "options": [
+  {
+   "id": "05-10",
+   "title": "Whacking Day",
+   "quote": "Every May 10th, local residents gather to drive snakes into the center of town and whack them to snake heaven.",
+   "show": "The Simpsons",
+   "where": "Whacking Day (1993)",
+   "why": "Springfield's proudest and dumbest tradition. Be kind to the snakes. Play them some Barry White.",
+   "kind": "said",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/05-10.webp",
+   "width": 960,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/05-10.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/05-10.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/05-10.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#05-10",
+   "credit": "Frinkiac",
+   "creditUrl": "https://frinkiac.com/caption/S04E20/423506"
+  },
+  {
+   "id": "05-10-2",
+   "title": "Audrey's Waiting",
+   "quote": "",
+   "show": "Twin Peaks",
+   "where": "S1E6 · Cooper's Dreams · 1990",
+   "why": "Dale Cooper comes back to his room and finds he isn't alone. He handles it with a speech about secrets, and room service.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/05-10-2.webp",
+   "width": 1280,
+   "height": 960,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/05-10-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/05-10-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/05-10-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#05-10-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

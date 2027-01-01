@@ -1,0 +1,43 @@
+{
+ "date": "03-10",
+ "day": "March 10",
+ "channel": 70,
+ "options": [
+  {
+   "id": "03-10",
+   "title": "MAR10 Day",
+   "quote": "",
+   "show": "The Super Mario Bros. Super Show!",
+   "where": "Captain Lou Albano as Mario (1989)",
+   "why": "Squint and \"Mar 10\" says Mario. Hitch up your pants, grab your brother, and do the Mario.",
+   "kind": "holiday",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/03-10.webp",
+   "width": 500,
+   "height": 352,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/03-10.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/03-10.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/03-10.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#03-10",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  },
+  {
+   "id": "03-10-2",
+   "title": "Welcome to the Hellmouth",
+   "quote": "",
+   "show": "Buffy the Vampire Slayer",
+   "where": "S1E1 · Welcome to the Hellmouth · 1997",
+   "why": "Sunnydale High opened its doors today. Nice library. Terrible location.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/03-10-2.webp",
+   "width": 1280,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/03-10-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/03-10-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/03-10-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#03-10-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

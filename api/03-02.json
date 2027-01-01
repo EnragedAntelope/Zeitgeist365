@@ -1,0 +1,43 @@
+{
+ "date": "03-02",
+ "day": "March 2",
+ "channel": 62,
+ "options": [
+  {
+   "id": "03-02",
+   "title": "4 8 15 16 23 42",
+   "quote": "4... 8... 15... 16... 23... 42",
+   "show": "Lost",
+   "where": "S1E18 · Numbers · 2005",
+   "why": "Hurley's lottery numbers turned up on the hatch today. Please do not play them. People did, for years.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/03-02.webp",
+   "width": 450,
+   "height": 300,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/03-02.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/03-02.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/03-02.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#03-02",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  },
+  {
+   "id": "03-02-2",
+   "title": "It's a Cookbook!",
+   "quote": "It's a cookbook!",
+   "show": "The Twilight Zone",
+   "where": "To Serve Man (1962)",
+   "why": "First aired March 2, 1962. Always read past the title.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/03-02-2.webp",
+   "width": 245,
+   "height": 165,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/03-02-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/03-02-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/03-02-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#03-02-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

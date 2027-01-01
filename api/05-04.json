@@ -1,0 +1,61 @@
+{
+ "date": "05-04",
+ "day": "May 4",
+ "channel": 125,
+ "options": [
+  {
+   "id": "05-04",
+   "title": "May the Fourth Be With You",
+   "quote": "The Force will be with you. Always.",
+   "show": "Star Wars",
+   "where": "A New Hope (1977)",
+   "why": "The high holy day. You don't need this explained. You're wearing the shirt.",
+   "kind": "holiday",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/05-04.webp",
+   "width": 1280,
+   "height": 544,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/05-04.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/05-04.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/05-04.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#05-04",
+   "credit": "FilmGrab",
+   "creditUrl": "https://film-grab.com/2014/07/21/star-wars/"
+  },
+  {
+   "id": "05-04-2",
+   "title": "Grimey Day",
+   "quote": "I live in a single room above a bowling alley, and below another bowling alley.",
+   "show": "The Simpsons",
+   "where": "S8E23 · Homer's Enemy · 1997",
+   "why": "Frank Grimes worked hard every day of his life. Then he met Homer. Or \"Grimey,\" as he liked to be called.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/05-04-2.webp",
+   "width": 510,
+   "height": 384,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/05-04-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/05-04-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/05-04-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#05-04-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  },
+  {
+   "id": "05-04-3",
+   "title": "Victory and Death",
+   "quote": "",
+   "show": "Star Wars: The Clone Wars",
+   "where": "S7E12 · Victory and Death · 2020",
+   "why": "The Clone Wars ended on Star Wars Day, with helmets in the snow. Twelve years after it started as the silly one.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/05-04-3.webp",
+   "width": 1280,
+   "height": 503,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/05-04-3.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/05-04-3.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/05-04-3.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#05-04-3",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

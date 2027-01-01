@@ -1,0 +1,25 @@
+{
+ "date": "04-01",
+ "day": "April 1",
+ "channel": 92,
+ "options": [
+  {
+   "id": "04-01",
+   "title": "April Fools",
+   "quote": "April Fool!",
+   "show": "The Simpsons",
+   "where": "So It's Come to This: A Simpsons Clip Show (1993)",
+   "why": "Bart put a beer can in a paint shaker. Homer put himself in a coma. First aired April 1, 1993.",
+   "kind": "said",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/04-01.webp",
+   "width": 960,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/04-01.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/04-01.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/04-01.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#04-01",
+   "credit": "Frinkiac",
+   "creditUrl": "https://frinkiac.com/caption/S04E18/317150"
+  }
+ ]
+}

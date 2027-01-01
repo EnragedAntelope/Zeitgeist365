@@ -1,0 +1,43 @@
+{
+ "date": "10-07",
+ "day": "October 7",
+ "channel": 281,
+ "options": [
+  {
+   "id": "10-07",
+   "title": "Sideshow Bob vs. Rakes",
+   "quote": "",
+   "show": "The Simpsons",
+   "where": "Cape Feare (1993)",
+   "why": "First aired October 7, 1993. The episode ran short, so he stepped on nine rakes. Ugh-ugh-ugh-ugh.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/10-07.webp",
+   "width": 960,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/10-07.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/10-07.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/10-07.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#10-07",
+   "credit": "Frinkiac",
+   "creditUrl": "https://frinkiac.com/caption/S05E02/919627"
+  },
+  {
+   "id": "10-07-2",
+   "title": "Moops",
+   "quote": "The correct answer is \"The Moops.\"",
+   "show": "Seinfeld",
+   "where": "S4E7 · The Bubble Boy · 1992",
+   "why": "The Bubble Boy will not accept the Trivial Pursuit card. He's right, it's the Moors. The card says Moops.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/10-07-2.webp",
+   "width": 1280,
+   "height": 738,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/10-07-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/10-07-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/10-07-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#10-07-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

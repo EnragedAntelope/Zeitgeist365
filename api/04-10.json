@@ -1,0 +1,43 @@
+{
+ "date": "04-10",
+ "day": "April 10",
+ "channel": 101,
+ "options": [
+  {
+   "id": "04-10",
+   "title": "National Siblings Day",
+   "quote": "",
+   "show": "Star Wars",
+   "where": "The Empire Strikes Back (1980)",
+   "why": "Hug your brother or sister today. Just a hug.",
+   "kind": "holiday",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/04-10.webp",
+   "width": 1280,
+   "height": 544,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/04-10.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/04-10.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/04-10.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#04-10",
+   "credit": "FilmGrab",
+   "creditUrl": "https://film-grab.com/2014/07/21/the-empire-strikes-back/"
+  },
+  {
+   "id": "04-10-2",
+   "title": "Dinner Party",
+   "quote": "Snip snap! Snip snap! Snip snap!",
+   "show": "The Office",
+   "where": "S4E13 · Dinner Party · 2008",
+   "why": "Three hours in, the osso buco is not ready, and Jan has put on Hunter's CD. That one night, you made everything all right.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/04-10-2.webp",
+   "width": 400,
+   "height": 225,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/04-10-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/04-10-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/04-10-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#04-10-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

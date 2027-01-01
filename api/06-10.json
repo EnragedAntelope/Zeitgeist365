@@ -1,0 +1,43 @@
+{
+ "date": "06-10",
+ "day": "June 10",
+ "channel": 162,
+ "options": [
+  {
+   "id": "06-10",
+   "title": "How's Annie?",
+   "quote": "How's Annie? How's Annie? How's Annie?",
+   "show": "Twin Peaks",
+   "where": "Beyond Life and Death (1991)",
+   "why": "The Season 2 finale aired June 10, 1991, and then we waited 26 years. Buy extra toothpaste.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/06-10.webp",
+   "width": 1280,
+   "height": 960,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/06-10.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/06-10.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/06-10.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#06-10",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  },
+  {
+   "id": "06-10-2",
+   "title": "The After Hours",
+   "quote": "",
+   "show": "The Twilight Zone",
+   "where": "S1E34 · The After Hours · 1960",
+   "why": "Marsha goes to buy a gold thimble on the ninth floor of a store that has no ninth floor. Nice mannequins, though. Familiar.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/06-10-2.webp",
+   "width": 450,
+   "height": 310,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/06-10-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/06-10-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/06-10-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#06-10-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

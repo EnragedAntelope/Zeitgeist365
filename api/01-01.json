@@ -1,0 +1,43 @@
+{
+ "date": "01-01",
+ "day": "January 1",
+ "channel": 1,
+ "options": [
+  {
+   "id": "01-01",
+   "title": "Tax Season Opens",
+   "quote": "Ooh, January 1. Better get going on those taxes, Neddy!",
+   "show": "The Simpsons",
+   "where": "The Trouble with Trillions (1998)",
+   "why": "Ned Flanders files before the fireworks are over. You have until April. Ned has until breakfast.",
+   "kind": "said",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/01-01.webp",
+   "width": 1079,
+   "height": 810,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/01-01.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/01-01.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/01-01.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#01-01",
+   "credit": "Four Finger Discount",
+   "creditUrl": ""
+  },
+  {
+   "id": "01-01-2",
+   "title": "New Year, Same Neutral Zone",
+   "quote": "",
+   "show": "Star Trek: The Next Generation",
+   "where": "S3E10 · The Defector · 1990",
+   "why": "A Romulan defector swears war is coming. Data takes him to the holodeck to cheer him up, and it goes about as well as your resolutions.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/01-01-2.webp",
+   "width": 1280,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/01-01-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/01-01-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/01-01-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#01-01-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

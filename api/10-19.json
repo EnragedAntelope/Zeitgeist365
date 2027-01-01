@@ -1,0 +1,43 @@
+{
+ "date": "10-19",
+ "day": "October 19",
+ "channel": 293,
+ "options": [
+  {
+   "id": "10-19",
+   "title": "Animal Frat",
+   "quote": "Oh, boy.",
+   "show": "Quantum Leap",
+   "where": "Animal Frat (1990)",
+   "why": "Sam leaped into a fraternity brother on October 19, 1967. The laundry alone was a tragedy.",
+   "kind": "canon",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/10-19.webp",
+   "width": 1280,
+   "height": 960,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/10-19.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/10-19.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/10-19.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#10-19",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  },
+  {
+   "id": "10-19-2",
+   "title": "Lisa's Sax",
+   "quote": "",
+   "show": "The Simpsons",
+   "where": "S9E3 · Lisa's Sax · 1997",
+   "why": "The story of how Lisa got her saxophone: a heatwave, $200 and a choice between music and an air conditioner.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/10-19-2.webp",
+   "width": 510,
+   "height": 384,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/10-19-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/10-19-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/10-19-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#10-19-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

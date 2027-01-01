@@ -1,0 +1,43 @@
+{
+ "date": "02-15",
+ "day": "February 15",
+ "channel": 46,
+ "options": [
+  {
+   "id": "02-15",
+   "title": "Matt Groening Day",
+   "quote": "",
+   "show": "The Simpsons",
+   "where": "The Simpsons 138th Episode Spectacular (1995)",
+   "why": "Matt Groening was born February 15, 1954. This is how the show chose to portray him.",
+   "kind": "born",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/02-15.webp",
+   "width": 960,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/02-15.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/02-15.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/02-15.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#02-15",
+   "credit": "Frinkiac",
+   "creditUrl": "https://frinkiac.com/caption/S07E10/146146"
+  },
+  {
+   "id": "02-15-2",
+   "title": "You're Dead, Jean-Luc",
+   "quote": "Welcome to the afterlife, Jean-Luc. You're dead.",
+   "show": "Star Trek: The Next Generation",
+   "where": "S6E15 · Tapestry · 1993",
+   "why": "Q shows Picard what life looks like if you play it safe. He chooses the stabbing.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/02-15-2.webp",
+   "width": 1280,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/02-15-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/02-15-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/02-15-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#02-15-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

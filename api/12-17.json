@@ -1,0 +1,43 @@
+{
+ "date": "12-17",
+ "day": "December 17",
+ "channel": 352,
+ "options": [
+  {
+   "id": "12-17",
+   "title": "Simpsons Roasting on an Open Fire",
+   "quote": "",
+   "show": "The Simpsons",
+   "where": "Simpsons Roasting on an Open Fire (1989)",
+   "why": "The Simpsons premiered December 17, 1989. Santa's Little Helper came in last and won everything.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/12-17.webp",
+   "width": 960,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/12-17.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/12-17.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/12-17.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#12-17",
+   "credit": "Frinkiac",
+   "creditUrl": "https://frinkiac.com/caption/S01E01/1311060"
+  },
+  {
+   "id": "12-17-2",
+   "title": "Marge Be Not Proud",
+   "quote": "Capisce?",
+   "show": "The Simpsons",
+   "where": "S7E11 · Marge Be Not Proud · 1995",
+   "why": "Bart gets caught stealing Bonestorm. He makes it right with one photo, and you are allowed to cry at a store portrait.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/12-17-2.webp",
+   "width": 510,
+   "height": 384,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/12-17-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/12-17-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/12-17-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#12-17-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

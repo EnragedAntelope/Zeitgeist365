@@ -1,0 +1,25 @@
+{
+ "date": "09-25",
+ "day": "September 25",
+ "channel": 269,
+ "options": [
+  {
+   "id": "09-25",
+   "title": "Luke Skywalker, Jedi Knight",
+   "quote": "I am a Jedi, like my father before me.",
+   "show": "Star Wars",
+   "where": "Return of the Jedi (1983)",
+   "why": "Mark Hamill was born September 25, 1951. He was also the definitive Joker, which is just showing off.",
+   "kind": "born",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/09-25.webp",
+   "width": 1280,
+   "height": 544,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/09-25.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/09-25.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/09-25.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#09-25",
+   "credit": "FilmGrab",
+   "creditUrl": "https://film-grab.com/2014/07/22/return-of-the-jedi/"
+  }
+ ]
+}

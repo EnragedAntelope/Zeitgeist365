@@ -1,0 +1,43 @@
+{
+ "date": "01-06",
+ "day": "January 6",
+ "channel": 6,
+ "options": [
+  {
+   "id": "01-06",
+   "title": "Happy Birthday, Sherlock",
+   "quote": "Elementary, my dear Data.",
+   "show": "Star Trek: The Next Generation",
+   "where": "Elementary, Dear Data (1988)",
+   "why": "By long-standing fan consensus, Sherlock Holmes was born January 6, 1854. Data brought the pipe.",
+   "kind": "canon",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/01-06.webp",
+   "width": 1280,
+   "height": 721,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/01-06.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/01-06.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/01-06.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#01-06",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  },
+  {
+   "id": "01-06-2",
+   "title": "Neighborhood Watch Night",
+   "quote": "Oh, people can come up with statistics to prove anything, Kent. Forfty percent of all people know that.",
+   "show": "The Simpsons",
+   "where": "S5E11 · Homer the Vigilante · 1994",
+   "why": "The Springfield Cat Burglar struck on this night. So did Homer, mostly at innocent people.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/01-06-2.webp",
+   "width": 510,
+   "height": 384,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/01-06-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/01-06-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/01-06-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#01-06-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

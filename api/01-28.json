@@ -1,0 +1,43 @@
+{
+ "date": "01-28",
+ "day": "January 28",
+ "channel": 28,
+ "options": [
+  {
+   "id": "01-28",
+   "title": "International LEGO Day",
+   "quote": "",
+   "show": "The Simpsons",
+   "where": "Brick Like Me (2014)",
+   "why": "The LEGO brick was patented at 1:58 p.m. on January 28, 1958. Springfield has never been so easy to step on.",
+   "kind": "holiday",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/01-28.webp",
+   "width": 1280,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/01-28.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/01-28.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/01-28.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#01-28",
+   "credit": "Frinkiac",
+   "creditUrl": "https://frinkiac.com/caption/S25E20/342175"
+  },
+  {
+   "id": "01-28-2",
+   "title": "Why You Little",
+   "quote": "",
+   "show": "The Simpsons",
+   "where": "S1E4 · There's No Disgrace Like Home · 1990",
+   "why": "The Simpsons go to Dr. Marvin Monroe for family therapy with electric shocks. They get double their money back, and the town's lights dim.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/01-28-2.webp",
+   "width": 1280,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/01-28-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/01-28-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/01-28-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#01-28-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

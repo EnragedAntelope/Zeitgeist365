@@ -1,0 +1,25 @@
+{
+ "date": "06-12",
+ "day": "June 12",
+ "channel": 164,
+ "options": [
+  {
+   "id": "06-12",
+   "title": "Raiders Day",
+   "quote": "Throw me the idol, I'll throw you the whip!",
+   "show": "Raiders of the Lost Ark",
+   "where": "Steven Spielberg (1981)",
+   "why": "Raiders of the Lost Ark opened June 12, 1981. It belongs in a museum, and so does this.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/06-12.webp",
+   "width": 1245,
+   "height": 544,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/06-12.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/06-12.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/06-12.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#06-12",
+   "credit": "FilmGrab",
+   "creditUrl": "https://film-grab.com/2014/04/07/raiders-of-the-lost-ark/"
+  }
+ ]
+}

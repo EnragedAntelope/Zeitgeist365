@@ -1,0 +1,43 @@
+{
+ "date": "04-12",
+ "day": "April 12",
+ "channel": 103,
+ "options": [
+  {
+   "id": "04-12",
+   "title": "Yuri's Night",
+   "quote": "Careful! They're ruffled!",
+   "show": "The Simpsons",
+   "where": "Deep Space Homer (1994)",
+   "why": "Yuri Gagarin became the first human in space on April 12, 1961. Homer became the first to eat chips there.",
+   "kind": "holiday",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/04-12.webp",
+   "width": 960,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/04-12.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/04-12.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/04-12.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#04-12",
+   "credit": "Frinkiac",
+   "creditUrl": "https://frinkiac.com/caption/S05E15/925883"
+  },
+  {
+   "id": "04-12-2",
+   "title": "Diane, I'm Hanging Upside Down",
+   "quote": "",
+   "show": "Twin Peaks",
+   "where": "S1E2 · Traces to Nowhere · 1990",
+   "why": "Cooper's morning routine at the Great Northern, in gravity boots, rating his room for the tape recorder. Clean, reasonably priced.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/04-12-2.webp",
+   "width": 1280,
+   "height": 960,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/04-12-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/04-12-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/04-12-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#04-12-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "date": "02-17",
+ "day": "February 17",
+ "channel": 48,
+ "options": [
+  {
+   "id": "02-17",
+   "title": "She's Got a New Hat!",
+   "quote": "But she's got a new hat!",
+   "show": "The Simpsons",
+   "where": "Lisa vs. Malibu Stacy (1994)",
+   "why": "First aired February 17, 1994. Also Smithers's desktop wallpaper.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/02-17.webp",
+   "width": 960,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/02-17.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/02-17.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/02-17.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#02-17",
+   "credit": "Frinkiac",
+   "creditUrl": "https://frinkiac.com/caption/S05E14/1268309"
+  },
+  {
+   "id": "02-17-2",
+   "title": "Leela's Homeworld",
+   "quote": "",
+   "show": "Futurama",
+   "where": "S4E5 · Leela's Homeworld · 2002",
+   "why": "The one where you find out who was watching out for her the whole time. Have a tissue ready for the last ninety seconds.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/02-17-2.webp",
+   "width": 1280,
+   "height": 719,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/02-17-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/02-17-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/02-17-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#02-17-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

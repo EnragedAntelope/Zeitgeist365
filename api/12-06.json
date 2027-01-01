@@ -1,0 +1,43 @@
+{
+ "date": "12-06",
+ "day": "December 6",
+ "channel": 341,
+ "options": [
+  {
+   "id": "12-06",
+   "title": "King of the World!",
+   "quote": "I'm king of the world!",
+   "show": "The Simpsons",
+   "where": "Bart the Daredevil (1990)",
+   "why": "Homer jumped Springfield Gorge on December 6, 1990. He's still hitting rocks on the way down.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/12-06.webp",
+   "width": 960,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/12-06.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/12-06.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/12-06.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#12-06",
+   "credit": "Frinkiac",
+   "creditUrl": "https://frinkiac.com/caption/S02E08/1233274"
+  },
+  {
+   "id": "12-06-2",
+   "title": "Kidney Trouble",
+   "quote": "",
+   "show": "The Simpsons",
+   "where": "S10E8 · Homer Simpson in: \"Kidney Trouble\" · 1998",
+   "why": "Homer promises Grampa a kidney and runs away. Twice. He ends up on a ship of lost souls and isn't welcome there, either.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/12-06-2.webp",
+   "width": 576,
+   "height": 448,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/12-06-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/12-06-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/12-06-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#12-06-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

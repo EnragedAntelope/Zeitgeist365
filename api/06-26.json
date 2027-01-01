@@ -1,0 +1,43 @@
+{
+ "date": "06-26",
+ "day": "June 26",
+ "channel": 178,
+ "options": [
+  {
+   "id": "06-26",
+   "title": "Stitch Day",
+   "quote": "",
+   "show": "Lilo & Stitch: The Series",
+   "where": "Disney (2003-2006)",
+   "why": "It's 6/26 for Experiment 626. Ohana means family. Family means nobody gets left behind, or forgotten.",
+   "kind": "holiday",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/06-26.webp",
+   "width": 1280,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/06-26.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/06-26.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/06-26.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#06-26",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  },
+  {
+   "id": "06-26-2",
+   "title": "Your Letter Has Arrived",
+   "quote": "",
+   "show": "Harry Potter",
+   "where": "and the Philosopher's Stone (2001)",
+   "why": "The first Harry Potter book came out June 26, 1997, with a print run of 500 copies. Check your shelves. Check them again.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/06-26-2.webp",
+   "width": 1279,
+   "height": 533,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/06-26-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/06-26-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/06-26-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#06-26-2",
+   "credit": "FilmGrab",
+   "creditUrl": "https://film-grab.com/2016/06/23/harry-potter-and-the-philosophers-stone/"
+  }
+ ]
+}

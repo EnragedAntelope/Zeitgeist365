@@ -1,0 +1,25 @@
+{
+ "date": "07-20",
+ "day": "July 20",
+ "channel": 202,
+ "options": [
+  {
+   "id": "07-20",
+   "title": "One Small Step for Sam",
+   "quote": "",
+   "show": "Moon",
+   "where": "Duncan Jones (2009)",
+   "why": "Humans landed on the Moon on July 20, 1969. Sam Bell is still up there and would love some company. So would Sam Bell.",
+   "kind": "real",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/07-20.webp",
+   "width": 1024,
+   "height": 426,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/07-20.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/07-20.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/07-20.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#07-20",
+   "credit": "FilmGrab",
+   "creditUrl": "https://film-grab.com/2011/01/12/moon/"
+  }
+ ]
+}

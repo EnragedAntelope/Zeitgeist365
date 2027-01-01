@@ -1,0 +1,43 @@
+{
+ "date": "02-19",
+ "day": "February 19",
+ "channel": 50,
+ "options": [
+  {
+   "id": "02-19",
+   "title": "Yesterday's Enterprise",
+   "quote": "Let's make sure history never forgets the name... Enterprise.",
+   "show": "Star Trek: The Next Generation",
+   "where": "Yesterday's Enterprise (1990)",
+   "why": "First aired February 19, 1990. Tasha Yar finally got the send-off she deserved.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/02-19.webp",
+   "width": 1280,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/02-19.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/02-19.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/02-19.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#02-19",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  },
+  {
+   "id": "02-19-2",
+   "title": "Kanan's Last Stand",
+   "quote": "",
+   "show": "Star Wars: Rebels",
+   "where": "S4E10 · Jedi Night · 2018",
+   "why": "Kanan Jarrus holds back the fire. If you have seen Rebels, take a moment. If you haven't, you have four great seasons coming.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/02-19-2.webp",
+   "width": 1280,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/02-19-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/02-19-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/02-19-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#02-19-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

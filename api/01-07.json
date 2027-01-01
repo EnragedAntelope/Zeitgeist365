@@ -1,0 +1,43 @@
+{
+ "date": "01-07",
+ "day": "January 7",
+ "channel": 7,
+ "options": [
+  {
+   "id": "01-07",
+   "title": "Snakeskin Jacket Day",
+   "quote": "This is a snakeskin jacket! And for me it's a symbol of my individuality, and my belief in personal freedom.",
+   "show": "Wild at Heart",
+   "where": "David Lynch (1990)",
+   "why": "Nicolas Cage was born January 7, 1964. Wear the jacket.",
+   "kind": "born",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/01-07.webp",
+   "width": 1024,
+   "height": 434,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/01-07.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/01-07.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/01-07.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#01-07",
+   "credit": "FilmGrab",
+   "creditUrl": "https://film-grab.com/2010/10/12/wild-at-heart/"
+  },
+  {
+   "id": "01-07-2",
+   "title": "Pin Pals Forever",
+   "quote": "",
+   "show": "The Simpsons",
+   "where": "S7E12 · Team Homer · 1996",
+   "why": "Homer, Moe, Apu and a mysteriously bowling-ready Mr. Burns. Your league night has never been this good.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/01-07-2.webp",
+   "width": 500,
+   "height": 375,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/01-07-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/01-07-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/01-07-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#01-07-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

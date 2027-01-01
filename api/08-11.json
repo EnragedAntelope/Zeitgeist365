@@ -1,0 +1,25 @@
+{
+ "date": "08-11",
+ "day": "August 11",
+ "channel": 224,
+ "options": [
+  {
+   "id": "08-11",
+   "title": "I Don't Like Sand",
+   "quote": "I don't like sand. It's coarse and rough and irritating, and it gets everywhere.",
+   "show": "Star Wars",
+   "where": "Attack of the Clones (2002)",
+   "why": "It's Play in the Sand Day. Anakin will be indoors.",
+   "kind": "holiday",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/08-11.webp",
+   "width": 1280,
+   "height": 544,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/08-11.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/08-11.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/08-11.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#08-11",
+   "credit": "FilmGrab",
+   "creditUrl": "https://film-grab.com/2020/07/06/star-wars-episode-ii-attack-of-the-clones/"
+  }
+ ]
+}

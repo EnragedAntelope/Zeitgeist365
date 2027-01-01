@@ -1,0 +1,43 @@
+{
+ "date": "12-04",
+ "day": "December 4",
+ "channel": 339,
+ "options": [
+  {
+   "id": "12-04",
+   "title": "The Dude Abides",
+   "quote": "That rug really tied the room together.",
+   "show": "The Big Lebowski",
+   "where": "Joel & Ethan Coen (1998)",
+   "why": "Jeff Bridges was born December 4, 1949. Yeah, well, you know, that's just, like, your calendar, man.",
+   "kind": "born",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/12-04.webp",
+   "width": 851,
+   "height": 480,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/12-04.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/12-04.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/12-04.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#12-04",
+   "credit": "FilmGrab",
+   "creditUrl": "https://film-grab.com/2013/11/13/the-big-lebowski/"
+  },
+  {
+   "id": "12-04-2",
+   "title": "Grampa's Tonic",
+   "quote": "",
+   "show": "The Simpsons",
+   "where": "S6E10 · Grandpa vs. Sexual Inadequacy · 1994",
+   "why": "Grampa and Homer go on the road selling a homemade love potion. Springfield's children decide it must be a conspiracy. It involves the reverse vampires.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/12-04-2.webp",
+   "width": 517,
+   "height": 402,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/12-04-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/12-04-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/12-04-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#12-04-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

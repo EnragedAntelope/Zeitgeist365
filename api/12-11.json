@@ -1,0 +1,43 @@
+{
+ "date": "12-11",
+ "day": "December 11",
+ "channel": 346,
+ "options": [
+  {
+   "id": "12-11",
+   "title": "Look at Those Trees",
+   "quote": "",
+   "show": "Twin Peaks",
+   "where": "Snoqualmie, Washington, as Twin Peaks",
+   "why": "It's International Mountain Day. It's also the day in 2022 we lost Angelo Badalamenti. Press play on \"Falling\" and look at some trees.",
+   "kind": "holiday",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/12-11.webp",
+   "width": 1018,
+   "height": 548,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/12-11.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/12-11.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/12-11.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#12-11",
+   "credit": "FilmGrab",
+   "creditUrl": "https://film-grab.com/2013/11/24/twin-peaks-fire-walk-with-me/"
+  },
+  {
+   "id": "12-11-2",
+   "title": "The Red Dot",
+   "quote": "Was that wrong? Should I not have done that?",
+   "show": "Seinfeld",
+   "where": "S3E12 · The Red Dot · 1991",
+   "why": "George gets caught, in the office, with the cleaning woman. He pleads ignorance. It's still the best defense ever offered.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/12-11-2.webp",
+   "width": 500,
+   "height": 375,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/12-11-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/12-11-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/12-11-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#12-11-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

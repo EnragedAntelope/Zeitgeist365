@@ -1,0 +1,43 @@
+{
+ "date": "10-05",
+ "day": "October 5",
+ "channel": 279,
+ "options": [
+  {
+   "id": "10-05",
+   "title": "And Now for Something Completely Different",
+   "quote": "And now for something completely different.",
+   "show": "Monty Python's Flying Circus",
+   "where": "BBC (1969-1974)",
+   "why": "Flying Circus first aired October 5, 1969. Nobody expected it.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/10-05.webp",
+   "width": 720,
+   "height": 405,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/10-05.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/10-05.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/10-05.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#10-05",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  },
+  {
+   "id": "10-05-2",
+   "title": "Global James Bond Day",
+   "quote": "Bond. James Bond.",
+   "show": "Goldfinger",
+   "where": "Guy Hamilton (1964)",
+   "why": "The first Bond film, Dr. No, premiered October 5, 1962. Shaken, not stirred, and please mind the laser.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/10-05-2.webp",
+   "width": 1280,
+   "height": 765,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/10-05-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/10-05-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/10-05-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#10-05-2",
+   "credit": "FilmGrab",
+   "creditUrl": "https://film-grab.com/2022/05/24/goldfinger/"
+  }
+ ]
+}

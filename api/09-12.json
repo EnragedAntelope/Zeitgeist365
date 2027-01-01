@@ -1,0 +1,43 @@
+{
+ "date": "09-12",
+ "day": "September 12",
+ "channel": 256,
+ "options": [
+  {
+   "id": "09-12",
+   "title": "Greetings, Programs!",
+   "quote": "Greetings, programs!",
+   "show": "Tron",
+   "where": "Steven Lisberger (1982)",
+   "why": "It's National Video Games Day. Inside every cabinet there's a little guy in glowing armor doing his best.",
+   "kind": "holiday",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/09-12.webp",
+   "width": 1280,
+   "height": 610,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/09-12.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/09-12.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/09-12.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#09-12",
+   "credit": "FilmGrab",
+   "creditUrl": "https://film-grab.com/2020/04/22/tron/"
+  },
+  {
+   "id": "09-12-2",
+   "title": "Rebel Scum (Affectionate)",
+   "quote": "",
+   "show": "Star Wars: Ahsoka",
+   "where": "S1E5 · Shadow Warrior · 2023",
+   "why": "Chopper assists a search party by being furious at the ocean. Meanwhile, Ahsoka gets one more lesson from Anakin.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/09-12-2.webp",
+   "width": 1280,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/09-12-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/09-12-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/09-12-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#09-12-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

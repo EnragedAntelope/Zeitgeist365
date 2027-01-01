@@ -1,0 +1,43 @@
+{
+ "date": "04-13",
+ "day": "April 13",
+ "channel": 104,
+ "options": [
+  {
+   "id": "04-13",
+   "title": "April 13, Point Two",
+   "quote": "April 13, point two.",
+   "show": "Futurama",
+   "where": "Love's Labours Lost in Space (1999)",
+   "why": "Captain's log, stardate... uh... Zapp Brannigan needs help with the calendar. And everything else. First aired April 13, 1999.",
+   "kind": "said",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/04-13.webp",
+   "width": 960,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/04-13.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/04-13.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/04-13.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#04-13",
+   "credit": "Morbotron",
+   "creditUrl": "https://morbotron.com/caption/S01E04/1295210"
+  },
+  {
+   "id": "04-13-2",
+   "title": "Spock Is Having a Day",
+   "quote": "",
+   "show": "Star Trek",
+   "where": "S1E29 · Operation: Annihilate! · 1967",
+   "why": "\"Operation: Annihilate!\" throws flying fried eggs at the Enterprise and one sticks to Spock. He handles it with logic and gritted teeth.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/04-13-2.webp",
+   "width": 1280,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/04-13-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/04-13-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/04-13-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#04-13-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "date": "12-05",
+ "day": "December 5",
+ "channel": 340,
+ "options": [
+  {
+   "id": "12-05",
+   "title": "The Land of Chocolate",
+   "quote": "Mmm... the Land of Chocolate!",
+   "show": "The Simpsons",
+   "where": "Burns Verkaufen der Kraftwerk (1991)",
+   "why": "First aired December 5, 1991. Half price, too.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/12-05.webp",
+   "width": 960,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/12-05.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/12-05.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/12-05.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#12-05",
+   "credit": "Frinkiac",
+   "creditUrl": "https://frinkiac.com/caption/S03E11/819527"
+  }
+ ]
+}

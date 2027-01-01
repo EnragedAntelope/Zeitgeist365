@@ -1,0 +1,43 @@
+{
+ "date": "08-06",
+ "day": "August 6",
+ "channel": 219,
+ "options": [
+  {
+   "id": "08-06",
+   "title": "August 6, 1991",
+   "quote": "August 6, 1991.",
+   "show": "Futurama",
+   "where": "Attack of the Killer App (2010)",
+   "why": "The day Tim Berners-Lee announced the World Wide Web to the world. We've regretted it on and off since.",
+   "kind": "said",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/08-06.webp",
+   "width": 1280,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/08-06.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/08-06.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/08-06.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#08-06",
+   "credit": "Morbotron",
+   "creditUrl": "https://morbotron.com/caption/S06E03/619535"
+  },
+  {
+   "id": "08-06-2",
+   "title": "Let's Arm Wrestle",
+   "quote": "",
+   "show": "Twin Peaks",
+   "where": "S3E13 · The Return, Part 13 · 2017",
+   "why": "Mr. C walks into a warehouse and plays one long, slow, terrible game. Starting position was more comfortable.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/08-06-2.webp",
+   "width": 1280,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/08-06-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/08-06-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/08-06-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#08-06-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

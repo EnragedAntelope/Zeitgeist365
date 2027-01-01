@@ -1,0 +1,25 @@
+{
+ "date": "07-31",
+ "day": "July 31",
+ "channel": 213,
+ "options": [
+  {
+   "id": "07-31",
+   "title": "Happy Birthday, Harry",
+   "quote": "Yer a wizard, Harry.",
+   "show": "Harry Potter",
+   "where": "The Philosopher's Stone (2001)",
+   "why": "Harry Potter was born July 31, 1980. Hagrid baked the cake himself, words and all.",
+   "kind": "canon",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/07-31.webp",
+   "width": 1279,
+   "height": 533,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/07-31.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/07-31.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/07-31.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#07-31",
+   "credit": "FilmGrab",
+   "creditUrl": "https://film-grab.com/2016/06/23/harry-potter-and-the-philosophers-stone/"
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "date": "09-15",
+ "day": "September 15",
+ "channel": 259,
+ "options": [
+  {
+   "id": "09-15",
+   "title": "Danger, Will Robinson!",
+   "quote": "Danger, Will Robinson.",
+   "show": "Lost in Space",
+   "where": "Netflix (2018)",
+   "why": "The original Lost in Space launched September 15, 1965, with a trip scheduled for 1997. This is the 2018 reboot. The robot got scarier. The traffic didn't improve.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/09-15.webp",
+   "width": 1280,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/09-15.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/09-15.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/09-15.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#09-15",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  },
+  {
+   "id": "09-15-2",
+   "title": "Amok Time",
+   "quote": "",
+   "show": "Star Trek",
+   "where": "S2E1 · Amok Time · 1967",
+   "why": "Season two opened with Spock going home to get married or die trying. First visit to Vulcan, first \"Live long and prosper.\"",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/09-15-2.webp",
+   "width": 1200,
+   "height": 900,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/09-15-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/09-15-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/09-15-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#09-15-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

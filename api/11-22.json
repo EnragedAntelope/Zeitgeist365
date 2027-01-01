@@ -1,0 +1,43 @@
+{
+ "date": "11-22",
+ "day": "November 22",
+ "channel": 327,
+ "options": [
+  {
+   "id": "11-22",
+   "title": "You Are a Toy!",
+   "quote": "",
+   "show": "Toy Story 4",
+   "where": "Josh Cooley (2019)",
+   "why": "The first Toy Story opened November 22, 1995: the first feature made entirely on computers. Four movies in, still not a flying toy.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/11-22.webp",
+   "width": 1280,
+   "height": 539,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/11-22.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/11-22.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/11-22.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#11-22",
+   "credit": "FilmGrab",
+   "creditUrl": "https://film-grab.com/2021/04/12/toy-story-4/"
+  },
+  {
+   "id": "11-22-2",
+   "title": "Bart vs. Thanksgiving",
+   "quote": "",
+   "show": "The Simpsons",
+   "where": "S2E7 · Bart vs. Thanksgiving · 1990",
+   "why": "Bart burns Lisa's centerpiece and ends up eating with the hungry at a shelter. Aired on the night itself, and still the most honest holiday dinner on TV.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/11-22-2.webp",
+   "width": 1280,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/11-22-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/11-22-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/11-22-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#11-22-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

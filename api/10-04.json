@@ -1,0 +1,25 @@
+{
+ "date": "10-04",
+ "day": "October 4",
+ "channel": 278,
+ "options": [
+  {
+   "id": "10-04",
+   "title": "Sputnik Day",
+   "quote": "",
+   "show": "Star Trek: Enterprise",
+   "where": "Carbon Creek (2002)",
+   "why": "Sputnik launched October 4, 1957. According to T'Pol, some Vulcans came by for a look, crashed in Pennsylvania, and got jobs.",
+   "kind": "real",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/10-04.webp",
+   "width": 1280,
+   "height": 738,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/10-04.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/10-04.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/10-04.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#10-04",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

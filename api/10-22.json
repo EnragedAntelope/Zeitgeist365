@@ -1,0 +1,43 @@
+{
+ "date": "10-22",
+ "day": "October 22",
+ "channel": 296,
+ "options": [
+  {
+   "id": "10-22",
+   "title": "Life, Uh, Finds a Way",
+   "quote": "Life, uh... finds a way.",
+   "show": "Jurassic Park",
+   "where": "Steven Spielberg (1993)",
+   "why": "Jeff Goldblum was born October 22, 1952. Recline accordingly.",
+   "kind": "born",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/10-22.webp",
+   "width": 922,
+   "height": 498,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/10-22.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/10-22.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/10-22.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#10-22",
+   "credit": "FilmGrab",
+   "creditUrl": "https://film-grab.com/2015/05/11/jurassic-park/"
+  },
+  {
+   "id": "10-22-2",
+   "title": "Judge Doom's Birthday",
+   "quote": "",
+   "show": "Who Framed Roger Rabbit",
+   "where": "Robert Zemeckis (1988)",
+   "why": "Christopher Lloyd was born October 22, 1938. Same man as Doc Brown. He barely blinks in this whole movie. Watch for it.",
+   "kind": "born",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/10-22-2.webp",
+   "width": 1280,
+   "height": 705,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/10-22-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/10-22-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/10-22-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#10-22-2",
+   "credit": "FilmGrab",
+   "creditUrl": "https://film-grab.com/2016/12/08/who-framed-roger-rabbit/"
+  }
+ ]
+}

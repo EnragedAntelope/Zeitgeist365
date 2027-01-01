@@ -1,0 +1,25 @@
+{
+ "date": "07-06",
+ "day": "July 6",
+ "channel": 188,
+ "options": [
+  {
+   "id": "07-06",
+   "title": "Run, Forrest, Run!",
+   "quote": "Run, Forrest, run!",
+   "show": "Forrest Gump",
+   "where": "Robert Zemeckis (1994)",
+   "why": "Forrest Gump opened July 6, 1994. That's all we have to say about that.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/07-06.webp",
+   "width": 1280,
+   "height": 533,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/07-06.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/07-06.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/07-06.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#07-06",
+   "credit": "FilmGrab",
+   "creditUrl": "https://film-grab.com/2025/05/24/forrest-gump/"
+  }
+ ]
+}

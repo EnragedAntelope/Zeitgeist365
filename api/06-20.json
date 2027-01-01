@@ -1,0 +1,25 @@
+{
+ "date": "06-20",
+ "day": "June 20",
+ "channel": 172,
+ "options": [
+  {
+   "id": "06-20",
+   "title": "You're Gonna Need a Bigger Boat",
+   "quote": "You're gonna need a bigger boat.",
+   "show": "Jaws",
+   "where": "Steven Spielberg (1975)",
+   "why": "Jaws opened June 20, 1975, and ruined the beach for everybody.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/06-20.webp",
+   "width": 720,
+   "height": 304,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/06-20.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/06-20.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/06-20.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#06-20",
+   "credit": "FilmGrab",
+   "creditUrl": "https://film-grab.com/2012/11/17/jaws/"
+  }
+ ]
+}

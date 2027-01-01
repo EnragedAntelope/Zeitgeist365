@@ -1,0 +1,43 @@
+{
+ "date": "07-15",
+ "day": "July 15",
+ "channel": 197,
+ "options": [
+  {
+   "id": "07-15",
+   "title": "Same as Lassie's",
+   "quote": "Barney's is July 15, same as Lassie's.",
+   "show": "The Simpsons",
+   "where": "Viva Ned Flanders (1999)",
+   "why": "Happy birthday, Barney Gumble. Homer keeps track of the important ones.",
+   "kind": "said",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/07-15.webp",
+   "width": 960,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/07-15.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/07-15.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/07-15.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#07-15",
+   "credit": "Frinkiac",
+   "creditUrl": "https://frinkiac.com/caption/S10E10/800550"
+  },
+  {
+   "id": "07-15-2",
+   "title": "The Duh-Vinci Code",
+   "quote": "",
+   "show": "Futurama",
+   "where": "S6E5 · The Duh-Vinci Code · 2010",
+   "why": "The Last Supper has a robot in it. Leonardo turns out to be the dumbest man on his home planet.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/07-15-2.webp",
+   "width": 1280,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/07-15-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/07-15-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/07-15-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#07-15-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

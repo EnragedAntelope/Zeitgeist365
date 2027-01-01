@@ -1,0 +1,43 @@
+{
+ "date": "09-04",
+ "day": "September 4",
+ "channel": 248,
+ "options": [
+  {
+   "id": "09-04",
+   "title": "Want to Go Around Again?",
+   "quote": "What do you say? Want to go around again?",
+   "show": "Futurama",
+   "where": "Meanwhile (2013)",
+   "why": "One of Futurama's several series finales, aired September 4, 2013. They went around again.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/09-04.webp",
+   "width": 1280,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/09-04.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/09-04.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/09-04.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#09-04",
+   "credit": "Morbotron",
+   "creditUrl": "https://morbotron.com/caption/S07E26/1250791"
+  },
+  {
+   "id": "09-04-2",
+   "title": "Rear Window, but with Bart",
+   "quote": "",
+   "show": "The Simpsons",
+   "where": "S6E1 · Bart of Darkness · 1994",
+   "why": "Bart breaks his leg the summer the family gets a pool, and becomes certain that Ned Flanders has committed murder.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/09-04-2.webp",
+   "width": 517,
+   "height": 402,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/09-04-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/09-04-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/09-04-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#09-04-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

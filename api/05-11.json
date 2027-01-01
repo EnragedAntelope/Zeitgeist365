@@ -1,0 +1,61 @@
+{
+ "date": "05-11",
+ "day": "May 11",
+ "channel": 132,
+ "options": [
+  {
+   "id": "05-11",
+   "title": "National Twilight Zone Day",
+   "quote": "Submitted for your approval.",
+   "show": "The Twilight Zone",
+   "where": "Eye of the Beholder (1960)",
+   "why": "You're traveling through another dimension, not only of sight and sound but of unofficial holidays.",
+   "kind": "holiday",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/05-11.webp",
+   "width": 1280,
+   "height": 963,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/05-11.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/05-11.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/05-11.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#05-11",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  },
+  {
+   "id": "05-11-2",
+   "title": "A Big Piece of Garbage",
+   "quote": "",
+   "show": "Futurama",
+   "where": "S1E8 · A Big Piece of Garbage · 1999",
+   "why": "A giant ball of 20th-century trash is coming home. The only plan: make a second one. Fry, this is your moment.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/05-11-2.webp",
+   "width": 1280,
+   "height": 719,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/05-11-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/05-11-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/05-11-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#05-11-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  },
+  {
+   "id": "05-11-3",
+   "title": "I, Borg",
+   "quote": "",
+   "show": "Star Trek: The Next Generation",
+   "where": "S5E23 · I, Borg · 1992",
+   "why": "They bring home one lonely Borg and name him Hugh. Resistance turns out to be negotiable.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/05-11-3.webp",
+   "width": 1280,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/05-11-3.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/05-11-3.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/05-11-3.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#05-11-3",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

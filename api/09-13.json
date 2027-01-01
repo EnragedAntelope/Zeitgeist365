@@ -1,0 +1,43 @@
+{
+ "date": "09-13",
+ "day": "September 13",
+ "channel": 257,
+ "options": [
+  {
+   "id": "09-13",
+   "title": "Breakaway",
+   "quote": "",
+   "show": "Space: 1999",
+   "where": "Breakaway (1975)",
+   "why": "On September 13, 1999, nuclear waste blew the Moon clean out of Earth's orbit. You probably remember where you were.",
+   "kind": "canon",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/09-13.webp",
+   "width": 1280,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/09-13.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/09-13.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/09-13.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#09-13",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  },
+  {
+   "id": "09-13-2",
+   "title": "Good Day, Sir!",
+   "quote": "You get nothing! You lose! Good day, sir!",
+   "show": "Willy Wonka & the Chocolate Factory",
+   "where": "Mel Stuart (1971)",
+   "why": "Roald Dahl was born September 13, 1916. He couldn't stand this movie. This is roughly how he put it.",
+   "kind": "born",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/09-13-2.webp",
+   "width": 1280,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/09-13-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/09-13-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/09-13-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#09-13-2",
+   "credit": "FilmGrab",
+   "creditUrl": "https://film-grab.com/2014/06/09/willy-wonka-and-the-chocolate-factory/"
+  }
+ ]
+}

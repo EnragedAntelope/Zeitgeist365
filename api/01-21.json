@@ -1,0 +1,43 @@
+{
+ "date": "01-21",
+ "day": "January 21",
+ "channel": 21,
+ "options": [
+  {
+   "id": "01-21",
+   "title": "Lizard Queen Day",
+   "quote": "I am the Lizard Queen!",
+   "show": "The Simpsons",
+   "where": "Selma's Choice (1993)",
+   "why": "First aired January 21, 1993. Do not drink the water at Duff Gardens.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/01-21.webp",
+   "width": 960,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/01-21.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/01-21.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/01-21.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#01-21",
+   "credit": "Frinkiac",
+   "creditUrl": "https://frinkiac.com/caption/S04E13/1251625"
+  },
+  {
+   "id": "01-21-2",
+   "title": "Employee of the Month",
+   "quote": "",
+   "show": "The Simpsons",
+   "where": "S1E3 · Homer's Odyssey · 1990",
+   "why": "The episode where Homer becomes the safety inspector at a nuclear plant. Sleep well!",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/01-21-2.webp",
+   "width": 1280,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/01-21-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/01-21-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/01-21-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#01-21-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

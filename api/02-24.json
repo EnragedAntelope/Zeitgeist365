@@ -1,0 +1,43 @@
+{
+ "date": "02-24",
+ "day": "February 24",
+ "channel": 55,
+ "options": [
+  {
+   "id": "02-24",
+   "title": "Diane, 11:30 a.m., February Twenty-Fourth",
+   "quote": "Diane, 11:30 a.m., February twenty-fourth. Entering the town of Twin Peaks.",
+   "show": "Twin Peaks",
+   "where": "Pilot (1990)",
+   "why": "The most important date on this whole calendar. Laura Palmer was found this morning in 1989. She's dead... wrapped in plastic.",
+   "kind": "canon",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/02-24.webp",
+   "width": 1280,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/02-24.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/02-24.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/02-24.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#02-24",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  },
+  {
+   "id": "02-24-2",
+   "title": "Deep Space Homer",
+   "quote": "And I, for one, welcome our new insect overlords.",
+   "show": "The Simpsons",
+   "where": "S5E15 · Deep Space Homer · 1994",
+   "why": "NASA sends an average man to space, with potato chips. Thanks, inanimate carbon rod.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/02-24-2.webp",
+   "width": 510,
+   "height": 384,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/02-24-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/02-24-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/02-24-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#02-24-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

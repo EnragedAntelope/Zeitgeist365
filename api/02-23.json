@@ -1,0 +1,43 @@
+{
+ "date": "02-23",
+ "day": "February 23",
+ "channel": 54,
+ "options": [
+  {
+   "id": "02-23",
+   "title": "February 23rd",
+   "quote": "When's your birthday? / February 23rd. / Ha! February has no 23rd.",
+   "show": "The Simpsons",
+   "where": "Simpsorama (2014)",
+   "why": "Springfield and New New York share a calendar, a creator, and one very radioactive sandwich.",
+   "kind": "said",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/02-23.webp",
+   "width": 1280,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/02-23.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/02-23.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/02-23.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#02-23",
+   "credit": "Frinkiac",
+   "creditUrl": "https://frinkiac.com/caption/S26E06/881047"
+  },
+  {
+   "id": "02-23-2",
+   "title": "The Other Terwilliger",
+   "quote": "",
+   "show": "The Simpsons",
+   "where": "S8E16 · Brother from Another Series · 1997",
+   "why": "Sideshow Bob gets out of jail and his brother Cecil is waiting. Yes, he's voiced by David Hyde Pierce. Yes, it's basically Frasier.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/02-23-2.webp",
+   "width": 510,
+   "height": 384,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/02-23-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/02-23-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/02-23-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#02-23-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

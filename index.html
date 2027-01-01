@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Zeitgeist365</title>
+<meta name="claude:search" content="A page-a-day TV: 366 channels, one for each day of the year, each showing a TV or movie screenshot tied to that date. Flip channels, surf at random, look up a birthday or browse the guide. It looks like a retro television whose living room redecorates itself to match the show. Also known as an on-this-day pop culture calendar.">
+<meta name="description" content="A nerdy TV or movie screenshot for every day of the year. 366 channels and something's always on.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#2a1533">
+<meta property="og:title" content="Zeitgeist365"><meta property="og:description" content="A nerdy TV or movie screenshot for every day of the year."><meta property="og:image" content="cards/01-01.jpg">
+<link rel="icon" href="art/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="art/icon-180.png"><link rel="manifest" href="manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="Zeitgeist365: today's screenshot" href="feed.xml">
+<link rel="alternate" type="application/feed+json" title="Zeitgeist365: today's screenshot" href="feed.json">
+<link rel="stylesheet" href="captions.css"><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<section class="room" id="room" data-theme="seventies">
+  <div class="backdrop" id="backdrop" aria-hidden="true"></div>
+  <header>
+    <a class="logo" href="#today" id="logo">Zeitgeist365</a>
+    <nav><button id="today" type="button">Today</button><a href="#guide">Guide</a><a href="use.html">Phone<span>&nbsp;&amp; apps</span></a></nav>
+  </header>
+  <main>
+    <div class="plaque" aria-live="polite"><h1 id="date">Today</h1><p id="title">Warming up the tubes…</p></div>
+    <div class="tv">
+      <svg class="ears" viewBox="0 0 220 90" aria-hidden="true"><path d="M104 88 30 6M116 88 196 14" stroke="#c9ccd2" stroke-width="5" stroke-linecap="round"/><circle cx="30" cy="6" r="6" fill="#eef0f3"/><circle cx="196" cy="14" r="6" fill="#eef0f3"/><path d="M78 90q32-34 64 0z" fill="#3a2a40"/></svg>
+      <div class="screen" id="screen">
+        <img id="pic" alt="" draggable="false">
+        <p class="sub" id="sub"></p>
+        <canvas id="static" width="128" height="96" aria-hidden="true"></canvas>
+        <p class="osd" id="osd" aria-hidden="true"></p>
+        <i class="glass" aria-hidden="true"></i>
+      </div>
+      <div class="panel">
+        <output class="led" id="led" aria-label="Channel">001</output>
+        <div class="flip"><button id="prev" type="button" aria-label="Previous day"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><button id="next" type="button" aria-label="Next day"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button></div>
+        <button class="key surf" id="surf" type="button">Surf</button>
+        <button class="key" id="another" type="button">Another one <small id="count"></small></button>
+        <i class="grille" aria-hidden="true"></i>
+      </div>
+      <i class="legs" aria-hidden="true"></i>
+    </div>
+    <article class="listing">
+      <p class="kind" id="kind"></p>
+      <div><h2 id="show"></h2><p class="where" id="where"></p></div>
+      <p class="why" id="why"></p>
+      <div class="acts"><button id="fav" type="button" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M12 20S4 15 4 9a4.3 4.3 0 0 1 8-2 4.3 4.3 0 0 1 8 2c0 6-8 11-8 11z"/></svg><span>Favorite</span></button><button id="share" type="button"><svg viewBox="0 0 24 24"><path d="M12 15V4m-4 4 4-4 4 4M5 13v6h14v-6"/></svg><span>Share</span></button><button id="card" type="button"><svg viewBox="0 0 24 24"><path d="M7 3h10v18H7zM11 18h2"/></svg><span>Wallpaper</span></button></div>
+      <p class="credit" id="credit"></p>
+    </article>
+  </main>
+</section>
+
+<section class="guide" id="guide">
+  <div class="in">
+    <div class="ghead"><h2>The channel guide</h2>
+      <form id="jump"><label for="jm">What's on your birthday?</label><span><select id="jm" aria-label="Month"></select><select id="jd" aria-label="Day"></select><button type="submit">Tune in</button></span></form></div>
+    <div class="filters" id="filters" role="group" aria-label="Filter by show"></div>
+    <label class="find"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="M16 16l5 5"/></svg><input id="q" type="search" placeholder="Search shows, quotes, birthdays" aria-label="Search the guide" autocomplete="off"></label>
+    <div class="months" id="months" role="group" aria-label="Month"></div>
+    <p class="status" id="status" role="status"></p>
+    <div class="grid" id="grid"></div>
+  </div>
+</section>
+
+<section class="take">
+  <div class="in">
+    <div><h2>Put it on your phone, your PC or in your own app</h2>
+    <p>Every screenshot also comes as a finished picture with the date and the quote printed on it, sized for phones and for desktops. Your device can fetch a fresh one each morning.</p>
+    <ul><li><b>iPhone, Android, Windows, Mac:</b> automatic daily wallpaper</li><li><b>Calendar:</b> subscribe and see it in your day</li><li><b>Websites:</b> a one-line widget</li><li><b>Apps:</b> plain JSON, plus RSS. No key, no sign-up</li></ul>
+    <a class="go" href="use.html">Show me how</a></div>
+    <div class="devices" aria-hidden="true"><div class="pc"><img id="dcard" alt="" loading="lazy"></div><div class="phone"><img id="dphone" alt="" loading="lazy"></div></div>
+  </div>
+</section>
+
+<footer><div class="in">
+  <p class="logo">Zeitgeist365</p>
+  <p>Keys: <kbd>←</kbd> <kbd>→</kbd> flip days, <kbd>space</kbd> another one, <kbd>R</kbd> surf, <kbd>T</kbd> today. There may also be a code.</p>
+  <p>A fan project, not affiliated with or endorsed by any studio or network. Screenshots belong to their owners and are shown small, with a wink. Frames via <a href="https://frinkiac.com">Frinkiac</a>, <a href="https://morbotron.com">Morbotron</a>, <a href="https://film-grab.com">FilmGrab</a> and <a href="https://www.tvmaze.com">TVmaze</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA</a>).</p>
+</div></footer>
+<dialog id="wall" aria-labelledby="wallh">
+  <div class="wtop"><h2 id="wallh">Wallpaper</h2><button id="wallx" type="button">Close</button></div>
+  <p>Press and hold a picture, or right-click it, to save it.</p>
+  <div class="walls"><figure><img id="wphone" alt="Phone wallpaper"><figcaption><a id="lphone" target="_blank" rel="noopener">Open phone size</a></figcaption></figure><figure><img id="wcard" alt="Desktop wallpaper"><figcaption><a id="lcard" target="_blank" rel="noopener">Open desktop size</a><span>Want a new one every morning? <a href="use.html">Here's how</a>.</span></figcaption></figure></div>
+</dialog>
+<div class="toast" id="toast" role="status"></div>
+<script src="days.js"></script><script src="app.js"></script>
+</body>
+</html>

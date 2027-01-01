@@ -1,0 +1,43 @@
+{
+ "date": "05-16",
+ "day": "May 16",
+ "channel": 137,
+ "options": [
+  {
+   "id": "05-16",
+   "title": "Dad, It's May 16th",
+   "quote": "Dad, it's May 16th.",
+   "show": "The Simpsons",
+   "where": "So It's Come to This: A Simpsons Clip Show (1993)",
+   "why": "April Fool's was six weeks ago, Homer.",
+   "kind": "said",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/05-16.webp",
+   "width": 960,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/05-16.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/05-16.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/05-16.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#05-16",
+   "credit": "Frinkiac",
+   "creditUrl": "https://frinkiac.com/caption/S04E18/1298339"
+  },
+  {
+   "id": "05-16-2",
+   "title": "Mr. Sparkle's Homeland",
+   "quote": "",
+   "show": "The Simpsons",
+   "where": "S10E23 · 30 Minutes Over Tokyo · 1999",
+   "why": "The Simpsons fly to Tokyo on the cheap and have to win their way home on The Happy Smile Super Challenge Family Wish Show.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/05-16-2.webp",
+   "width": 576,
+   "height": 448,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/05-16-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/05-16-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/05-16-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#05-16-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

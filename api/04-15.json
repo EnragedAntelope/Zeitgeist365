@@ -1,0 +1,43 @@
+{
+ "date": "04-15",
+ "day": "April 15",
+ "channel": 106,
+ "options": [
+  {
+   "id": "04-15",
+   "title": "See You April 15, Folks!",
+   "quote": "See you April 15, folks!",
+   "show": "Futurama",
+   "where": "A Taste of Freedom (2002)",
+   "why": "It's Tax Day. Ned Flanders has been finished for three and a half months.",
+   "kind": "said",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/04-15.webp",
+   "width": 960,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/04-15.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/04-15.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/04-15.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#04-15",
+   "credit": "Morbotron",
+   "creditUrl": "https://morbotron.com/caption/S05E04/242283"
+  },
+  {
+   "id": "04-15-2",
+   "title": "I Can Live With It",
+   "quote": "I can live with it.",
+   "show": "Star Trek: Deep Space Nine",
+   "where": "S6E19 · In the Pale Moonlight · 1998",
+   "why": "Sisko lies, cheats and bribes his way into winning a war, then tells you about it over a drink. Computer, erase that entire personal log.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/04-15-2.webp",
+   "width": 694,
+   "height": 530,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/04-15-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/04-15-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/04-15-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#04-15-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

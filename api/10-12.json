@@ -1,0 +1,61 @@
+{
+ "date": "10-12",
+ "day": "October 12",
+ "channel": 286,
+ "options": [
+  {
+   "id": "10-12",
+   "title": "Tomacco",
+   "quote": "\"Tomacco\"? That's pretty clever, Dad. I mean, for a product that's evil and deadly.",
+   "show": "The Simpsons",
+   "where": "E-I-E-I-(Annoyed Grunt) (1999)",
+   "why": "It's National Farmer's Day. Tastes like grandma. I want more.",
+   "kind": "holiday",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/10-12.webp",
+   "width": 960,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/10-12.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/10-12.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/10-12.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#10-12",
+   "credit": "Frinkiac",
+   "creditUrl": "https://frinkiac.com/caption/S11E05/996996"
+  },
+  {
+   "id": "10-12-2",
+   "title": "The Eye",
+   "quote": "",
+   "show": "Star Wars: Andor",
+   "where": "S1E6 · The Eye · 2022",
+   "why": "The Aldhani heist goes off under a sky full of meteors. Climb!",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/10-12-2.webp",
+   "width": 1280,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/10-12-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/10-12-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/10-12-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#10-12-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  },
+  {
+   "id": "10-12-3",
+   "title": "It Is Green",
+   "quote": "It is... green.",
+   "show": "Star Trek: The Next Generation",
+   "where": "S6E4 · Relics · 1992",
+   "why": "Montgomery Scott gets pulled out of a 75-year-old transporter buffer and asks for a real drink. Data inspects a bottle and gives his expert opinion.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/10-12-3.webp",
+   "width": 1280,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/10-12-3.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/10-12-3.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/10-12-3.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#10-12-3",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

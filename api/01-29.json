@@ -1,0 +1,25 @@
+{
+ "date": "01-29",
+ "day": "January 29",
+ "channel": 29,
+ "options": [
+  {
+   "id": "01-29",
+   "title": "No Fighting in the War Room",
+   "quote": "Gentlemen, you can't fight in here! This is the War Room!",
+   "show": "Dr. Strangelove",
+   "where": "Stanley Kubrick (1964)",
+   "why": "Opened January 29, 1964. Mein Führer, I can walk!",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/01-29.webp",
+   "width": 1200,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/01-29.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/01-29.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/01-29.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#01-29",
+   "credit": "FilmGrab",
+   "creditUrl": "https://film-grab.com/2014/08/01/dr-strangelove-or-how-i-learned-to-stop-worrying-and-love-the-bomb/"
+  }
+ ]
+}

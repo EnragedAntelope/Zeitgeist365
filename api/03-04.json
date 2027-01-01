@@ -1,0 +1,43 @@
+{
+ "date": "03-04",
+ "day": "March 4",
+ "channel": 64,
+ "options": [
+  {
+   "id": "03-04",
+   "title": "Imperial March Fourth",
+   "quote": "",
+   "show": "Star Wars",
+   "where": "Return of the Jedi (1983)",
+   "why": "The only date that's also a command. March forth. In formation.",
+   "kind": "holiday",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/03-04.webp",
+   "width": 1280,
+   "height": 544,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/03-04.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/03-04.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/03-04.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#03-04",
+   "credit": "FilmGrab",
+   "creditUrl": "https://film-grab.com/2014/07/22/return-of-the-jedi/"
+  },
+  {
+   "id": "03-04-2",
+   "title": "The Monsters Are Due on Maple Street",
+   "quote": "",
+   "show": "The Twilight Zone",
+   "where": "S1E22 · The Monsters Are Due on Maple Street · 1960",
+   "why": "The lights go out on one street and the neighbors do the rest. Check on yours. Nicely.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/03-04-2.webp",
+   "width": 709,
+   "height": 476,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/03-04-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/03-04-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/03-04-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#03-04-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

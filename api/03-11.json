@@ -1,0 +1,43 @@
+{
+ "date": "03-11",
+ "day": "March 11",
+ "channel": 71,
+ "options": [
+  {
+   "id": "03-11",
+   "title": "Don't Panic",
+   "quote": "Forty-two.",
+   "show": "The Hitchhiker's Guide to the Galaxy",
+   "where": "Garth Jennings (2005)",
+   "why": "Douglas Adams was born March 11, 1952, in Cambridge. Look up the initials and the double helix for a good time.",
+   "kind": "born",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/03-11.webp",
+   "width": 1280,
+   "height": 534,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/03-11.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/03-11.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/03-11.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#03-11",
+   "credit": "FilmGrab",
+   "creditUrl": "https://film-grab.com/2014/06/17/a-hitchhikers-guide-to-the-galaxy/"
+  },
+  {
+   "id": "03-11-2",
+   "title": "Dental Plan! Lisa Needs Braces!",
+   "quote": "Dental plan! Lisa needs braces!",
+   "show": "The Simpsons",
+   "where": "S4E17 · Last Exit to Springfield · 1993",
+   "why": "The union episode. Lisa needs braces. Dental plan. Lisa needs braces. You will be hearing this until tomorrow.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/03-11-2.webp",
+   "width": 517,
+   "height": 402,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/03-11-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/03-11-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/03-11-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#03-11-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

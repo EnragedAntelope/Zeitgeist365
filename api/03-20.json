@@ -1,0 +1,43 @@
+{
+ "date": "03-20",
+ "day": "March 20",
+ "channel": 80,
+ "options": [
+  {
+   "id": "03-20",
+   "title": "World Frog Day",
+   "quote": "",
+   "show": "Star Wars: The Mandalorian",
+   "where": "The Passenger (2020)",
+   "why": "It's World Frog Day. Please stop eating the nice lady's eggs, Grogu.",
+   "kind": "holiday",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/03-20.webp",
+   "width": 1280,
+   "height": 536,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/03-20.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/03-20.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/03-20.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#03-20",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  },
+  {
+   "id": "03-20-2",
+   "title": "The Masks",
+   "quote": "",
+   "show": "The Twilight Zone",
+   "where": "S5E25 · The Masks · 1964",
+   "why": "Four greedy heirs must wear hideous masks until midnight. Guess what happens at midnight.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/03-20-2.webp",
+   "width": 685,
+   "height": 495,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/03-20-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/03-20-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/03-20-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#03-20-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

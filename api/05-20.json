@@ -1,0 +1,61 @@
+{
+ "date": "05-20",
+ "day": "May 20",
+ "channel": 141,
+ "options": [
+  {
+   "id": "05-20",
+   "title": "World Bee Day",
+   "quote": "¡Ay, ay, ay, no me gusta!",
+   "show": "The Simpsons",
+   "where": "Bumblebee Man",
+   "why": "The UN wants you to appreciate pollinators. This one does sketch comedy on Channel Ocho.",
+   "kind": "holiday",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/05-20.webp",
+   "width": 960,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/05-20.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/05-20.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/05-20.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#05-20",
+   "credit": "Frinkiac",
+   "creditUrl": "https://frinkiac.com/caption/S05E12/402444"
+  },
+  {
+   "id": "05-20-2",
+   "title": "Chosen",
+   "quote": "",
+   "show": "Buffy the Vampire Slayer",
+   "where": "S7E22 · Chosen · 2003",
+   "why": "Buffy ended today by sharing. Seven seasons, one very big hole where Sunnydale used to be.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/05-20-2.webp",
+   "width": 1280,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/05-20-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/05-20-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/05-20-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#05-20-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  },
+  {
+   "id": "05-20-3",
+   "title": "I Want a Big One",
+   "quote": "I want a big one!",
+   "show": "It's a Wonderful Life",
+   "where": "Frank Capra (1946)",
+   "why": "James Stewart was born May 20, 1908, in Indiana, Pennsylvania, which has never stopped telling people about it.",
+   "kind": "born",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/05-20-3.webp",
+   "width": 960,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/05-20-3.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/05-20-3.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/05-20-3.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#05-20-3",
+   "credit": "FilmGrab",
+   "creditUrl": "https://film-grab.com/2014/12/24/its-a-wonderful-life/"
+  }
+ ]
+}

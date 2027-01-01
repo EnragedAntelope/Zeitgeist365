@@ -1,0 +1,43 @@
+{
+ "date": "07-11",
+ "day": "July 11",
+ "channel": 193,
+ "options": [
+  {
+   "id": "07-11",
+   "title": "Squishee Day",
+   "quote": "",
+   "show": "The Simpsons",
+   "where": "Boy-Scoutz 'n the Hood (1993)",
+   "why": "It's 7/11. Go get your free frozen drink, and do not ask for one made entirely of syrup.",
+   "kind": "holiday",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/07-11.webp",
+   "width": 960,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/07-11.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/07-11.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/07-11.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#07-11",
+   "credit": "Frinkiac",
+   "creditUrl": "https://frinkiac.com/caption/S05E08/234151"
+  },
+  {
+   "id": "07-11-2",
+   "title": "Mr. Burns Needs Blood",
+   "quote": "",
+   "show": "The Simpsons",
+   "where": "S2E22 · Blood Feud · 1991",
+   "why": "Bart gives a rare pint and the family gets a thank-you card. Then a letter. Then a giant Olmec head named Xt'Tapalatakettle.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/07-11-2.webp",
+   "width": 1280,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/07-11-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/07-11-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/07-11-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#07-11-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "date": "05-07",
+ "day": "May 7",
+ "channel": 128,
+ "options": [
+  {
+   "id": "05-07",
+   "title": "Popplers!",
+   "quote": "",
+   "show": "Futurama",
+   "where": "The Problem with Popplers (2000)",
+   "why": "First aired May 7, 2000. Pop a Poppler in your mouth. Then find out what they are.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/05-07.webp",
+   "width": 960,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/05-07.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/05-07.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/05-07.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#05-07",
+   "credit": "Morbotron",
+   "creditUrl": "https://morbotron.com/caption/S02E18/195987"
+  },
+  {
+   "id": "05-07-2",
+   "title": "Milhouse Is in Love",
+   "quote": "",
+   "show": "The Simpsons",
+   "where": "S3E23 · Bart's Friend Falls in Love · 1992",
+   "why": "Milhouse gets a girlfriend and Bart does not take it like an adult, because he's ten. There's also a subliminal vocabulary tape.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/05-07-2.webp",
+   "width": 576,
+   "height": 432,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/05-07-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/05-07-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/05-07-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#05-07-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

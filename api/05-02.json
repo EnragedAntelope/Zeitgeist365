@@ -1,0 +1,43 @@
+{
+ "date": "05-02",
+ "day": "May 2",
+ "channel": 123,
+ "options": [
+  {
+   "id": "05-02",
+   "title": "I Am Iron Man",
+   "quote": "The truth is... I am Iron Man.",
+   "show": "Iron Man",
+   "where": "Jon Favreau (2008)",
+   "why": "Iron Man opened in the U.S. on May 2, 2008. Everything after this is a post-credits scene.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/05-02.webp",
+   "width": 1280,
+   "height": 533,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/05-02.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/05-02.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/05-02.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#05-02",
+   "credit": "FilmGrab",
+   "creditUrl": "https://film-grab.com/2014/12/08/iron-man/"
+  },
+  {
+   "id": "05-02-2",
+   "title": "Marriage Retreat",
+   "quote": "",
+   "show": "The Simpsons",
+   "where": "S2E20 · The War of the Simpsons · 1991",
+   "why": "Homer embarrasses Marge at a party and sneaks off from counseling to catch a fish named General Sherman.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/05-02-2.webp",
+   "width": 1280,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/05-02-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/05-02-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/05-02-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#05-02-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "date": "02-29",
+ "day": "February 29",
+ "channel": 60,
+ "options": [
+  {
+   "id": "02-29",
+   "title": "Leap Day William",
+   "quote": "Real life is for March!",
+   "show": "30 Rock",
+   "where": "Leap Day (2012)",
+   "why": "He emerges from the Mariana Trench every four years to trade children's tears for candy. Poke your eyes, pull your hair, you forgot what clothes to wear!",
+   "kind": "holiday",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/02-29.webp",
+   "width": 400,
+   "height": 225,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/02-29.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/02-29.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/02-29.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#02-29",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  },
+  {
+   "id": "02-29-2",
+   "title": "Who Are You?",
+   "quote": "",
+   "show": "Buffy the Vampire Slayer",
+   "where": "S4E16 · Who Are You? · 2000",
+   "why": "Aired on an actual Leap Day, which suits it: Buffy and Faith have swapped bodies and nobody is quite where they should be.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/02-29-2.webp",
+   "width": 1002,
+   "height": 576,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/02-29-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/02-29-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/02-29-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#02-29-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "date": "06-05",
+ "day": "June 5",
+ "channel": 157,
+ "options": [
+  {
+   "id": "06-05",
+   "title": "Hug a Totoro",
+   "quote": "",
+   "show": "My Neighbor Totoro",
+   "where": "Hayao Miyazaki (1988)",
+   "why": "It's World Environment Day. Be polite to the big camphor tree. Share your umbrella.",
+   "kind": "holiday",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/06-05.webp",
+   "width": 1280,
+   "height": 692,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/06-05.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/06-05.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/06-05.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#06-05",
+   "credit": "FilmGrab",
+   "creditUrl": "https://film-grab.com/2020/04/06/my-neighbour-totoro/"
+  }
+ ]
+}

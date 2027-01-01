@@ -1,0 +1,61 @@
+{
+ "date": "03-30",
+ "day": "March 30",
+ "channel": 90,
+ "options": [
+  {
+   "id": "03-30",
+   "title": "The New Fourth of July",
+   "quote": "March 30: the new Fourth of July.",
+   "show": "The Simpsons",
+   "where": "Do Pizza Bots Dream of Electric Guitars (2021)",
+   "why": "Light the fuse. Explain nothing.",
+   "kind": "said",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/03-30.webp",
+   "width": 1280,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/03-30.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/03-30.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/03-30.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#03-30",
+   "credit": "Frinkiac",
+   "creditUrl": "https://frinkiac.com/caption/S32E15/825366"
+  },
+  {
+   "id": "03-30-2",
+   "title": "I Won't Leave You",
+   "quote": "",
+   "show": "Star Wars: Rebels",
+   "where": "S2E20 · Twilight of the Apprentice · 2016",
+   "why": "Ahsoka vs. Darth Vader inside a Sith temple. His mask splits, he says her name, and the couch gets very quiet.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/03-30-2.webp",
+   "width": 1280,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/03-30-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/03-30-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/03-30-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#03-30-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  },
+  {
+   "id": "03-30-3",
+   "title": "Jump in the Line",
+   "quote": "",
+   "show": "Beetlejuice",
+   "where": "Tim Burton (1988)",
+   "why": "Beetlejuice opened March 30, 1988. Don't say the name more than twice today.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/03-30-3.webp",
+   "width": 1280,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/03-30-3.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/03-30-3.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/03-30-3.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#03-30-3",
+   "credit": "FilmGrab",
+   "creditUrl": "https://film-grab.com/2014/12/03/beetlejuice/"
+  }
+ ]
+}

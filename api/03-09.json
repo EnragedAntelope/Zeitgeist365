@@ -1,0 +1,43 @@
+{
+ "date": "03-09",
+ "day": "March 9",
+ "channel": 69,
+ "options": [
+  {
+   "id": "03-09",
+   "title": "Barbie's Birthday",
+   "quote": "",
+   "show": "Barbie",
+   "where": "Greta Gerwig (2023)",
+   "why": "Barbie debuted at the New York Toy Fair on March 9, 1959. Nobody tell Malibu Stacy.",
+   "kind": "born",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/03-09.webp",
+   "width": 1280,
+   "height": 640,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/03-09.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/03-09.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/03-09.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#03-09",
+   "credit": "FilmGrab",
+   "creditUrl": "https://film-grab.com/2023/12/05/barbie/"
+  },
+  {
+   "id": "03-09-2",
+   "title": "NO KILL I",
+   "quote": "I'm a doctor, not a bricklayer!",
+   "show": "Star Trek",
+   "where": "S1E25 · The Devil in the Dark · 1967",
+   "why": "Spock mind-melds with an angry pizza and learns she's only a mother. \"The Devil in the Dark\" is peak Trek.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/03-09-2.webp",
+   "width": 1280,
+   "height": 960,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/03-09-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/03-09-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/03-09-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#03-09-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

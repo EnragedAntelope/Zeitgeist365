@@ -1,0 +1,25 @@
+{
+ "date": "01-20",
+ "day": "January 20",
+ "channel": 20,
+ "options": [
+  {
+   "id": "01-20",
+   "title": "Gordon Cole's Birthday (LOUD)",
+   "quote": "THIS, I CAN HEAR!",
+   "show": "Twin Peaks",
+   "where": "David Lynch as FBI chief Gordon Cole",
+   "why": "David Lynch was born January 20, 1946, in Missoula, Montana. Eagle Scout. SPEAK UP.",
+   "kind": "born",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/01-20.webp",
+   "width": 1280,
+   "height": 960,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/01-20.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/01-20.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/01-20.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#01-20",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

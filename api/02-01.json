@@ -1,0 +1,43 @@
+{
+ "date": "02-01",
+ "day": "February 1",
+ "channel": 32,
+ "options": [
+  {
+   "id": "02-01",
+   "title": "Cherry Stem Day",
+   "quote": "",
+   "show": "Twin Peaks",
+   "where": "Audrey Horne",
+   "why": "Sherilyn Fenn was born February 1, 1965. Tie a knot in it.",
+   "kind": "born",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/02-01.webp",
+   "width": 1280,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/02-01.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/02-01.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/02-01.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#02-01",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  },
+  {
+   "id": "02-01-2",
+   "title": "Fire Drill Day",
+   "quote": "",
+   "show": "The Office",
+   "where": "S5E14 · Stress Relief (1) · 2009",
+   "why": "Dwight checks the temperature of the door handle and Angela throws a cat into the ceiling. Please review your exits.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/02-01-2.webp",
+   "width": 980,
+   "height": 551,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/02-01-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/02-01-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/02-01-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#02-01-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

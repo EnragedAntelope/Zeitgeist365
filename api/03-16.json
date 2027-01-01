@@ -1,0 +1,43 @@
+{
+ "date": "03-16",
+ "day": "March 16",
+ "channel": 76,
+ "options": [
+  {
+   "id": "03-16",
+   "title": "To Alcohol!",
+   "quote": "To alcohol! The cause of, and solution to, all of life's problems.",
+   "show": "The Simpsons",
+   "where": "Homer vs. the Eighteenth Amendment (1997)",
+   "why": "First aired March 16, 1997. A sensible warm-up for tomorrow.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/03-16.webp",
+   "width": 960,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/03-16.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/03-16.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/03-16.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#03-16",
+   "credit": "Frinkiac",
+   "creditUrl": "https://frinkiac.com/caption/S08E18/1306055"
+  },
+  {
+   "id": "03-16-2",
+   "title": "Little Girl Lost",
+   "quote": "",
+   "show": "The Twilight Zone",
+   "where": "S3E26 · Little Girl Lost · 1962",
+   "why": "She rolls out of bed and into the fourth dimension. Homer took the same trip thirty-odd years later and it cost a lot more to animate.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/03-16-2.webp",
+   "width": 500,
+   "height": 375,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/03-16-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/03-16-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/03-16-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#03-16-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

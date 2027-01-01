@@ -1,0 +1,43 @@
+{
+ "date": "02-03",
+ "day": "February 3",
+ "channel": 34,
+ "options": [
+  {
+   "id": "02-03",
+   "title": "I'll Just Put This Over Here",
+   "quote": "I'll just put this over here with the rest of the fire.",
+   "show": "The IT Crowd",
+   "where": "Calamity Jen (2006)",
+   "why": "The IT Crowd opened with a double bill on February 3, 2006. Have you tried turning it off and on again?",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/02-03.webp",
+   "width": 1280,
+   "height": 703,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/02-03.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/02-03.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/02-03.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#02-03",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  },
+  {
+   "id": "02-03-2",
+   "title": "I Didn't Do It Day",
+   "quote": "I didn't do it.",
+   "show": "The Simpsons",
+   "where": "S5E12 · Bart Gets Famous · 1994",
+   "why": "Bart becomes a star on the strength of four words. Say your line and get off the stage.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/02-03-2.webp",
+   "width": 510,
+   "height": 384,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/02-03-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/02-03-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/02-03-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#02-03-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

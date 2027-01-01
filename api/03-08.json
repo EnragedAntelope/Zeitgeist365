@@ -1,0 +1,43 @@
+{
+ "date": "03-08",
+ "day": "March 8",
+ "channel": 68,
+ "options": [
+  {
+   "id": "03-08",
+   "title": "Into the Garbage Chute, Flyboy",
+   "quote": "Somebody has to save our skins. Into the garbage chute, flyboy!",
+   "show": "Star Wars",
+   "where": "A New Hope (1977)",
+   "why": "It's International Women's Day. The princess ended up running her own rescue.",
+   "kind": "holiday",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/03-08.webp",
+   "width": 1280,
+   "height": 544,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/03-08.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/03-08.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/03-08.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#03-08",
+   "credit": "FilmGrab",
+   "creditUrl": "https://film-grab.com/2014/07/21/star-wars/"
+  },
+  {
+   "id": "03-08-2",
+   "title": "Welcome to Brainerd",
+   "quote": "",
+   "show": "Fargo",
+   "where": "The Coen brothers (1996)",
+   "why": "Fargo opened March 8, 1996. Paul Bunyan is keeping an eye on things. Oh yah.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/03-08-2.webp",
+   "width": 988,
+   "height": 553,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/03-08-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/03-08-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/03-08-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#03-08-2",
+   "credit": "FilmGrab",
+   "creditUrl": "https://film-grab.com/2012/07/10/fargo/"
+  }
+ ]
+}

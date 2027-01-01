@@ -1,0 +1,61 @@
+{
+ "date": "03-19",
+ "day": "March 19",
+ "channel": 79,
+ "options": [
+  {
+   "id": "03-19",
+   "title": "Lisa's Wedding",
+   "quote": "",
+   "show": "The Simpsons",
+   "where": "Lisa's Wedding (1995)",
+   "why": "First aired March 19, 1995, and set in the far-off future of 2010. We never did get those sky cows.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/03-19.webp",
+   "width": 960,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/03-19.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/03-19.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/03-19.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#03-19",
+   "credit": "Frinkiac",
+   "creditUrl": "https://frinkiac.com/caption/S06E19/1110026"
+  },
+  {
+   "id": "03-19-2",
+   "title": "A Bicyclops Built for Two",
+   "quote": "",
+   "show": "Futurama",
+   "where": "S2E13 · A Bicyclops Built for Two · 2000",
+   "why": "Leela meets the only other cyclops in the universe. He is awful. His castle has a lot of suspicious towers.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/03-19-2.webp",
+   "width": 1280,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/03-19-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/03-19-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/03-19-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#03-19-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  },
+  {
+   "id": "03-19-3",
+   "title": "The Lady in the Radiator",
+   "quote": "In heaven, everything is fine.",
+   "show": "Eraserhead",
+   "where": "David Lynch (1977)",
+   "why": "David Lynch's first feature premiered on March 19, 1977. By his own count, twenty-five people came. It never really left.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/03-19-3.webp",
+   "width": 690,
+   "height": 573,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/03-19-3.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/03-19-3.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/03-19-3.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#03-19-3",
+   "credit": "FilmGrab",
+   "creditUrl": "https://film-grab.com/2013/02/01/eraserhead/"
+  }
+ ]
+}

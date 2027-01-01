@@ -1,0 +1,61 @@
+{
+ "date": "01-08",
+ "day": "January 8",
+ "channel": 8,
+ "options": [
+  {
+   "id": "01-08",
+   "title": "Roy Batty's Incept Date",
+   "quote": "I've seen things you people wouldn't believe.",
+   "show": "Blade Runner",
+   "where": "Ridley Scott (1982)",
+   "why": "Replicant N6MAA10816, a.k.a. Roy Batty, was activated January 8, 2016. Four-year lifespan, one perfect monologue.",
+   "kind": "canon",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/01-08.webp",
+   "width": 1024,
+   "height": 427,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/01-08.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/01-08.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/01-08.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#01-08",
+   "credit": "FilmGrab",
+   "creditUrl": "https://film-grab.com/2010/06/23/blade-runner/"
+  },
+  {
+   "id": "01-08-2",
+   "title": "Who Keeps Atlantis Off the Maps?",
+   "quote": "Who controls the British crown? Who keeps the metric system down? We do! We do!",
+   "show": "The Simpsons",
+   "where": "S6E12 · Homer the Great · 1995",
+   "why": "The Stonecutters episode. If you have a birthmark shaped like their crest, please report to the lodge.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/01-08-2.webp",
+   "width": 517,
+   "height": 402,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/01-08-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/01-08-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/01-08-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#01-08-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  },
+  {
+   "id": "01-08-3",
+   "title": "The Goblin King's Birthday",
+   "quote": "",
+   "show": "Labyrinth",
+   "where": "Jim Henson (1986)",
+   "why": "David Bowie was born January 8, 1947. He shared it with Elvis and, in the Labyrinth, with several dozen goblins.",
+   "kind": "born",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/01-08-3.webp",
+   "width": 1280,
+   "height": 544,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/01-08-3.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/01-08-3.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/01-08-3.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#01-08-3",
+   "credit": "FilmGrab",
+   "creditUrl": "https://film-grab.com/2017/06/01/labyrinth/"
+  }
+ ]
+}

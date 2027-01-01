@@ -1,0 +1,43 @@
+{
+ "date": "03-17",
+ "day": "March 17",
+ "channel": 77,
+ "options": [
+  {
+   "id": "03-17",
+   "title": "Burn Them All",
+   "quote": "That's where I saw the leprechaun. He told me to burn things.",
+   "show": "The Simpsons",
+   "where": "This Little Wiggy (1998)",
+   "why": "Happy St. Patrick's Day from Ralph Wiggum's leprechaun. Please do not listen to him.",
+   "kind": "holiday",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/03-17.webp",
+   "width": 960,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/03-17.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/03-17.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/03-17.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#03-17",
+   "credit": "Frinkiac",
+   "creditUrl": "https://frinkiac.com/caption/S09E18/618493"
+  },
+  {
+   "id": "03-17-2",
+   "title": "Homer Loves Flanders",
+   "quote": "",
+   "show": "The Simpsons",
+   "where": "S5E16 · Homer Loves Flanders · 1994",
+   "why": "Homer discovers Ned is a great guy and becomes unbearable about it. Happy St. Patrick's Day from Moe's, where hugs look like this.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/03-17-2.webp",
+   "width": 510,
+   "height": 384,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/03-17-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/03-17-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/03-17-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#03-17-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

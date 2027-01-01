@@ -1,0 +1,43 @@
+{
+ "date": "11-14",
+ "day": "November 14",
+ "channel": 319,
+ "options": [
+  {
+   "id": "11-14",
+   "title": "Slurm Day",
+   "quote": "",
+   "show": "Futurama",
+   "where": "Fry and the Slurm Factory (1999)",
+   "why": "First aired November 14, 1999. It's highly addictive. Whimmy wham wham wozzle!",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/11-14.webp",
+   "width": 960,
+   "height": 556,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/11-14.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/11-14.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/11-14.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#11-14",
+   "credit": "Morbotron",
+   "creditUrl": "https://morbotron.com/caption/S02E04/58349"
+  },
+  {
+   "id": "11-14-2",
+   "title": "Saturdays of Thunder",
+   "quote": "",
+   "show": "The Simpsons",
+   "where": "S3E9 · Saturdays of Thunder · 1991",
+   "why": "Soapbox derby season. Homer learns he knows nothing about his son, and reads Bill Cosby's book about it, which has aged terribly.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/11-14-2.webp",
+   "width": 518,
+   "height": 402,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/11-14-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/11-14-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/11-14-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#11-14-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

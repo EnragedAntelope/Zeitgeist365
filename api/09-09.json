@@ -1,0 +1,25 @@
+{
+ "date": "09-09",
+ "day": "September 9",
+ "channel": 253,
+ "options": [
+  {
+   "id": "09-09",
+   "title": "First Actual Computer Bug",
+   "quote": "The only good bug is a dead bug!",
+   "show": "Starship Troopers",
+   "where": "Paul Verhoeven (1997)",
+   "why": "On September 9, 1947, engineers taped a dead moth into the Harvard Mark II logbook. Would you like to know more?",
+   "kind": "real",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/09-09.webp",
+   "width": 1280,
+   "height": 701,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/09-09.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/09-09.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/09-09.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#09-09",
+   "credit": "FilmGrab",
+   "creditUrl": "https://film-grab.com/2016/11/23/starship-troopers/"
+  }
+ ]
+}

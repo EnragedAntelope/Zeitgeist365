@@ -1,0 +1,25 @@
+{
+ "date": "07-21",
+ "day": "July 21",
+ "channel": 203,
+ "options": [
+  {
+   "id": "07-21",
+   "title": "Nanu Nanu",
+   "quote": "Nanu nanu.",
+   "show": "Mork & Mindy",
+   "where": "ABC (1978-1982)",
+   "why": "Robin Williams was born July 21, 1951. Shazbot, we miss him.",
+   "kind": "born",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/07-21.webp",
+   "width": 512,
+   "height": 384,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/07-21.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/07-21.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/07-21.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#07-21",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

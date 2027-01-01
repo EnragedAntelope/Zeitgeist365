@@ -1,0 +1,43 @@
+{
+ "date": "03-05",
+ "day": "March 5",
+ "channel": 65,
+ "options": [
+  {
+   "id": "03-05",
+   "title": "I Was Saying Boo-urns",
+   "quote": "I was saying \"Boo-urns.\"",
+   "show": "The Simpsons",
+   "where": "A Star Is Burns (1995)",
+   "why": "First aired March 5, 1995. Matt Groening took his name off this one. Hans Moleman did not.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/03-05.webp",
+   "width": 960,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/03-05.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/03-05.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/03-05.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#03-05",
+   "credit": "Frinkiac",
+   "creditUrl": "https://frinkiac.com/caption/S06E18/1054971"
+  },
+  {
+   "id": "03-05-2",
+   "title": "Family Reunion, and Farewell",
+   "quote": "",
+   "show": "Star Wars: Rebels",
+   "where": "S4E15 · Family Reunion – and Farewell · 2018",
+   "why": "Rebels ended today with space whales, and it absolutely worked.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/03-05-2.webp",
+   "width": 1280,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/03-05-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/03-05-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/03-05-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#03-05-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

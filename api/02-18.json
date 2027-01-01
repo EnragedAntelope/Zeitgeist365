@@ -1,0 +1,43 @@
+{
+ "date": "02-18",
+ "day": "February 18",
+ "channel": 49,
+ "options": [
+  {
+   "id": "02-18",
+   "title": "Justice for Pluto",
+   "quote": "Pluto's a planet.",
+   "show": "Rick and Morty",
+   "where": "Something Ricked This Way Comes (2014)",
+   "why": "Clyde Tombaugh discovered Pluto on February 18, 1930. Jerry Smith will die on this hill.",
+   "kind": "real",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/02-18.webp",
+   "width": 698,
+   "height": 399,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/02-18.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/02-18.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/02-18.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#02-18",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  },
+  {
+   "id": "02-18-2",
+   "title": "The Call of the Simpsons",
+   "quote": "",
+   "show": "The Simpsons",
+   "where": "S1E7 · The Call of the Simpsons · 1990",
+   "why": "Homer buys an RV, loses it off a cliff, and gets mistaken for Bigfoot. A perfect camping trip, by his standards.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/02-18-2.webp",
+   "width": 1280,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/02-18-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/02-18-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/02-18-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#02-18-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

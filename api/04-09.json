@@ -1,0 +1,43 @@
+{
+ "date": "04-09",
+ "day": "April 9",
+ "channel": 100,
+ "options": [
+  {
+   "id": "04-09",
+   "title": "Professor Farnsworth's Birthday",
+   "quote": "Hubert J. Farnsworth was born April 9, 2851, in New New York's nerdiest slum, Hell's Laboratory.",
+   "show": "Futurama",
+   "where": "A Clone of My Own (2000)",
+   "why": "Good news, everyone! It's the Professor's birthday, and this episode aired on April 9 too. (The film says 2851. He is shaving ten years off.)",
+   "kind": "canon",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/04-09.webp",
+   "width": 860,
+   "height": 607,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/04-09.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/04-09.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/04-09.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#04-09",
+   "credit": "Morbotron",
+   "creditUrl": "https://morbotron.com/caption/S02E15/242075"
+  },
+  {
+   "id": "04-09-2",
+   "title": "Sideshow Bob Gets Married",
+   "quote": "",
+   "show": "The Simpsons",
+   "where": "S3E21 · Black Widower · 1992",
+   "why": "Selma finds love with a reformed felon. The clues were there: a hotel room with a gas fireplace and a burning hatred of MacGyver.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/04-09-2.webp",
+   "width": 800,
+   "height": 600,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/04-09-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/04-09-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/04-09-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#04-09-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "date": "11-11",
+ "day": "November 11",
+ "channel": 316,
+ "options": [
+  {
+   "id": "11-11",
+   "title": "Eleven Day",
+   "quote": "Friends don't lie.",
+   "show": "Stranger Things",
+   "where": "Chapter Five: Dig Dug (2017)",
+   "why": "11/11 belongs to Eleven. Leave out an Eggo. (It's also Nigel Tufnel Day, which is one louder, isn't it?)",
+   "kind": "holiday",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/11-11.webp",
+   "width": 1280,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/11-11.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/11-11.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/11-11.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#11-11",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

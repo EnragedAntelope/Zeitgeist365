@@ -1,0 +1,25 @@
+{
+ "date": "04-08",
+ "day": "April 8",
+ "channel": 99,
+ "options": [
+  {
+   "id": "04-08",
+   "title": "Wrapped in Plastic",
+   "quote": "She's dead... wrapped in plastic.",
+   "show": "Twin Peaks",
+   "where": "Pilot (1990)",
+   "why": "Twin Peaks premiered April 8, 1990, and television has been chasing it ever since.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/04-08.webp",
+   "width": 1280,
+   "height": 960,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/04-08.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/04-08.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/04-08.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#04-08",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

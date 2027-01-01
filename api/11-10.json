@@ -1,0 +1,43 @@
+{
+ "date": "11-10",
+ "day": "November 10",
+ "channel": 315,
+ "options": [
+  {
+   "id": "11-10",
+   "title": "It Is Happening Again",
+   "quote": "It is happening again.",
+   "show": "Twin Peaks",
+   "where": "Lonely Souls (1990)",
+   "why": "Laura Palmer's killer was finally revealed on November 10, 1990. We won't say who, but don't use the good mirror.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/11-10.webp",
+   "width": 1280,
+   "height": 960,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/11-10.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/11-10.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/11-10.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#11-10",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  },
+  {
+   "id": "11-10-2",
+   "title": "Almost Got 'Im",
+   "quote": "I threw a rock at him! ...It was a big rock.",
+   "show": "Batman: The Animated Series",
+   "where": "S1E35 · Almost Got 'Im · 1992",
+   "why": "Gotham's villains play poker and swap stories of the one that got away. Killer Croc gives it his best.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/11-10-2.webp",
+   "width": 992,
+   "height": 662,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/11-10-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/11-10-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/11-10-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#11-10-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

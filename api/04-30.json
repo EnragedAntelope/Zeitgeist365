@@ -1,0 +1,43 @@
+{
+ "date": "04-30",
+ "day": "April 30",
+ "channel": 121,
+ "options": [
+  {
+   "id": "04-30",
+   "title": "This, Jen, Is the Internet",
+   "quote": "This, Jen, is the Internet.",
+   "show": "The IT Crowd",
+   "where": "The Speech (2008)",
+   "why": "CERN put the World Wide Web in the public domain on April 30, 1993. Please return it to Big Ben when you're done.",
+   "kind": "real",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/04-30.webp",
+   "width": 1280,
+   "height": 703,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/04-30.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/04-30.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/04-30.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#04-30",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  },
+  {
+   "id": "04-30-2",
+   "title": "'Round Springfield",
+   "quote": "You've made an old jazz man happy, Lisa.",
+   "show": "The Simpsons",
+   "where": "S6E22 · Round Springfield · 1995",
+   "why": "Goodbye, Bleeding Gums Murphy. The sky itself joins in for one last number. Jazz, man.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/04-30-2.webp",
+   "width": 517,
+   "height": 402,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/04-30-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/04-30-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/04-30-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#04-30-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

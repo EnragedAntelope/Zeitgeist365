@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><title>Zeitgeist365 widget</title>
+<meta name="claude:search" content="A small embeddable widget that shows one TV or movie screenshot for today's date with its quote and a link to the full calendar. It fills whatever frame it is placed in.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="captions.css">
+<style>
+html,body{height:100%;margin:0}body{background:#000;color-scheme:light}
+a{position:relative;display:block;height:100%;container-type:inline-size;overflow:hidden;color:#fff8e6;text-decoration:none}
+img{width:100%;height:100%;object-fit:contain;display:block}
+b{position:absolute;top:0;left:50%;transform:translateX(-50%);background:#2a1533;color:#f6b81a;padding:3px 14px 5px;border-radius:0 0 10px 10px;font:400 clamp(16px,4.4cqw,30px)/1.1 Caprasimo,Georgia,serif;white-space:nowrap}
+</style>
+</head>
+<body>
+<a id="w" target="_blank" rel="noopener"><img id="i" alt=""><b id="d"></b><p class="sub" id="s"></p></a>
+<script src="days.js"></script>
+<script>
+// Options: ?date=MM-DD shows a fixed day, ?option=2 a fixed screenshot, ?caption=0 hides the text
+{
+const $=id=>document.getElementById(id),Q=new URLSearchParams(location.search),two=n=>String(n).padStart(2,'0');
+const M='January February March April May June July August September October November December'.split(' ');
+const now=()=>{const d=new Date();return two(d.getMonth()+1)+'-'+two(d.getDate())};
+let shown='';
+function draw(){
+  const md=DAYS[Q.get('date')]?Q.get('date'):now();if(md===shown)return;shown=md;
+  const v=DAYS[md],n=+Q.get('option')||0,o=v[n-1]||v[Math.random()*v.length|0],text=Q.get('caption')!=='0';
+  $('w').dataset.theme=o.theme;$('w').href='index.html#'+o.id;$('i').src='img/'+o.id+'.webp';$('i').alt=o.show+': '+(o.quote||o.title);
+  $('d').textContent=M[+md.slice(0,2)-1]+' '+ +md.slice(3);$('d').hidden=!text;$('s').textContent=text&&!o.baked?(o.quote||o.title).replace(/ \/ /g,'\n'):'';$('w').classList.toggle('clear',!!(o.clear&&text));$('s').classList.toggle('long',o.quote.length>85);
+}
+draw();setInterval(draw,60000);
+}
+</script>
+</body>
+</html>

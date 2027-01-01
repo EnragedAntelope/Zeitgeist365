@@ -1,0 +1,43 @@
+{
+ "date": "06-09",
+ "day": "June 9",
+ "channel": 161,
+ "options": [
+  {
+   "id": "06-09",
+   "title": "So This Is How Liberty Dies",
+   "quote": "So this is how liberty dies. With thunderous applause.",
+   "show": "Star Wars",
+   "where": "Revenge of the Sith (2005)",
+   "why": "Natalie Portman was born June 9, 1981. She reportedly skipped the Phantom Menace premiere to study for finals.",
+   "kind": "born",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/06-09.webp",
+   "width": 1280,
+   "height": 544,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/06-09.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/06-09.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/06-09.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#06-09",
+   "credit": "FilmGrab",
+   "creditUrl": "https://film-grab.com/2020/07/13/star-wars-episode-iii-revenge-of-the-sith/"
+  },
+  {
+   "id": "06-09-2",
+   "title": "Marty McFly's Birthday (Sort Of)",
+   "quote": "This is heavy.",
+   "show": "Back to the Future",
+   "where": "Robert Zemeckis (1985)",
+   "why": "Michael J. Fox was born June 9, 1961. He shot this movie at night and a sitcom by day, and slept in 2015.",
+   "kind": "born",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/06-09-2.webp",
+   "width": 1280,
+   "height": 693,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/06-09-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/06-09-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/06-09-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#06-09-2",
+   "credit": "FilmGrab",
+   "creditUrl": "https://film-grab.com/2015/10/20/back-to-the-future/"
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "date": "07-03",
+ "day": "July 3",
+ "channel": 185,
+ "options": [
+  {
+   "id": "07-03",
+   "title": "Scoops Ahoy",
+   "quote": "Ahoy, ladies!",
+   "show": "Stranger Things",
+   "where": "Season 3 (2019)",
+   "why": "Season 3 unfolds over the days before July 4, 1985. Back to the Future opened July 3 that year, and Steve and Robin stumbled into a showing.",
+   "kind": "canon",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/07-03.webp",
+   "width": 1280,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/07-03.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/07-03.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/07-03.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#07-03",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  },
+  {
+   "id": "07-03-2",
+   "title": "Please Excuse the Crudity of This Model",
+   "quote": "Please excuse the crudity of this model.",
+   "show": "Back to the Future",
+   "where": "Robert Zemeckis (1985)",
+   "why": "Back to the Future opened July 3, 1985. Doc didn't have time to build it to scale or to paint it.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/07-03-2.webp",
+   "width": 1280,
+   "height": 693,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/07-03-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/07-03-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/07-03-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#07-03-2",
+   "credit": "FilmGrab",
+   "creditUrl": "https://film-grab.com/2015/10/20/back-to-the-future/"
+  }
+ ]
+}

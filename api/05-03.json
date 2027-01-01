@@ -1,0 +1,25 @@
+{
+ "date": "05-03",
+ "day": "May 3",
+ "channel": 124,
+ "options": [
+  {
+   "id": "05-03",
+   "title": "Something of a Scientist Myself",
+   "quote": "You know, I'm something of a scientist myself.",
+   "show": "Spider-Man",
+   "where": "Sam Raimi (2002)",
+   "why": "Spider-Man swung into U.S. theaters on May 3, 2002, and handed the internet a template for life.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/05-03.webp",
+   "width": 1022,
+   "height": 552,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/05-03.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/05-03.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/05-03.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#05-03",
+   "credit": "FilmGrab",
+   "creditUrl": "https://film-grab.com/2014/10/15/spider-man/"
+  }
+ ]
+}

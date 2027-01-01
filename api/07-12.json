@@ -1,0 +1,25 @@
+{
+ "date": "07-12",
+ "day": "July 12",
+ "channel": 194,
+ "options": [
+  {
+   "id": "07-12",
+   "title": "Disco Demolition Day",
+   "quote": "Disco Stu doesn't advertise.",
+   "show": "The Simpsons",
+   "where": "Disco Stu",
+   "why": "On July 12, 1979, a Chicago stadium blew up a crate of disco records and started a riot. Disco Stu never recovered.",
+   "kind": "real",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/07-12.webp",
+   "width": 960,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/07-12.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/07-12.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/07-12.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#07-12",
+   "credit": "Frinkiac",
+   "creditUrl": "https://frinkiac.com/caption/S07E13/264181"
+  }
+ ]
+}

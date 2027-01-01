@@ -1,0 +1,43 @@
+{
+ "date": "11-24",
+ "day": "November 24",
+ "channel": 329,
+ "options": [
+  {
+   "id": "11-24",
+   "title": "D.B. Cooper Day",
+   "quote": "",
+   "show": "Twin Peaks",
+   "where": "Special Agent Dale Bartholomew Cooper",
+   "why": "On November 24, 1971, \"D.B. Cooper\" jumped out of a 727 over Washington with $200,000. Note the initials of Twin Peaks' favorite FBI man.",
+   "kind": "real",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/11-24.webp",
+   "width": 1280,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/11-24.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/11-24.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/11-24.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#11-24",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  },
+  {
+   "id": "11-24-2",
+   "title": "We Put the Spring in Springfield",
+   "quote": "",
+   "show": "The Simpsons",
+   "where": "S8E5 · Bart After Dark · 1996",
+   "why": "Bart gets a job as the doorman of the Maison Derriere. Then there's a musical number so good the town votes to keep the place open.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/11-24-2.webp",
+   "width": 512,
+   "height": 384,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/11-24-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/11-24-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/11-24-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#11-24-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "date": "10-02",
+ "day": "October 2",
+ "channel": 276,
+ "options": [
+  {
+   "id": "10-02",
+   "title": "Name Your Car Day",
+   "quote": "I am the voice of the Knight Industries Two Thousand.",
+   "show": "Knight Rider",
+   "where": "K.I.T.T. the Cat (1983)",
+   "why": "It's National Name Your Car Day. Your Corolla deserves a voice by William Daniels.",
+   "kind": "holiday",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/10-02.webp",
+   "width": 720,
+   "height": 534,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/10-02.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/10-02.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/10-02.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#10-02",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  },
+  {
+   "id": "10-02-2",
+   "title": "Where Is Everybody?",
+   "quote": "",
+   "show": "The Twilight Zone",
+   "where": "S1E1 · Where is Everybody? · 1959",
+   "why": "The very first trip into the Twilight Zone. An empty town, a hot cup of coffee and a rack of paperbacks that know too much.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/10-02-2.webp",
+   "width": 1015,
+   "height": 768,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/10-02-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/10-02-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/10-02-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#10-02-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

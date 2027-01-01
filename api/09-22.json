@@ -1,0 +1,43 @@
+{
+ "date": "09-22",
+ "day": "September 22",
+ "channel": 266,
+ "options": [
+  {
+   "id": "09-22",
+   "title": "Hobbit Day",
+   "quote": "I don't know half of you half as well as I should like, and I like less than half of you half as well as you deserve.",
+   "show": "The Lord of the Rings",
+   "where": "The Fellowship of the Ring (2001)",
+   "why": "September 22 is Bilbo and Frodo's shared birthday. Hobbits give presents on theirs, so pay up.",
+   "kind": "canon",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/09-22.webp",
+   "width": 1280,
+   "height": 532,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/09-22.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/09-22.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/09-22.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#09-22",
+   "credit": "FilmGrab",
+   "creditUrl": "https://film-grab.com/2014/08/25/the-lord-of-the-rings-the-fellowship-of-the-ring/"
+  },
+  {
+   "id": "09-22-2",
+   "title": "Oceanic 815",
+   "quote": "",
+   "show": "Lost",
+   "where": "S1E1 · Pilot · 2004",
+   "why": "Six years of questions began today on a beach. Where are we? What's that noise? Who is going to write all this down?",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/09-22-2.webp",
+   "width": 1001,
+   "height": 635,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/09-22-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/09-22-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/09-22-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#09-22-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

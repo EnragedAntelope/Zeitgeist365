@@ -1,0 +1,25 @@
+{
+ "date": "01-02",
+ "day": "January 2",
+ "channel": 2,
+ "options": [
+  {
+   "id": "01-02",
+   "title": "Positronic Brain Day",
+   "quote": "",
+   "show": "Star Trek: The Next Generation",
+   "where": "Data's Day (1991)",
+   "why": "Isaac Asimov, whose positronic robots Data was built to honor, celebrated his birthday on January 2. Here the finest positronic brain in Starfleet learns to tap dance.",
+   "kind": "born",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/01-02.webp",
+   "width": 1280,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/01-02.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/01-02.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/01-02.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#01-02",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

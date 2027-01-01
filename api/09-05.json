@@ -1,0 +1,43 @@
+{
+ "date": "09-05",
+ "day": "September 5",
+ "channel": 249,
+ "options": [
+  {
+   "id": "09-05",
+   "title": "I'm Batman",
+   "quote": "I'm Batman.",
+   "show": "Batman",
+   "where": "Tim Burton (1989)",
+   "why": "Michael Keaton was born September 5, 1951. He wants you to tell all your friends about him.",
+   "kind": "born",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/09-05.webp",
+   "width": 1280,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/09-05.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/09-05.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/09-05.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#09-05",
+   "credit": "FilmGrab",
+   "creditUrl": "https://film-grab.com/2015/02/23/batman/"
+  },
+  {
+   "id": "09-05-2",
+   "title": "The Cat and the Claw",
+   "quote": "",
+   "show": "Batman: The Animated Series",
+   "where": "S1E1 · The Cat and the Claw · 1992",
+   "why": "The first episode of Batman: The Animated Series to air. Catwoman showed up immediately, because she has taste.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/09-05-2.webp",
+   "width": 224,
+   "height": 126,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/09-05-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/09-05-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/09-05-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#09-05-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

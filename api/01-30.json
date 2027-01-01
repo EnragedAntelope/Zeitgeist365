@@ -1,0 +1,43 @@
+{
+ "date": "01-30",
+ "day": "January 30",
+ "channel": 30,
+ "options": [
+  {
+   "id": "01-30",
+   "title": "Rooftop Concert Day",
+   "quote": "",
+   "show": "The Simpsons",
+   "where": "Homer's Barbershop Quartet (1993)",
+   "why": "The Beatles played their last public gig on a London roof on January 30, 1969. The Be Sharps did it later, and George Harrison noticed.",
+   "kind": "real",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/01-30.webp",
+   "width": 960,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/01-30.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/01-30.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/01-30.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#01-30",
+   "credit": "Frinkiac",
+   "creditUrl": "https://frinkiac.com/caption/S05E01/1307515"
+  },
+  {
+   "id": "01-30-2",
+   "title": "The Jerk Store Called",
+   "quote": "Well, the jerk store called, and they're running out of you!",
+   "show": "Seinfeld",
+   "where": "S8E13 · The Comeback · 1997",
+   "why": "George flies to Ohio to deliver a comeback. Yours will also arrive too late today, in the shower.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/01-30-2.webp",
+   "width": 907,
+   "height": 576,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/01-30-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/01-30-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/01-30-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#01-30-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

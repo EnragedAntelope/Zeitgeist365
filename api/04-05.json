@@ -1,0 +1,43 @@
+{
+ "date": "04-05",
+ "day": "April 5",
+ "channel": 96,
+ "options": [
+  {
+   "id": "04-05",
+   "title": "First Contact Day",
+   "quote": "",
+   "show": "Star Trek: Lower Decks",
+   "where": "Grounded (2022)",
+   "why": "On April 5, 2063, Zefram Cochrane breaks the warp barrier in Bozeman, Montana, and the Vulcans stop by. Three centuries later, it's a theme park.",
+   "kind": "canon",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/04-05.webp",
+   "width": 1280,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/04-05.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/04-05.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/04-05.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#04-05",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  },
+  {
+   "id": "04-05-2",
+   "title": "Guns for Hire",
+   "quote": "",
+   "show": "Star Wars: The Mandalorian",
+   "where": "S3E6 · Guns for Hire · 2023",
+   "why": "Quarren, Mon Calamari, Jack Black, Lizzo and Christopher Lloyd, all in one episode. Star Wars contains multitudes.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/04-05-2.webp",
+   "width": 1280,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/04-05-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/04-05-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/04-05-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#04-05-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

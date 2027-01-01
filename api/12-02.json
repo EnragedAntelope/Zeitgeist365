@@ -1,0 +1,43 @@
+{
+ "date": "12-02",
+ "day": "December 2",
+ "channel": 337,
+ "options": [
+  {
+   "id": "12-02",
+   "title": "Lucy Liubot",
+   "quote": "I love you as much as a man can love a computerized image of a gorgeous celebrity, which, it turns out, is a lot.",
+   "show": "Futurama",
+   "where": "I Dated a Robot (2001)",
+   "why": "Lucy Liu was born December 2, 1968. Don't date robots!",
+   "kind": "born",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/12-02.webp",
+   "width": 960,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/12-02.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/12-02.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/12-02.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#12-02",
+   "credit": "Morbotron",
+   "creditUrl": "https://morbotron.com/caption/S03E15/1171336"
+  },
+  {
+   "id": "12-02-2",
+   "title": "Lost in Hyperspace, Aged Ten",
+   "quote": "",
+   "show": "Star Wars: Skeleton Crew",
+   "where": "S1E1 · This Could Be a Real Adventure · 2024",
+   "why": "Four kids from the suburbs find a pirate ship in the woods and press a button. The Goonies, but with a droid with one eye.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/12-02-2.webp",
+   "width": 1280,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/12-02-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/12-02-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/12-02-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#12-02-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

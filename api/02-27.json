@@ -1,0 +1,43 @@
+{
+ "date": "02-27",
+ "day": "February 27",
+ "channel": 58,
+ "options": [
+  {
+   "id": "02-27",
+   "title": "Pokémon Day",
+   "quote": "Pikachu, I choose you!",
+   "show": "Pokémon",
+   "where": "Pokémon, I Choose You! (1997)",
+   "why": "Pokémon Red and Green launched in Japan on February 27, 1996. You still haven't caught them all.",
+   "kind": "holiday",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/02-27.webp",
+   "width": 638,
+   "height": 478,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/02-27.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/02-27.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/02-27.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#02-27",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  },
+  {
+   "id": "02-27-2",
+   "title": "Officer Bart",
+   "quote": "",
+   "show": "The Simpsons",
+   "where": "S3E18 · Separate Vocations · 1992",
+   "why": "Career test results are in: Bart should be a policeman and Lisa should be a homemaker. By the end of the week, Lisa is the one in detention.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/02-27-2.webp",
+   "width": 576,
+   "height": 432,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/02-27-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/02-27-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/02-27-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#02-27-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

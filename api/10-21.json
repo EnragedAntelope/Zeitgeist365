@@ -1,0 +1,61 @@
+{
+ "date": "10-21",
+ "day": "October 21",
+ "channel": 295,
+ "options": [
+  {
+   "id": "10-21",
+   "title": "Back to the Future Day",
+   "quote": "The future! Unbelievable!",
+   "show": "Back to the Future Part II",
+   "where": "Robert Zemeckis (1989)",
+   "why": "Doc, Marty and Jennifer arrive in Hill Valley at 4:29 p.m. on Wednesday, October 21, 2015. Still waiting on the hoverboard.",
+   "kind": "canon",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/10-21.webp",
+   "width": 1280,
+   "height": 693,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/10-21.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/10-21.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/10-21.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#10-21",
+   "credit": "FilmGrab",
+   "creditUrl": "https://film-grab.com/2015/10/21/back-to-the-future-ii/"
+  },
+  {
+   "id": "10-21-2",
+   "title": "Rosebud",
+   "quote": "Have the Rolling Stones killed.",
+   "show": "The Simpsons",
+   "where": "S5E4 · Rosebud · 1993",
+   "why": "Mr. Burns is miserable without Bobo the bear. Maggie, on the other side of town, is delighted with Bobo the bear.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/10-21-2.webp",
+   "width": 960,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/10-21-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/10-21-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/10-21-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#10-21-2",
+   "credit": "Frinkiac",
+   "creditUrl": "https://frinkiac.com/caption/S05E04/418084"
+  },
+  {
+   "id": "10-21-3",
+   "title": "Our Princess, Our General",
+   "quote": "",
+   "show": "Star Wars",
+   "where": "The Empire Strikes Back (1980)",
+   "why": "Carrie Fisher was born October 21, 1956. Princess, general, novelist, secret fixer of other people's scripts, and the funniest person in any room.",
+   "kind": "born",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/10-21-3.webp",
+   "width": 1280,
+   "height": 544,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/10-21-3.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/10-21-3.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/10-21-3.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#10-21-3",
+   "credit": "FilmGrab",
+   "creditUrl": "https://film-grab.com/2014/07/21/the-empire-strikes-back/"
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "date": "03-06",
+ "day": "March 6",
+ "channel": 66,
+ "options": [
+  {
+   "id": "03-06",
+   "title": "Big Book of British Smiles",
+   "quote": "The Big Book of British Smiles.",
+   "show": "The Simpsons",
+   "where": "Last Exit to Springfield (1993)",
+   "why": "It's National Dentist's Day. Dental plan! Lisa needs braces. Dental plan! Lisa needs braces.",
+   "kind": "holiday",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/03-06.webp",
+   "width": 960,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/03-06.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/03-06.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/03-06.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#03-06",
+   "credit": "Frinkiac",
+   "creditUrl": "https://frinkiac.com/caption/S04E17/249166"
+  },
+  {
+   "id": "03-06-2",
+   "title": "There Are Rules",
+   "quote": "This is not 'Nam. This is bowling. There are rules.",
+   "show": "The Big Lebowski",
+   "where": "The Coen brothers (1998)",
+   "why": "The Big Lebowski opened March 6, 1998, and flopped. That's just, like, the box office's opinion, man.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/03-06-2.webp",
+   "width": 851,
+   "height": 480,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/03-06-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/03-06-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/03-06-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#03-06-2",
+   "credit": "FilmGrab",
+   "creditUrl": "https://film-grab.com/2013/11/13/the-big-lebowski/"
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "date": "04-19",
+ "day": "April 19",
+ "channel": 110,
+ "options": [
+  {
+   "id": "04-19",
+   "title": "America, Meet the Simpsons",
+   "quote": "On April 19, 1987, America first met the Simpsons.",
+   "show": "The Simpsons",
+   "where": "The Simpsons 138th Episode Spectacular (1995)",
+   "why": "The very first Simpsons short, \"Good Night,\" ran on The Tracey Ullman Show on this date. They looked... different.",
+   "kind": "said",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/04-19.webp",
+   "width": 960,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/04-19.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/04-19.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/04-19.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#04-19",
+   "credit": "Frinkiac",
+   "creditUrl": "https://frinkiac.com/caption/S07E10/177219"
+  },
+  {
+   "id": "04-19-2",
+   "title": "Zen, or the Skill to Catch a Killer",
+   "quote": "",
+   "show": "Twin Peaks",
+   "where": "S1E3 · Zen, or the Skill to Catch a Killer · 1990",
+   "why": "One episode: Cooper throws rocks at bottles because of Tibet, the town's other red curtains get a visit, and the dream that changed television arrives.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/04-19-2.webp",
+   "width": 1280,
+   "height": 960,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/04-19-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/04-19-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/04-19-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#04-19-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

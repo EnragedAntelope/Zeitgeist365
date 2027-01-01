@@ -1,0 +1,43 @@
+{
+ "date": "06-02",
+ "day": "June 2",
+ "channel": 154,
+ "options": [
+  {
+   "id": "06-02",
+   "title": "The Red Wedding",
+   "quote": "The Lannisters send their regards.",
+   "show": "Game of Thrones",
+   "where": "The Rains of Castamere (2013)",
+   "why": "First aired June 2, 2013. Happy anniversary! Check what song the band is playing.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/06-02.webp",
+   "width": 1280,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/06-02.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/06-02.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/06-02.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#06-02",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  },
+  {
+   "id": "06-02-2",
+   "title": "The Obsolete Man",
+   "quote": "",
+   "show": "The Twilight Zone",
+   "where": "S2E29 · The Obsolete Man · 1961",
+   "why": "A librarian in a world with no books gets the last laugh on the State. Burgess Meredith, again, having a worse day, again.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/06-02-2.webp",
+   "width": 750,
+   "height": 439,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/06-02-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/06-02-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/06-02-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#06-02-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "date": "10-01",
+ "day": "October 1",
+ "channel": 275,
+ "options": [
+  {
+   "id": "10-01",
+   "title": "The Golden Ticket",
+   "quote": "",
+   "show": "Willy Wonka & the Chocolate Factory",
+   "where": "Mel Stuart (1971)",
+   "why": "Read the ticket: Wonka wants you at the gates on the first day of October at ten o'clock in the morning. Bring one family member. Touch nothing.",
+   "kind": "canon",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/10-01.webp",
+   "width": 1280,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/10-01.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/10-01.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/10-01.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#10-01",
+   "credit": "FilmGrab",
+   "creditUrl": "https://film-grab.com/2014/06/09/willy-wonka-and-the-chocolate-factory/"
+  },
+  {
+   "id": "10-01-2",
+   "title": "Oh, Streetcar!",
+   "quote": "You can always depend on the kindness of strangers!",
+   "show": "The Simpsons",
+   "where": "S4E2 · A Streetcar Named Marge · 1992",
+   "why": "Ned Flanders is a shockingly good Stanley Kowalski. Maggie, meanwhile, stages The Great Escape.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/10-01-2.webp",
+   "width": 960,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/10-01-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/10-01-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/10-01-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#10-01-2",
+   "credit": "Frinkiac",
+   "creditUrl": "https://frinkiac.com/caption/S04E02/970303"
+  }
+ ]
+}

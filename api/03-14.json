@@ -1,0 +1,25 @@
+{
+ "date": "03-14",
+ "day": "March 14",
+ "channel": 74,
+ "options": [
+  {
+   "id": "03-14",
+   "title": "Pi Is Exactly Three!",
+   "quote": "Pi is exactly three!",
+   "show": "The Simpsons",
+   "where": "Bye Bye Nerdie (2001)",
+   "why": "Happy Pi Day. Professor Frink is very sorry it had to come to that.",
+   "kind": "holiday",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/03-14.webp",
+   "width": 960,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/03-14.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/03-14.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/03-14.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#03-14",
+   "credit": "Frinkiac",
+   "creditUrl": "https://frinkiac.com/caption/S12E16/1110651"
+  }
+ ]
+}

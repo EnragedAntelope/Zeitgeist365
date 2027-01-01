@@ -1,0 +1,43 @@
+{
+ "date": "11-27",
+ "day": "November 27",
+ "channel": 332,
+ "options": [
+  {
+   "id": "11-27",
+   "title": "Grogu!",
+   "quote": "Grogu and I can feel each other's thoughts.",
+   "show": "Star Wars: The Mandalorian",
+   "where": "The Jedi (2020)",
+   "why": "On November 27, 2020, Baby Yoda got a name. He tilted his head, and so did everybody at home.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/11-27.webp",
+   "width": 1280,
+   "height": 535,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/11-27.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/11-27.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/11-27.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#11-27",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  },
+  {
+   "id": "11-27-2",
+   "title": "Gummi Venus de Milo",
+   "quote": "",
+   "show": "The Simpsons",
+   "where": "S6E9 · Homer Badman · 1994",
+   "why": "Homer steals the rarest gummi of them all, carved by artisans who work exclusively in the medium of gummi, and winds up on Rock Bottom.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/11-27-2.webp",
+   "width": 517,
+   "height": 402,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/11-27-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/11-27-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/11-27-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#11-27-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

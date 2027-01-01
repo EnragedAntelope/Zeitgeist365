@@ -1,0 +1,25 @@
+{
+ "date": "12-25",
+ "day": "December 25",
+ "channel": 360,
+ "options": [
+  {
+   "id": "12-25",
+   "title": "What's This?",
+   "quote": "What's this? What's this? There's color everywhere!",
+   "show": "The Nightmare Before Christmas",
+   "where": "Henry Selick (1993)",
+   "why": "Merry Christmas! If your gift has teeth, it came from Jack.",
+   "kind": "holiday",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/12-25.webp",
+   "width": 1280,
+   "height": 732,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/12-25.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/12-25.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/12-25.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#12-25",
+   "credit": "FilmGrab",
+   "creditUrl": "https://film-grab.com/2020/12/24/the-nightmare-before-christmas/"
+  }
+ ]
+}

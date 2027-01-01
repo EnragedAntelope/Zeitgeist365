@@ -1,0 +1,43 @@
+{
+ "date": "08-19",
+ "day": "August 19",
+ "channel": 232,
+ "options": [
+  {
+   "id": "08-19",
+   "title": "The Riker Maneuver",
+   "quote": "",
+   "show": "Star Trek: The Next Generation",
+   "where": "Jonathan Frakes as William Riker",
+   "why": "Gene Roddenberry was born August 19, 1921, and Jonathan Frakes on the same day in 1952. Swing a leg over a chair in tribute.",
+   "kind": "born",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/08-19.webp",
+   "width": 1280,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/08-19.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/08-19.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/08-19.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#08-19",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  },
+  {
+   "id": "08-19-2",
+   "title": "The Prisoner of Benda",
+   "quote": "",
+   "show": "Futurama",
+   "where": "S6E10 · The Prisoner of Benda · 2010",
+   "why": "Everyone swaps bodies and gets stuck. A writer with a math PhD proved a real theorem to get them all home again.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/08-19-2.webp",
+   "width": 1280,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/08-19-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/08-19-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/08-19-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#08-19-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "date": "10-14",
+ "day": "October 14",
+ "channel": 288,
+ "options": [
+  {
+   "id": "10-14",
+   "title": "Mmm... Forbidden Donut",
+   "quote": "Mmm... forbidden doughnut.",
+   "show": "The Simpsons",
+   "where": "Treehouse of Horror IV (1993)",
+   "why": "It's National Dessert Day. Worth a soul, easily.",
+   "kind": "holiday",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/10-14.webp",
+   "width": 960,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/10-14.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/10-14.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/10-14.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#10-14",
+   "credit": "Frinkiac",
+   "creditUrl": "https://frinkiac.com/caption/S05E05/211628"
+  },
+  {
+   "id": "10-14-2",
+   "title": "Nerds!",
+   "quote": "",
+   "show": "The Simpsons",
+   "where": "S5E3 · Homer Goes to College · 1993",
+   "why": "Homer finally goes to college, decides it's a 1980s movie, and keeps laughing at the physics professor for dropping his notes.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/10-14-2.webp",
+   "width": 960,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/10-14-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/10-14-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/10-14-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#10-14-2",
+   "credit": "Frinkiac",
+   "creditUrl": "https://frinkiac.com/caption/S05E03/795962"
+  },
+  {
+   "id": "10-14-3",
+   "title": "The Five-Dollar Shake",
+   "quote": "That's a pretty f***ing good milkshake.",
+   "show": "Pulp Fiction",
+   "where": "Quentin Tarantino (1994)",
+   "why": "Pulp Fiction opened across the US on October 14, 1994. It's milk and ice cream. They don't put bourbon in it or nothing.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/10-14-3.webp",
+   "width": 1024,
+   "height": 433,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/10-14-3.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/10-14-3.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/10-14-3.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#10-14-3",
+   "credit": "FilmGrab",
+   "creditUrl": "https://film-grab.com/2011/02/19/pulp-fiction/"
+  }
+ ]
+}

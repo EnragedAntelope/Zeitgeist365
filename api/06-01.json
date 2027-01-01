@@ -1,0 +1,43 @@
+{
+ "date": "06-01",
+ "day": "June 1",
+ "channel": 153,
+ "options": [
+  {
+   "id": "06-01",
+   "title": "The Inner Light",
+   "quote": "",
+   "show": "Star Trek: The Next Generation",
+   "where": "The Inner Light (1992)",
+   "why": "First aired June 1, 1992. Twenty-five minutes, an entire lifetime, one flute. Something in your eye?",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/06-01.webp",
+   "width": 1280,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/06-01.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/06-01.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/06-01.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#06-01",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  },
+  {
+   "id": "06-01-2",
+   "title": "The Sting",
+   "quote": "",
+   "show": "Futurama",
+   "where": "S5E9 · The Sting · 2003",
+   "why": "Space bees, a queen's honey and the longest dream Leela ever had. Bring a tissue and, if possible, a beekeeper.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/06-01-2.webp",
+   "width": 1280,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/06-01-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/06-01-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/06-01-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#06-01-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "date": "10-20",
+ "day": "October 20",
+ "channel": 294,
+ "options": [
+  {
+   "id": "10-20",
+   "title": "Children of the Night",
+   "quote": "Listen to them. Children of the night. What music they make!",
+   "show": "Dracula",
+   "where": "Tod Browning (1931)",
+   "why": "Bela Lugosi was born October 20, 1882. He never drinks... wine.",
+   "kind": "born",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/10-20.webp",
+   "width": 750,
+   "height": 576,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/10-20.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/10-20.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/10-20.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#10-20",
+   "credit": "FilmGrab",
+   "creditUrl": "https://film-grab.com/2013/12/24/dracula/"
+  },
+  {
+   "id": "10-20-2",
+   "title": "The Doomsday Machine",
+   "quote": "",
+   "show": "Star Trek",
+   "where": "S2E6 · The Doomsday Machine · 1967",
+   "why": "A giant space cornucopia is eating planets, and a wild-eyed commodore wants one more go at it. Classic.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/10-20-2.webp",
+   "width": 1280,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/10-20-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/10-20-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/10-20-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#10-20-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

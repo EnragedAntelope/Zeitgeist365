@@ -1,0 +1,61 @@
+{
+ "date": "06-15",
+ "day": "June 15",
+ "channel": 167,
+ "options": [
+  {
+   "id": "06-15",
+   "title": "Leap Back",
+   "quote": "Oh, boy.",
+   "show": "Quantum Leap",
+   "where": "The Leap Back (1991)",
+   "why": "Sam and Al swapped places and landed on June 15, 1945. Quantum Leap picked June 15 for three separate leaps.",
+   "kind": "canon",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/06-15.webp",
+   "width": 1280,
+   "height": 960,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/06-15.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/06-15.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/06-15.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#06-15",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  },
+  {
+   "id": "06-15-2",
+   "title": "Somebody Is in a Mood",
+   "quote": "",
+   "show": "Star Wars: Obi-Wan Kenobi",
+   "where": "S1E5 · Part V · 2022",
+   "why": "Vader stops a transport in mid-air, pulls it back down and tears it open by hand. It was the wrong transport.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/06-15-2.webp",
+   "width": 1280,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/06-15-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/06-15-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/06-15-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#06-15-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  },
+  {
+   "id": "06-15-3",
+   "title": "Welcome to Gravity Falls",
+   "quote": "",
+   "show": "Gravity Falls",
+   "where": "S1E1 · Tourist Trapped · 2012",
+   "why": "Dipper finds a journal in the woods and Mabel gets a boyfriend who is five gnomes in a hoodie. Trust no one.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/06-15-3.webp",
+   "width": 1280,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/06-15-3.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/06-15-3.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/06-15-3.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#06-15-3",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

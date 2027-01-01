@@ -1,0 +1,43 @@
+{
+ "date": "01-18",
+ "day": "January 18",
+ "channel": 18,
+ "options": [
+  {
+   "id": "01-18",
+   "title": "Nothing Goes Over My Head",
+   "quote": "Nothing goes over my head! My reflexes are too fast. I would catch it.",
+   "show": "Guardians of the Galaxy",
+   "where": "James Gunn (2014)",
+   "why": "Dave Bautista was born January 18, 1969. He is standing so incredibly still that you can't see him.",
+   "kind": "born",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/01-18.webp",
+   "width": 1280,
+   "height": 534,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/01-18.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/01-18.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/01-18.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#01-18",
+   "credit": "FilmGrab",
+   "creditUrl": "https://film-grab.com/2015/02/16/guardians-of-the-galaxy/"
+  },
+  {
+   "id": "01-18-2",
+   "title": "Harley and Ivy",
+   "quote": "",
+   "show": "Batman: The Animated Series",
+   "where": "S1E47 · Harley and Ivy · 1993",
+   "why": "The best team-up in Gotham started today. The Joker wasn't invited and took it personally.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/01-18-2.webp",
+   "width": 958,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/01-18-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/01-18-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/01-18-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#01-18-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

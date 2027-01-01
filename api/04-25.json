@@ -1,0 +1,61 @@
+{
+ "date": "04-25",
+ "day": "April 25",
+ "channel": 116,
+ "options": [
+  {
+   "id": "04-25",
+   "title": "You Are Lisa Simpson",
+   "quote": "",
+   "show": "The Simpsons",
+   "where": "Lisa's Substitute (1991)",
+   "why": "First aired April 25, 1991. And yes, April 25 is also the perfect date: not too hot, not too cold. All you need is a light jacket.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/04-25.webp",
+   "width": 960,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/04-25.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/04-25.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/04-25.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#04-25",
+   "credit": "Frinkiac",
+   "creditUrl": "https://frinkiac.com/caption/S02E19/1068526"
+  },
+  {
+   "id": "04-25-2",
+   "title": "Goodbye, Tasha Yar",
+   "quote": "",
+   "show": "Star Trek: The Next Generation",
+   "where": "S1E23 · Skin of Evil · 1988",
+   "why": "Beaten by a puddle of motor oil named Armus. Star Trek's strangest farewell, and a surprisingly lovely eulogy.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/04-25-2.webp",
+   "width": 1280,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/04-25-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/04-25-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/04-25-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#04-25-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  },
+  {
+   "id": "04-25-3",
+   "title": "DNA Day",
+   "quote": "Spared no expense.",
+   "show": "Jurassic Park",
+   "where": "Steven Spielberg (1993)",
+   "why": "April 25 is DNA Day, for the 1953 paper on the double helix. Please do not put it in a frog.",
+   "kind": "holiday",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/04-25-3.webp",
+   "width": 922,
+   "height": 498,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/04-25-3.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/04-25-3.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/04-25-3.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#04-25-3",
+   "credit": "FilmGrab",
+   "creditUrl": "https://film-grab.com/2015/05/11/jurassic-park/"
+  }
+ ]
+}

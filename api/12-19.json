@@ -1,0 +1,43 @@
+{
+ "date": "12-19",
+ "day": "December 19",
+ "channel": 354,
+ "options": [
+  {
+   "id": "12-19",
+   "title": "You Shall Not Pass!",
+   "quote": "You shall not pass!",
+   "show": "The Lord of the Rings",
+   "where": "The Fellowship of the Ring (2001)",
+   "why": "The Fellowship of the Ring opened December 19, 2001. Fly, you fools!",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/12-19.webp",
+   "width": 1280,
+   "height": 532,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/12-19.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/12-19.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/12-19.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#12-19",
+   "credit": "FilmGrab",
+   "creditUrl": "https://film-grab.com/2014/08/25/the-lord-of-the-rings-the-fellowship-of-the-ring/"
+  },
+  {
+   "id": "12-19-2",
+   "title": "Xmas Story",
+   "quote": "",
+   "show": "Futurama",
+   "where": "S2E8 · Xmas Story · 1999",
+   "why": "Robot Santa judged everybody naughty in 2801 and hasn't stopped since. Be home before dark. \"You'd better not breathe, you'd better not move.\"",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/12-19-2.webp",
+   "width": 1280,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/12-19-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/12-19-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/12-19-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#12-19-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

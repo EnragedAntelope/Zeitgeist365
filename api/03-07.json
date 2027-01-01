@@ -1,0 +1,43 @@
+{
+ "date": "03-07",
+ "day": "March 7",
+ "channel": 67,
+ "options": [
+  {
+   "id": "03-07",
+   "title": "The One Who Knocks",
+   "quote": "I am the one who knocks!",
+   "show": "Breaking Bad",
+   "where": "Cornered (2011)",
+   "why": "Bryan Cranston was born March 7, 1956. Say his name.",
+   "kind": "born",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/03-07.webp",
+   "width": 1280,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/03-07.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/03-07.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/03-07.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#03-07",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  },
+  {
+   "id": "03-07-2",
+   "title": "Santa's Little Helper Fails Obedience School",
+   "quote": "",
+   "show": "The Simpsons",
+   "where": "S2E16 · Bart's Dog Gets an F · 1991",
+   "why": "He ate the Assassins sneakers, the quilt and the giant cookie. He is a very good boy.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/03-07-2.webp",
+   "width": 1280,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/03-07-2.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/03-07-2.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/03-07-2.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#03-07-2",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

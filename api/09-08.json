@@ -1,0 +1,25 @@
+{
+ "date": "09-08",
+ "day": "September 8",
+ "channel": 252,
+ "options": [
+  {
+   "id": "09-08",
+   "title": "Star Trek Day",
+   "quote": "Space: the final frontier.",
+   "show": "Star Trek",
+   "where": "The Man Trap (1966)",
+   "why": "The first episode aired September 8, 1966. Salt vampire first, philosophy later.",
+   "kind": "aired",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/09-08.webp",
+   "width": 740,
+   "height": 555,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/09-08.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/09-08.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/09-08.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#09-08",
+   "credit": "TVmaze",
+   "creditUrl": "https://www.tvmaze.com"
+  }
+ ]
+}

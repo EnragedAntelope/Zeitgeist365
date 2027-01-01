@@ -1,0 +1,25 @@
+{
+ "date": "06-30",
+ "day": "June 30",
+ "channel": 182,
+ "options": [
+  {
+   "id": "06-30",
+   "title": "Burn Down the Observatory",
+   "quote": "Let's go burn down the observatory so this'll never happen again!",
+   "show": "The Simpsons",
+   "where": "Bart's Comet (1995)",
+   "why": "It's Asteroid Day, marking the 1908 Tunguska blast. Springfield has a prevention strategy.",
+   "kind": "holiday",
+   "image": "https://enragedantelope.github.io/Zeitgeist365/img/06-30.webp",
+   "width": 960,
+   "height": 720,
+   "thumb": "https://enragedantelope.github.io/Zeitgeist365/thumb/06-30.webp",
+   "wallpaper": "https://enragedantelope.github.io/Zeitgeist365/cards/06-30.jpg",
+   "phoneWallpaper": "https://enragedantelope.github.io/Zeitgeist365/phone/06-30.jpg",
+   "link": "https://enragedantelope.github.io/Zeitgeist365/#06-30",
+   "credit": "Frinkiac",
+   "creditUrl": "https://frinkiac.com/caption/S06E14/1269143"
+  }
+ ]
+}

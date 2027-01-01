@@ -12,7 +12,7 @@ The lines come from subtitles and transcripts. The picture is not always the exa
 
 It is plain files: no server, no database, no keys.
 
-**GitHub Pages.** Merge this branch into `main`, then go to Settings > Pages > Source and choose **GitHub Actions**. The included job publishes on every push and once a day, so the RSS feed moves on. Pages on a *private* repository needs a paid GitHub plan, and the published site is public either way.
+**GitHub Pages.** Go to Settings > Pages > Source and choose **GitHub Actions**, then run the "Publish site" job once from the Actions tab. The included job publishes on every push and once a day, so the RSS feed moves on. Pages on a *private* repository needs a paid GitHub plan, and the published site is public either way.
 
 **Netlify, Cloudflare Pages and the like** also work from a private repository. Build command: `pip install pillow && python3 tools/build.py --cards`. Publish folder: the repository root. Put your address in `data/site.json` first. To keep the RSS feed current there, have the host rebuild once a day.
 
